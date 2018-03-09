@@ -60,7 +60,7 @@
 
 `robot.distance.readRaw()`
 
-robot.distance.sensorsRaw
+`robot.distance.sensorsRaw`
 
 ### Merilnik zasuka (IMU)
 
