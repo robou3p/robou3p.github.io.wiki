@@ -1,87 +1,87 @@
 ### Robot
 
-[robot.go()](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
+[`robot.go()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
 
-robot.drive()
+`robot.drive()`
 
-[robot.beep()](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
+[`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
-[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-robot.battery()
+`robot.battery()`
 
-robot.setWidth()
+`robot.setWidth()`
 
 ### Motor
 
-robot.motor[].getVoltage()
+`robot.motor[].getVoltage()`
 
-[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-robot.motor[].getSpeed()
+`robot.motor[].getSpeed()`
 
-[robot.motor[].setSpeed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
+[`robot.motor[].setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
-[robot.motor[].setGains()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setGains())
+[`robot.motor[].setGains()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setGains())
 
-robot.motor[].setILimit()
+`robot.motor[].setILimit()`
 
-robot.motor[].getCurrent()
+`robot.motor[].getCurrent()`
 
-robot.motor[].getDistance()
+`robot.motor[].getDistance()`
 
-robot.motor[].resetDistance()
+`robot.motor[].resetDistance()`
 
-robot.motor[].getDiameter()
+`robot.motor[].getDiameter()`
 
-robot.motor[].setDiameter()
+`robot.motor[].setDiameter()`
 
-robot.motor[].encoderTicks
+`robot.motor[].encoderTicks`
 
 ### Senzorji za črto
 
-robot.line.calibrate()
+`robot.line.calibrate()`
 
-robot.line.getPosition()
+`robot.line.getPosition()`
 
-robot.line.getAngle()
+`robot.line.getAngle()`
 
-robot.line.setThresholdLine()
+`robot.line.setThresholdLine()`
 
-robot.line.setThresholdInclude()
+`robot.line.setThresholdInclude()`
 
-robot.line.setColor()
+`robot.line.setColor()`
 
-robot.line.getOnLine()
+`robot.line.getOnLine()`
 
-robot.line.setLength()
+`robot.line.setLength()`
 
 ### Senzorji razdalje
 
-robot.distance.readRaw()
+`robot.distance.readRaw()`
 
 robot.distance.sensorsRaw
 
 ### Merilnik zasuka (IMU)
 
-robot.imu.begin()
+`robot.imu.begin()`
 
-robot.imu.readSensor()
+`robot.imu.readSensor()`
 
-robot.imu.getAccelX_mss();
+`robot.imu.getAccelX_mss();`
 
-robot.imu.getAccelY_mss();
+`robot.imu.getAccelY_mss();`
 
-robot.imu.getAccelZ_mss();
+`robot.imu.getAccelZ_mss();`
 
-robot.imu.getGyroX_rads();
+`robot.imu.getGyroX_rads();`
 
-robot.imu.getGyroY_rads();
+`robot.imu.getGyroY_rads();`
 
-robot.imu.getGyroZ_rads();
+`robot.imu.getGyroZ_rads();`
 
-robot.imu.getMagX_uT();
+`robot.imu.getMagX_uT();`
 
-robot.imu.getMagY_uT();
+`robot.imu.getMagY_uT();`
 
-robot.imu.getMagZ_uT();
+`robot.imu.getMagZ_uT();`
