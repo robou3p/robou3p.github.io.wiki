@@ -16,7 +16,7 @@ robot.setWidth()
 
 robot.motor[].getVoltage()
 
-robot.motor[].getVoltage()
+robot.motor[].setVoltage()
 
 robot.motor[].getSpeed()
 
