@@ -30,9 +30,9 @@ void loop() {
 
 ### Glej tudi
 
-robot.motor[].setVoltage()
+`robot.motor[].setVoltage()`
 
-robot.rotate()
+`robot.rotate()`
 
 ### Opombe
 
