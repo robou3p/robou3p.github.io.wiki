@@ -4,7 +4,7 @@ Zapiska s podano frekvenco in trajanjem.
 
 ### Klic
 
-`robot.beep(frequency, duration)`
+`robot.beep(frequency, duration);`
 
 ### Parametri
 
