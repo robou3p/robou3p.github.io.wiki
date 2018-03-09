@@ -1,6 +1,6 @@
 ### Opis
 
-Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa rotira. To potem ponavlja v neskončni zanki `loop`.
+Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa rotira. To potem ponavlja v neskončni zanki `loop`. Uporabljeni so naslednji klici funkcij.
 
 `robot.go(FORWARD);` - ukaz za vožnjo naravnost: robot se bo vozil naravnost, dokler ne zamenjamo ukaza
 
