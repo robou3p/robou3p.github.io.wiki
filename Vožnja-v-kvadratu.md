@@ -1,6 +1,14 @@
 ### Opis
 
-Robot vozi v kvadratu.
+Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa rotira. To potem ponavlja v neskončni zanki `loop`.
+
+`robot.go(FORWARD);` - ukaz za vožnjo naravnost: robot se bo vozil naravnost, dokler ne zamenjamo ukaza
+
+`delay(2000);` - čakanje dve sekundi, med katerima se vozi naravnost
+
+`robot.rotate(TORIGHT);` - ukaz za zavijanje desno
+
+`delay(600);` - čakanje 0.6 sekunde: v tem času robot rotira desno
 
 ### Koda
 
@@ -8,8 +16,6 @@ Robot vozi v kvadratu.
 <font color="#5e6d03">#include</font> <font color="#434f54">&lt;</font><font color="#000000">Robot</font><font color="#434f54">.</font><font color="#000000">h</font><font color="#434f54">&gt;</font>
 
 <font color="#00979c">void</font> <font color="#5e6d03">setup</font><font color="#000000">(</font><font color="#000000">)</font> <font color="#000000">{</font>
- &nbsp;<font color="#000000">robot</font><font color="#434f54">.</font><font color="#000000">beep</font><font color="#000000">(</font><font color="#000000">440</font><font color="#434f54">,</font> <font color="#000000">100</font><font color="#000000">)</font><font color="#000000">;</font>
- &nbsp;<font color="#5e6d03">while</font><font color="#000000">(</font><font color="#434f54">!</font><font color="#000000">robot</font><font color="#434f54">.</font><font color="#000000">buttonPressed</font><font color="#000000">(</font><font color="#000000">)</font><font color="#000000">)</font><font color="#000000">;</font>
 <font color="#000000">}</font>
 
 <font color="#00979c">void</font> <font color="#5e6d03">loop</font><font color="#000000">(</font><font color="#000000">)</font> <font color="#000000">{</font>
