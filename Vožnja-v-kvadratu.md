@@ -6,7 +6,7 @@ Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa roti
 
 `delay(2000);` - čakanje dve sekundi, med katerima se vozi naravnost
 
-`robot.rotate(TORIGHT);` - ukaz za zavijanje desno
+`robot.rotate(TORIGHT);` - ukaz za rotiranje v desno
 
 `delay(600);` - čakanje 0.6 sekunde: v tem času robot rotira desno
 
