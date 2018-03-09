@@ -4,9 +4,9 @@
 
 robot.drive()
 
-robot.beep()
+[robot.beep()](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
-robot.buttonPressed()
+[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
 robot.battery()
 
@@ -85,5 +85,4 @@ robot.imu.getMagX_uT();
 robot.imu.getMagY_uT();
 
 robot.imu.getMagZ_uT();
-
 
