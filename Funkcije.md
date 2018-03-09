@@ -1,4 +1,4 @@
-## Robot
+### Robot
 
 robot.drive()
 
@@ -8,13 +8,13 @@ robot.buttonPressed()
 
 robot.battery()
 
-## Motor
+### Motor
 
-## Senzorji za črto
+### Senzorji za črto
 
-## Senzorji razdalje
+### Senzorji razdalje
 
-## Merilnik zasuka (IMU)
+### Merilnik zasuka (IMU)
 
 
 
