@@ -8,6 +8,10 @@ Zapiska s podano frekvenco in trajanjem.
 
 ### Parametri
 
+`frequency` - `int` Frekvenca v Hz.
+
+`duration` - `int` Trajanje v ms.
+
 ### Primer kode
 
 ### Glej tudi
