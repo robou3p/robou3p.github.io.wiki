@@ -16,13 +16,13 @@ robot.setWidth()
 
 robot.motor[].getVoltage()
 
-robot.motor[].setVoltage()
+[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
 robot.motor[].getSpeed()
 
-robot.motor[].setSpeed()
+[robot.motor[].setSpeed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
-robot.motor[].setGains()
+[robot.motor[].setGains()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setGains())
 
 robot.motor[].setILimit()
 
@@ -85,4 +85,3 @@ robot.imu.getMagX_uT();
 robot.imu.getMagY_uT();
 
 robot.imu.getMagZ_uT();
-
