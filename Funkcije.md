@@ -40,9 +40,9 @@
 
 ### Senzorji za črto
 
-`robot.line.calibrate()`
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-`robot.line.getPosition()`
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
 `robot.line.getAngle()`
 
