@@ -1,6 +1,8 @@
 ### Robot
 
-[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
+[robot.go()](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
+
+robot.drive()
 
 robot.beep()
 
