@@ -1,1 +1,3 @@
-Welcome to the robou3p.github.io wiki!
+Dobrodošli na Wiki strani projekta RoboU3P, ki ga izvaja Fakulteta za strojništvo v sodelovanju s študenti strojništva, računalništva, elektrotehnike in Pedagoške fakultete. Projekt je financiran v okviru razpisa ŠIPK agencije [Sklad kadri](http://www.sklad-kadri.si).
+
+V projektu bo razvit mobilni robot, podporna programska oprema in učne enote, s čimer bo omogočeno poučevanje osnov programiranja in robotike na osnovnih in srednjih šolah.
