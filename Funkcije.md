@@ -68,20 +68,20 @@
 
 `robot.imu.readSensor()`
 
-`robot.imu.getAccelX_mss();`
+`robot.imu.getAccelX_mss()`
 
-`robot.imu.getAccelY_mss();`
+`robot.imu.getAccelY_mss()`
 
-`robot.imu.getAccelZ_mss();`
+`robot.imu.getAccelZ_mss()`
 
-`robot.imu.getGyroX_rads();`
+`robot.imu.getGyroX_rads()`
 
-`robot.imu.getGyroY_rads();`
+`robot.imu.getGyroY_rads()`
 
-`robot.imu.getGyroZ_rads();`
+`robot.imu.getGyroZ_rads()`
 
-`robot.imu.getMagX_uT();`
+`robot.imu.getMagX_uT()`
 
-`robot.imu.getMagY_uT();`
+`robot.imu.getMagY_uT()`
 
-`robot.imu.getMagZ_uT();`
+`robot.imu.getMagZ_uT()`
