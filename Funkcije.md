@@ -2,7 +2,7 @@
 
 [`robot.go()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
 
-[`robot.rotate()`]()
+[`robot.rotate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.rotate())
 
 [`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
