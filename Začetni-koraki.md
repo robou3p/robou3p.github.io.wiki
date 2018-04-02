@@ -1,14 +1,27 @@
 ### 1 Nalaganje razvojnega okolja Arduino
 #### Prenos inštalacijske datoteke
-Najprej moramo obiskati spletno stran: https://www.arduino.cc/en/Main/Software in izbrati povezavo glede na naš operacijski sistem. Če je to windows potem izberemo povezavo označeno na sliki:
+Najprej moramo obiskati spletno stran: https://www.arduino.cc/en/Main/Software in izbrati povezavo glede na naš operacijski sistem.
+Če je to windows potem izberemo povezavo označeno na sliki:
 !download image
+
 Izberemo možnost "JUST DOWNLOAD" in datoteka se začne prenašati.
 
 #### Namestitev razvojnega okolja
+Ko zaženemo program pritiskamo "next" dokler ne pridemo do naslednjega okna:
+!instal1 image
+Tu obkljukamo vse in nato nadaljujemo.
+Nato izberemo lokacijo na katero bomo namestili razvojno okolje
+!instal2 image
 
+#### Omogočanje povezave med računalnikom in Arduinom:
+Najprej moramo izbrati katero arduino ploščico uporabljamo (za robota je to Arduino Nano).
+!povezava1 image
+Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na katerega se je povezala naša ploščica
+!povezava2 image
 
 ### 2 Nalaganje programske knjižnice
-
+Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v This PC/Documents/Arduino/libraries
+!knjiznica image
 ### 3 Prvi program
 
 ### 4 Nalaganje razvojnega okolja Scratch
