@@ -14,7 +14,8 @@ Zapiska s podano frekvenco in trajanjem.
 
 ### Primer kode
 
-`#include <Robot.h>
+`
+#include <Robot.h>
 
 void setup() {
   robot.beep(261, 2000); //Zaigra frekvenco 261 za 2000 miliseknud, zaigra c za 2 sekundi
@@ -26,7 +27,8 @@ void setup() {
 
 void loop() {
   
-}`
+}
+`
 
 ### Glej tudi
 
