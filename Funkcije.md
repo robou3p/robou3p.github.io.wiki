@@ -10,7 +10,7 @@
 
 [`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-`robot.battery()`
+[`robot.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.battery())
 
 `robot.setWidth()`
 
