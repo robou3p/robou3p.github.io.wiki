@@ -89,12 +89,21 @@
 `robot.imu.getMagZ_uT()`
 ### Test
 [`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
+
 `test.leftMotor()`
+
 `test.rightMotor()`
+
 `test.buzzer()`
+
 `test.temp()`
+
 `test.mag()`
+
 `test.accel()`
+
 `test.gyro()`
+
 `test.distance()`
+
 `test.line()`
