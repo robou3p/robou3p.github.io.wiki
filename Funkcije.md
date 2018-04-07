@@ -87,3 +87,5 @@
 `robot.imu.getMagY_uT()`
 
 `robot.imu.getMagZ_uT()`
+### Test
+`test.battery()`
