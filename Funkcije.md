@@ -88,4 +88,4 @@
 
 `robot.imu.getMagZ_uT()`
 ### Test
-`test.battery()`
+[`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
