@@ -10,7 +10,7 @@ Robot se lahko vozi naravnost ali pa kroži.
 
 Vhodni:
 
-`linear speed` - `v` - `float` Hitrost motorjev v m/s.
+`linear speed` - `v` - `float` Hitrost motorjev v m/s./n
 `rotational speed` - `w` - `float` Krožna hitrost robota v rad/s.
 
 ### Primer kode
