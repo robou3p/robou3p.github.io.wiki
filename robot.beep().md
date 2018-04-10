@@ -30,6 +30,4 @@ void loop() {
 }`
 ```
 
-### Glej tudi
-
 ### Opombe
