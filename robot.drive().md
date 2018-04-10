@@ -30,4 +30,4 @@ void loop() {
 
 ### Opombe
 
-Če robotu nastavimo `kotno hitrost` - `w` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` - `v` na 0 pa bo rkožil na mestu, drugače pa se bo peljal po krožnici.
+Če robotu nastavimo `kotno hitrost` - `w` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` - `v` na 0 pa bo krožil na mestu. Če pa sta obe spremenljivki večji od nič, pa se bo peljal po krožnici.
