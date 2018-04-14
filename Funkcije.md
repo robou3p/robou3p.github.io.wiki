@@ -96,16 +96,16 @@
 
 `test.rightMotor()`
 
-`[test.buzzer()](https://github.com/robou3p/robou3p.github.io/wiki/test.buzzer())`
+[`test.buzzer()`](https://github.com/robou3p/robou3p.github.io/wiki/test.buzzer())
 
-`[test.temp()](https://github.com/robou3p/robou3p.github.io/wiki/test.temp())`
+[`test.temp()`](https://github.com/robou3p/robou3p.github.io/wiki/test.temp())
 
-`[test.mag()](https://github.com/robou3p/robou3p.github.io/wiki/test.mag())`
+[`test.mag()`](https://github.com/robou3p/robou3p.github.io/wiki/test.mag())
 
-`[test.accel()](https://github.com/robou3p/robou3p.github.io/wiki/test.accel())`
+[`test.accel()`](https://github.com/robou3p/robou3p.github.io/wiki/test.accel())
 
-`[test.gyro()](https://github.com/robou3p/robou3p.github.io/wiki/test.gyro())`
+[`test.gyro()`](https://github.com/robou3p/robou3p.github.io/wiki/test.gyro())
 
-`[test.distance()](https://github.com/robou3p/robou3p.github.io/wiki/test.distance())`
+[`test.distance()`](https://github.com/robou3p/robou3p.github.io/wiki/test.distance())
 
-`[test.line()](https://github.com/robou3p/robou3p.github.io/wiki/test.line())`
+[`test.line()`](https://github.com/robou3p/robou3p.github.io/wiki/test.line())
