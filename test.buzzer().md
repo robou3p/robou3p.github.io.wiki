@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Ob pravilnem delovanju brenčač 5 sekund oddaja zvoke. Izvajanje funkcije lahko med delovanjem prekinemo s pritiskom gumba na robotu. Vprimeru, da piskanja ne slišite, to pomeni, da brenčač ne deluje pravilno.
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Ob pravilnem delovanju brenčač 5 sekund oddaja zvoke. Izvajanje funkcije lahko med delovanjem prekinemo s pritiskom gumba na robotu. V primeru, da piskanja ne slišite, to pomeni, da brenčač ne deluje pravilno.
 
 ### Klic
 
