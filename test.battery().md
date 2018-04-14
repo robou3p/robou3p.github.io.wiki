@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija izpiše napetost baterije v voltih na serijski monitor. Če baterija ni vstavljena, o tem opozori uporabnika.
+Funkcija na serijski monitor izpiše napetost baterije v [V]. Če baterija ni vstavljena, funkcija izpiše opozorilo o napaki.
 
 ### Klic
 
