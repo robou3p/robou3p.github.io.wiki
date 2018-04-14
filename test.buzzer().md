@@ -23,7 +23,7 @@ brez
 void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.buzzer(); //enkrat preveri napetost baterije
+  test.buzzer(); //zažene test brenčača
 }
 
 void loop() {
