@@ -45,3 +45,4 @@ void loop() {
 
 ### Opombe
 
+Senzor za merjenje pospeška deluje tako, da tudi v stacionarnem stanju (ni premikanja) vrača vrednost 9.8 m/s2 v eni od smeri. To je posledica upoštevanja gravitacijskega pospeška. Torej mora uporabnik s premikanjem robota premagati le razliko do 11 m/s2.
