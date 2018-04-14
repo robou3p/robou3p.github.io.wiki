@@ -34,7 +34,9 @@ void loop() {
 ### Glej tudi
 
 [`robot.imu.begin()`]()
+
 [`robot.imu.readSensor()`]()
+
 [`robot.imu.getTemperature_C()`]()
 
 ### Opombe
