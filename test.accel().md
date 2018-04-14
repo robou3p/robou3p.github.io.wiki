@@ -23,7 +23,7 @@ brez
 void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.accel(); //zažne test pospeškometra
+  test.accel(); //zažene test pospeškometra
 }
 
 void loop() {
