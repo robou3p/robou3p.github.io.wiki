@@ -87,6 +87,8 @@
 `robot.imu.getMagY_uT()`
 
 `robot.imu.getMagZ_uT()`
+
+`robot.imu.getTemperature_C()`
 ### Test
 [`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
 
