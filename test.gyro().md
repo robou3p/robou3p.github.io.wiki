@@ -37,11 +37,11 @@ void loop() {
 
 [`robot.imu.readSensor()`]()
 
-[`robot.imu. getGyroX_rads()`]()
+[`robot.imu.getGyroX_rads()`]()
 
-[`robot.imu. getGyroY_rads()`]()
+[`robot.imu.getGyroY_rads()`]()
 
-[`robot.imu. getGyroZ_rads()`]()
+[`robot.imu.getGyroZ_rads()`]()
 
 ### Opombe
 
