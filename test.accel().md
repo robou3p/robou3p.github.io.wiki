@@ -1,0 +1,47 @@
+### Opis
+
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverjanju mora uporabnik v X, Y in Z smeri preseči pospešek 11 m/s2 (glej opombe spodaj). To doseže s premikanjem robora v različnih smereh. Na monitor se vsakih 0,2 s izpisujejo meritve v realnem času za lažjo orientacijo. Če se meritev v določeni smeri ne izpisuje več, to pomeni da je bil prag v tej smeri presežen. Ko izginejo izpisi vseh treh smeri je test uspešen. Če senzorji ne delujejo, se izpiše sporočilo o napaki. Test lahko med izvajanjem prekinete s pritiskom gumba na robotu.
+
+### Klic
+
+`test.accel();`
+
+### Parametri
+
+Vhodni:
+brez
+
+Izhodni:
+brez
+
+### Primer kode
+
+```C
+#include <Robot.h>
+#include <Test.h>
+
+void setup() {
+  while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
+  delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
+  test.accel(); //zažne test pospeškometra
+}
+
+void loop() {
+  
+}
+```
+
+### Glej tudi
+
+[`robot.imu.begin()`]()
+
+[`robot.imu.readSensor()`]()
+
+[`robot.imu. getAccelX_mss()`]()
+
+[`robot.imu. getAccelY_mss()`]()
+
+[`robot.imu. getAccelZ_mss()`]()
+
+### Opombe
+
