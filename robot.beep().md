@@ -30,4 +30,8 @@ void loop() {
 }
 ```
 
+### Glej tudi
+
+`robot.burronPressed();`
+
 ### Opombe
