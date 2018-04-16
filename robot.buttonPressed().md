@@ -18,16 +18,14 @@ Izhodni:
 #include <Robot.h>
 
 void setup() {
-  robot.beep(261, 2000); //Zaigra frekvenco 261 za 2000 miliseknud, zaigra c za 2 sekundi
-  delay(100);            //Počaka 100 ms.
-  robot.beep(294, 2000); //Zaigra d za 2 sekundi
-  delay(100);            //Počaka 100 ms.
-  robot.beep(329, 2000); //Zaigra e za 2 sekundi
 }
 
 void loop() {
-  
-}
+  if(robot.buttonPressed() == 1){   //Če je gumb 2 na robotku pritisnjen,
+    robot.beep(261, 200);           //bo robot zapiskal s frekvenco 261 Hz za 200 ms,
+    delay(200);                     //nato pa bo počakal 200 ms.
+  }
+ }
 ```
 
 ### Glej tudi
