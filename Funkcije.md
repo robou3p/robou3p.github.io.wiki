@@ -16,7 +16,7 @@
 
 ### Motor
 
-`robot.motor[].getVoltage()`
+[`robot.motor[].getVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
 [`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
