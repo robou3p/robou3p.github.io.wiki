@@ -4,7 +4,7 @@ Nastavi omejitev integralu PID krmiljenja za funkcijo robot.motor[].setSpeed().
 
 ### Klic
 
-robot.motor[LEFT ali RIGHT].setILimit(float limit);
+`robot.motor[LEFT ali RIGHT].setILimit(limit);`
 
 ### Parametri
 
