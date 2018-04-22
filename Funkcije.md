@@ -34,11 +34,11 @@
 
 [`robot.motor[].resetDistance()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.resetDistance())
 
-`robot.motor[].getDiameter()`
+[`robot.motor[].getDiameter()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getDiameter())
 
-`robot.motor[].setDiameter()`
+[`robot.motor[].setDiameter()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setDiameter())
 
-`robot.motor[].encoderTicks`
+[`robot.motor[].encoderTicks`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.encoderTicks)
 
 ### Senzorji za črto
 
