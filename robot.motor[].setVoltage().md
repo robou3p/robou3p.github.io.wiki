@@ -32,4 +32,6 @@ void loop() {
 
 ### Glej tudi
 
+`delay()`
+
 ### Opombe
