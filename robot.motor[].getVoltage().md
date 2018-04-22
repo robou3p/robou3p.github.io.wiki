@@ -33,5 +33,9 @@ Serial.println(robot.motor[RIGHT].getVoltage());
 
 `robot.setVoltage()`
 
+`Serial.begin()`
+
+`Serial.println()`
+
 
 ### Opombe
