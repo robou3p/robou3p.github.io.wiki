@@ -22,9 +22,9 @@ Serial.begin(9600);
 }
 
 void loop() {
-robot.drive(5, 5);
-Serial.println(robot.motor[LEFT].getSpeed());
-Serial.println(robot.motor[RIGHT].getSpeed());
+  robot.drive(5, 5);
+  Serial.println(robot.motor[LEFT].getSpeed());
+  Serial.println(robot.motor[RIGHT].getSpeed());
 }
 ```
 
