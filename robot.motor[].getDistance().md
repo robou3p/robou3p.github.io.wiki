@@ -10,7 +10,7 @@ robot.motor[LEFT ali RIGHT].getDistance();
 
 Izhodni:
 
-`float` Opravljena razdalja kolesa vezanega na motor v metrih.
+`float` Opravljena razdalja kolesa vezanega na izbran motor v metrih.
 
 ### Primer kode
 
