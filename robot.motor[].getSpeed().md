@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne kotno hitrost na izbranem motorju.
+Vrne kotno hitrost na izbranem motorju.
 
 ### Klic
 
