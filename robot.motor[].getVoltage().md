@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne `float` vrednost napetosti na motorju.
+Funkcija vrne `float` vrednost napetosti na izbranem motorju.
 
 ### Klic
 
