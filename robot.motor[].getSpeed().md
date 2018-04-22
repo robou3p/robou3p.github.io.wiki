@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne `float` vrednost kotne hitrosti na izbranem motorju v rad/s.
+Funkcija vrne kotno hitrost na izbranem motorju.
 
 ### Klic
 
@@ -8,9 +8,9 @@ Funkcija vrne `float` vrednost kotne hitrosti na izbranem motorju v rad/s.
 
 ### Parametri
 
-Vhodni: /
+Izhodni: /
 
-Definirati je potrebno le ali gre za levi ali desni motor.
+`float` Kotna hitrost v rad/s.
 
 ### Primer kode
 
