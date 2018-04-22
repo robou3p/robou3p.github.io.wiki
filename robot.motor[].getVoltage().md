@@ -8,7 +8,8 @@ robot.motor[LEFT ali RIGHT].getVoltage();
 
 ### Parametri
 
-Nima vhodnih parametrov. Definirati je potrebno le ali gre za levi ali desni motor.
+Vhodni: /
+Definirati je potrebno le ali gre za levi ali desni motor.
 
 ### Primer kode
 
@@ -29,6 +30,7 @@ Serial.println(robot.motor[RIGHT].getVoltage());
 ### Glej tudi
 
 `robot.drive()`
+
 `robot.setVoltage()`
 
 
