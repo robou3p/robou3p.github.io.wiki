@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne `float` vrednost napetosti na izbranem motorju.
+Funkcija vrne napetost na izbranem motorju.
 
 ### Klic
 
@@ -8,9 +8,9 @@ robot.motor[LEFT ali RIGHT].getVoltage();
 
 ### Parametri
 
-Vhodni: /
+Izhodni:
 
-Definirati je potrebno le ali gre za levi ali desni motor.
+`float` Napetost v voltih.
 
 ### Primer kode
 
