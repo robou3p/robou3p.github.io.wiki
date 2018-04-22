@@ -27,8 +27,8 @@ void setup() {
 }
 
 void loop() {
-  robot.motor[LEFT].setVoltage(1.0);
-  robot.motor[RIGHT].setVoltage(1.0);
+  robot.motor[LEFT].setSpeed(1.0);
+  robot.motor[RIGHT].setSpeed(1.0);
 }
 ```
 
