@@ -1,6 +1,6 @@
 ### Opis
 
-Vrne kotno hitrost na izbranem motorju.
+Vrne hitrost na izbranem motorju.
 
 ### Klic
 
@@ -10,7 +10,7 @@ Vrne kotno hitrost na izbranem motorju.
 
 Izhodni:
 
-`float` Kotna hitrost v rad/s.
+`float` Hitrost za motor v rad/s.
 
 ### Primer kode
 
