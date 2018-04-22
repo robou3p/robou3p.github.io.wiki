@@ -36,5 +36,6 @@ void loop() {
 
 `Serial.println()`
 
-
 ### Opombe
+
+Ujemanje razdalje, ki jo vrne funkcija in dejanske prevožene razdalje je močno odvisna od razmer vožnje (čistota podlage, čistota koles, hrapavost podlage, itd).
