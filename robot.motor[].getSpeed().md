@@ -8,9 +8,9 @@ Funkcija vrne float vrednost kotne hitrosti na izbranem motorju v rad/s.
 
 ### Parametri
 
-Vhodni:
+Vhodni: /
 
-`v` - `float` Hitrost za motor v rad/s.
+Definirati je potrebno le ali gre za levi ali desni motor.
 
 ### Primer kode
 
