@@ -1,6 +1,6 @@
 ### Opis
 
-Nastavi omejitev integralu PID krmiljenja za funkcijo robot.motor[].setSpeed().
+Nastavi omejitev integralu PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 ### Klic
 
