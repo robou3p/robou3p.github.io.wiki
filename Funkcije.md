@@ -26,7 +26,7 @@
 
 [`robot.motor[].setGains()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setGains())
 
-`robot.motor[].setILimit()`
+[`robot.motor[].setILimit()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setILimit())
 
 `robot.motor[].getCurrent()`
 
