@@ -10,7 +10,7 @@ robot.motor[LEFT ali RIGHT].getVoltage();
 
 Izhodni:
 
-`float` Napetost v voltih.
+`float` Napetost na motorju v voltih.
 
 ### Primer kode
 
