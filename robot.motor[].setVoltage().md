@@ -10,7 +10,7 @@ Nastavi napetost na izbranem motorju.
 
 Vhodni:
 
-`voltage` - `float` Napetost za motor, med -5.0 in 5.0.
+`voltage` - `float` Napetost za motor, med -5.0 in 5.0 volti.
 
 ### Primer kode
 
