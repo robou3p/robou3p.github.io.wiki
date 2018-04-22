@@ -22,7 +22,6 @@
 
 [`robot.motor[].getSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getSpeed())
 
-`robot.motor[].getSpeed()`
 
 [`robot.motor[].setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
