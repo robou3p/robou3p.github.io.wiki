@@ -8,7 +8,7 @@ Funkcija vrne kotno hitrost na izbranem motorju.
 
 ### Parametri
 
-Izhodni: /
+Izhodni:
 
 `float` Kotna hitrost v rad/s.
 
