@@ -28,11 +28,11 @@
 
 [`robot.motor[].setILimit()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setILimit())
 
-`robot.motor[].getCurrent()`
+[`robot.motor[].getCurrent()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getCurrent())
 
-`robot.motor[].getDistance()`
+[`robot.motor[].getDistance()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getDistance())
 
-`robot.motor[].resetDistance()`
+[`robot.motor[].resetDistance()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.resetDistance())
 
 `robot.motor[].getDiameter()`
 
