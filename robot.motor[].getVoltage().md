@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne napetost na izbranem motorju.
+Vrne napetost na izbranem motorju.
 
 ### Klic
 
