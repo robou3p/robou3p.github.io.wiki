@@ -10,7 +10,7 @@ Nastavi hitrost na izbranem motorju. Gre za PID krmiljenje hitrosti.
 
 Vhodni:
 
-`v` - `float` Hitrost za motor v rad/s. MIN/MAX????
+`v` - `float` Hitrost za motor v rad/s.
 
 ### Primer kode
 
