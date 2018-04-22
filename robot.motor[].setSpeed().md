@@ -1,6 +1,6 @@
 ### Opis
 
-Nastavi hitrost v rad/s na izbranem motorju. Gre za PID krmiljenje hitrosti.
+Nastavi hitrost na izbranem motorju. Gre za PID krmiljenje hitrosti.
 
 ### Klic
 
