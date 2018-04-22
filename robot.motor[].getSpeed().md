@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija vrne float vrednost kotne hitrosti na izbranem motorju v rad/s.
+Funkcija vrne `float` vrednost kotne hitrosti na izbranem motorju v rad/s.
 
 ### Klic
 
