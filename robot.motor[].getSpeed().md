@@ -1,10 +1,10 @@
 ### Opis
 
-Nastavi hitrost na izbranem motorju.
+Funkcija vrne float vrednost kotne hitrosti na izbranem motorju v rad/s.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setSpeed(v);`
+`robot.motor[LEFT ali RIGHT].getSpeed(v);`
 
 ### Parametri
 
