@@ -34,4 +34,6 @@ void loop() {
 
 ### Glej tudi
 
+`robot.setSpeed()`
+
 ### Opombe
