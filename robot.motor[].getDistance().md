@@ -38,4 +38,4 @@ void loop() {
 
 ### Opombe
 
-Ujemanje razdalje, ki jo vrne funkcija in dejanske prevožene razdalje je močno odvisna od razmer vožnje (čistota podlage, čistota koles, hrapavost podlage, itd).
+Ujemanje razdalje, ki jo funkcija vrne in dejanske prevožene razdalje je močno odvisna od razmer vožnje (čistota podlage, čistota koles, hrapavost podlage, itd).
