@@ -18,14 +18,24 @@ Definirati je potrebno le ali gre za levi ali desni motor.
 #include <Robot.h>
 
 void setup() {
+Serial.begin(9600);
 }
 
 void loop() {
-  robot.motor[LEFT].setSpeed(6.28);
-  robot.motor[RIGHT].setSpeed(6.28);
+robot.drive(5, 5);
+Serial.println(robot.motor[LEFT].getSpeed());
+Serial.println(robot.motor[RIGHT].getSpeed());
 }
 ```
 
 ### Glej tudi
+
+`robot.drive()`
+
+`robot.setSpeed()`
+
+`Serial.begin()`
+
+`Serial.println()`
 
 ### Opombe
