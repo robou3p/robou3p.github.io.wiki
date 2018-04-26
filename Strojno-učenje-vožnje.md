@@ -456,25 +456,25 @@ void loop() {
 ```
 ### Poglej tudi
 
-Serial.Begin()
+`Serial.Begin()`
 
-millis()
+`millis()`
 
-bitRead()
+`bitRead()`
 
-constrain()
+`constrain()`
 
-Serial1.print()
+`Serial1.print()`
 
-Serial1.println()
+`Serial1.println()`
 
-Abs()
+`Abs()`
 
-Break
+`Break`
 
 [robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-[robot.motor[LEFT].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
 [robot.line.getOnLine()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
 
