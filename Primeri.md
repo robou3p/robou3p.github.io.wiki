@@ -8,3 +8,5 @@
 
 ### Krmiljenje
 
+### Ostalo
+[Strojno učenje vožnje]
