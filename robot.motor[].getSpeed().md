@@ -22,9 +22,9 @@ Serial.begin(9600);
 }
 
 void loop() {
-  robot.drive(5, 5);
-  Serial.println(robot.motor[LEFT].getSpeed());
-  Serial.println(robot.motor[RIGHT].getSpeed());
+  robot.drive(5, 5); //vozi po krožnici
+  Serial.println(robot.motor[LEFT].getSpeed()); //izpiše hitost na levem motorju v rad/s
+  Serial.println(robot.motor[RIGHT].getSpeed()); //izpiše hitost na desnem motorju v rad/s
 }
 ```
 
