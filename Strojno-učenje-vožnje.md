@@ -456,29 +456,29 @@ void loop() {
 ```
 ### Poglej tudi
 
-`Serial.Begin()`
+[`Serial.Begin()`](https://www.arduino.cc/en/serial/begin)
 
-`millis()`
+[`millis()`](https://www.arduino.cc/reference/en/language/functions/time/millis/)
 
-`bitRead()`
+[`bitRead()`](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
 
-`constrain()`
+[`constrain()`](https://www.arduino.cc/reference/en/language/functions/math/constrain/)
 
-`Serial1.print()`
+[`Serial1.print()`](https://www.arduino.cc/en/Serial/Print)
 
-`Serial1.println()`
+[`Serial1.println()`](https://www.arduino.cc/en/Serial/Print)
 
-`Abs()`
+[`Abs()`](https://www.arduino.cc/reference/en/language/functions/math/abs/)
 
-`Break`
+[`Break`](https://www.arduino.cc/reference/en/language/structure/control-structure/break/)
 
-[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
 [`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-[robot.line.getOnLine()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
+[`robot.line.getOnLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
 
-[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
-[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
