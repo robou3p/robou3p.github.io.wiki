@@ -18,11 +18,11 @@ Izhodni:
 #include <Robot.h>
 
 void setup() {
-  Serial.begin(9600);
+  Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 
 void loop() {
-  Serial.println(robot.motor[LEFT].getDiameter());
+  Serial.println(robot.motor[LEFT].getDiameter()); //izpiše premer levega kolesa
 }
 ```
 
