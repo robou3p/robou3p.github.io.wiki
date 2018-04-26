@@ -17,12 +17,12 @@ Izhodni:
 ```C
 #include <Robot.h>
 void setup() {
-Serial.begin(9600);
+Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 void loop() {
-  robot.drive(5, 5);
-  Serial.println(robot.motor[LEFT].getCurrent());
-  Serial.println(robot.motor[RIGHT].getCurrent());
+  robot.drive(5, 5); //vozi po krožnici
+  Serial.println(robot.motor[LEFT].getCurrent()); //izpiše tok na levem motorju
+  Serial.println(robot.motor[RIGHT].getCurrent()); //izpiše tok na desnem motorju
 }
 ```
 ### Glej tudi
