@@ -15,7 +15,7 @@ robot.motor[LEFT ali RIGHT].resetDistance();
 ```C
 #include <Robot.h>
 
-float distance = 0;
+float distance = 0; //definira spremenljivko kot float in jo nastavi na 0
 
 void setup() {
 }
