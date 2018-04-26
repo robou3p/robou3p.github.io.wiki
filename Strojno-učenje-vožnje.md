@@ -171,8 +171,6 @@ void loop() {
   }   
 //__________________________________________________
 
-
-
 //__________________________________________________
 //CALCULATING LAP TIME
   timestamp_old=timestamp_new; //stores the time when the robot drives off the start/finish line for the previous lap
@@ -457,18 +455,30 @@ void loop() {
 
 ```
 ### Poglej tudi
-•	Serial.Begin()
-•	millis()
-•	bitRead()
-•	constrain()
-•	Serial1.print()
-•	Serial1.println()
-•	Abs()
-•	Break
 
-•	robot.line.calibrate()
-•	robot.motor[LEFT].setVoltage()
-•	robot.line.getOnLine()
-•	robot.line.getPosition()
-•	robot.drive()
+Serial.Begin()
+
+millis()
+
+bitRead()
+
+constrain()
+
+Serial1.print()
+
+Serial1.println()
+
+Abs()
+
+Break
+
+[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+
+[robot.motor[LEFT].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+
+[robot.line.getOnLine()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
+
+[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+
+[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
