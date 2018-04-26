@@ -18,13 +18,13 @@ Izhodni:
 #include <Robot.h>
 
 void setup() {
-  Serial.begin(9600);
+  Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 
 void loop() {
-  robot.drive(5, 0);
-  Serial.println(robot.motor[LEFT].getDistance());
-  Serial.println(robot.motor[RIGHT].getDistance());
+  robot.drive(5, 0); //vozi naravnost
+  Serial.println(robot.motor[LEFT].getDistance()); //izpiše prevoženo razdaljo levega kolesa
+  Serial.println(robot.motor[RIGHT].getDistance()); //izpiše prevoženo razdaljo desnega kolesa
 }
 ```
 
