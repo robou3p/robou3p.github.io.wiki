@@ -21,8 +21,8 @@ void setup() {
 }
 
 void loop() {
-  robot.motor[LEFT].setSpeed(6.28);
-  robot.motor[RIGHT].setSpeed(6.28);
+  robot.motor[LEFT].setSpeed(6.28); //nastavi hitrost levega motorja na 6.28 rad/s
+  robot.motor[RIGHT].setSpeed(6.28); //nastavi hitrost desnega motorja na 6.28 rad/s
 }
 ```
 
