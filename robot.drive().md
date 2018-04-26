@@ -23,7 +23,7 @@ void setup() {
 }
 
 void loop() {
-  robot.drive(5, 5);
+  robot.drive(5, 5);    //Robot se bo s temi nastavitvami peljal po krožnici.
 
 }
 ```
