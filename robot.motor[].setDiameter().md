@@ -18,15 +18,15 @@ Vhodni:
 #include <Robot.h>
 
 void setup() {
-  Serial.begin(9600);
+  Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 
 void loop() {
-  robot.motor[LEFT].setDiameter(0.03);
-  robot.drive(5, 0);
-  if(robot.motor[LEFT].getDistance() >= 5*robot.motor[LEFT].getDiameter()){
-    robot.drive(0, 0);
-    while (!robot.buttonPressed());
+  robot.motor[LEFT].setDiameter(0.03); //nastavi premer levega kolesa na 0.03 m
+  robot.drive(5, 0); //vozi naravnost
+  if(robot.motor[LEFT].getDistance() >= 2*pi*robot.motor[LEFT].getDiameter()){ //če se kolo zavrti 1x
+    robot.drive(0, 0); //ustavi vožnjo
+    while (!robot.buttonPressed()); //čaka na pritisk tipke
   }
 }
 ```
