@@ -10,9 +10,9 @@ Robot se lahko vozi naravnost ali pa kroži.
 
 Vhodni:
 
-`linear speed` - `v` - `float` Hitrost motorjev v m/s.
+`hitrost` - `v` - `float`
 
-`rotational speed` - `w` - `float` Krožna hitrost robota v rad/s.
+`hitrost kroženja` - `w` - `float`
 
 ### Primer kode
 
@@ -30,4 +30,4 @@ void loop() {
 
 ### Opombe
 
-Če robotu nastavimo `kotno hitrost` - `w` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` - `v` na 0 pa bo krožil na mestu. Če pa sta obe spremenljivki večji od nič, pa se bo peljal po krožnici.
+Če robotu nastavimo `hitrost kroženja` - `w` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` - `v` na 0 pa bo krožil na mestu.
