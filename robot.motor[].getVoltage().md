@@ -24,7 +24,7 @@ Serial.begin(9600);
 void loop() {
   robot.drive(5, 5); //vozi po krožnici
   Serial.println(robot.motor[LEFT].getVoltage()); //izpiše napetost na levem motorju
-  Serial.println(robot.motor[RIGHT].getVoltage()); //izpiše napetost na levem motorju
+  Serial.println(robot.motor[RIGHT].getVoltage()); //izpiše napetost na desnem motorju
 }
 ```
 
