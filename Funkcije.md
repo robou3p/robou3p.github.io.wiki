@@ -54,7 +54,7 @@
 
 `robot.line.setColor()`
 
-`robot.line.getOnLine()`
+[`robot.line.getOnLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
 
 `robot.line.setLength()`
 
