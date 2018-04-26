@@ -21,11 +21,11 @@ void setup() {
 }
 
 void loop() {
-  robot.drive(5, 0);
-  distance = robot.motor[LEFT].getDistance();
-  if(distance >= 0.1){
-    robot.motor[LEFT].resetDistance();
-    robot.beep(400, 200);
+  robot.drive(5, 0); //vozi naravnost
+  distance = robot.motor[LEFT].getDistance(); //prevožena razdalje levega kolesa
+  if(distance >= 0.1){ //če je razdalja več ali enako 0.1 m
+    robot.motor[LEFT].resetDistance(); //ponastavi razdaljo levega kolesa
+    robot.beep(400, 200); //Zaigra frekvenco 400 za 200 miliseknud
   }
 }
 ```
