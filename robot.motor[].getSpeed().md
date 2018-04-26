@@ -18,7 +18,7 @@ Izhodni:
 #include <Robot.h>
 
 void setup() {
-Serial.begin(9600);
+Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 
 void loop() {
