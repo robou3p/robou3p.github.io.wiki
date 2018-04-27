@@ -31,7 +31,7 @@ void loop() {
 
 ### Glej tudi
 
-`robot.buttonPressed`
+`robot.buttonPressed()`
 
 ### Opombe
 Da odpremo serijski monitor, najprej naložimo program na robotka, nato pa kliknemo na ikono s sliko povečevalnega stekla, ki se nahaja v desnem zgornjem kotu Artuino programa. Serijski monitor je potrebno ponovno zagnati vsakič, ko se koda na robotka naloži na novo.
