@@ -12,7 +12,7 @@
 
 [`robot.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.battery())
 
-[`robot.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.setWidth())
+[`robot.setWidth()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.setWidth())
 
 ### Motor
 
