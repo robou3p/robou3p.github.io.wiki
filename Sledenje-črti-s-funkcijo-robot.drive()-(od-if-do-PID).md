@@ -352,7 +352,7 @@ void loop() {
   difference = error - old_error;
   old_error = error;
 
-  rotate = - 1 * error - 0.5 * integral - 0.5 * difference; //odmik, integral in ____ pomnožimo s svojimi konstantami -> večja vrednost rotate pomeni močnejše zavijanje
+  rotate = - 1 * error - 0.5 * integral - 0.5 * difference; //odmik, integral in spremembo odmika pomnožimo s svojimi konstantami -> večja vrednost rotate pomeni močnejše zavijanje
 
   robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
