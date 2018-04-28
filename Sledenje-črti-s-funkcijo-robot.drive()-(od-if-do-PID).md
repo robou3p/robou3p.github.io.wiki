@@ -1,8 +1,10 @@
-### 1. način
+# 1. način
 
-Blablalba
+### Opis
 
-## Koda
+Blablabla
+
+### Koda
 
 ```C
 #include <Robot.h>
@@ -38,7 +40,7 @@ void loop() {
   }
 }
 ```
-## Poglej tudi
+### Poglej tudi
 
 [robot.buttonPressed()]
 
@@ -52,16 +54,16 @@ void loop() {
 
 [robot.drive()]
 
-## Opombe
+### Opombe
 
 BlaBla
 
 
-#### 2. NAČIN
+# 2. NAČIN
 
 Blablalba
 
-## Koda
+### Koda
 
 ```C
 #include <Robot.h>
@@ -98,7 +100,7 @@ void loop() {
   robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
 ```
-## Poglej tudi
+### Poglej tudi
 
 [robot.buttonPressed()]
 
@@ -112,7 +114,7 @@ void loop() {
 
 [robot.drive()]
 
-## Opombe
+### Opombe
 
 BlaBla
 
