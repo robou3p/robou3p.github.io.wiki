@@ -71,6 +71,7 @@ Blablalba
 int sensor_left_side = 0; //definicija spremenljivke, ki govori o stanju levega senzorja
 int sensor_right_side = 0; //definicija spremenljivke, ki govori o stanju levega senzorja
 int rotate = 0; //definicija spremenljivke, ki govori o rotaciji robota
+
 void setup() {
   while (!robot.buttonPressed()); //čaka na pritisk tipke
   delay(250); //250 ms
