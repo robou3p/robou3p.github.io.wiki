@@ -1,4 +1,4 @@
-## 1. način
+### 1. način
 
 Blablalba
 
