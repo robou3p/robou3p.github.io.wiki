@@ -1,8 +1,5 @@
 ### 1. NAČIN
 
-
-## Opis
-
 Blablalba
 
 ## Koda
@@ -55,15 +52,12 @@ void loop() {
 
 [robot.drive()]
 
-##Opombe
+## Opombe
 
 BlaBla
 
 
 #### 2. NAČIN
-
-
-## Opis
 
 Blablalba
 
@@ -118,7 +112,7 @@ void loop() {
 
 [robot.drive()]
 
-##Opombe
+## Opombe
 
 BlaBla
 
