@@ -1,4 +1,5 @@
-#### 1. NAČIN
+### 1. NAČIN
+
 
 ## Opis
 
@@ -43,17 +44,24 @@ void loop() {
 ## Poglej tudi
 
 [robot.buttonPressed()]
+
 [robot.motor[].setVoltage()]
+
 [robot.line.calibrate()]
+
 [robot.line.getPosition()]
+
 [bitRead()]
+
 [robot.drive()]
 
 ##Opombe
 
 BlaBla
 
+
 #### 2. NAČIN
+
 
 ## Opis
 
@@ -99,10 +107,15 @@ void loop() {
 ## Poglej tudi
 
 [robot.buttonPressed()]
+
 [robot.motor[].setVoltage()]
+
 [robot.line.calibrate()]
+
 [robot.line.getPosition()]
+
 [bitRead()]
+
 [robot.drive()]
 
 ##Opombe
