@@ -33,6 +33,7 @@ void loop() {
 ### Glej tudi
 
   `robot.setWidth()`
+
   `robot.motor[].setDiameter()`
 
 ### Opombe
