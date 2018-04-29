@@ -23,10 +23,17 @@ void setup() {
 }
 
 void loop() {
-  robot.drive(5, 5);    //Robot se bo s temi nastavitvami peljal po krožnici.
+  robot.setWidth(0.086);  //Nastavi ratdaljo med kolesi robota na 0.086m oz. 8.6cm.
+  robot.motor[LEFT].setDiameter(0.03);  //Nastavimo premer levega kolesa na 0.03m oz. 3cm.
+  robot.motor[RIGHT].setDiameter(0.03); //Nastavimo premer desnega kolesa na 0.03m oz. 3cm.
+  robot.drive(0.2, 3.14);   //Robot se bo s temi nastavitvami peljal po krožnici.
 
 }
 ```
+### Glej tudi
+
+  `robot.setWidth()`
+  `robot.motor[].setDiameter()`
 
 ### Opombe
 
