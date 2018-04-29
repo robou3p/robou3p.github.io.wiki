@@ -2,7 +2,7 @@
 
 ### Opis
 
-Blablabla
+Gre za najenostavnejši način sledenja črti. Kot vedno je potrebno pred vožnjo robota kalibrirati, kar storimo v void.setup(). V vodi.loop() pa je program za slednje črti. Pri tem načinu uporabljamo le 2 senzorja, enega na levi in enega na desni strani robota. Program deluje tako, da preverimo ali je kateri izmed senzorjev na črti. Če je na črti levi senzor, robot začne zavijati levo. Če je na črti desni senzor, robot začne zavijati desno. V primeru, da noben izmed senzorjev ni na črti, robot vozi naravnost.
 
 ### Koda
 
@@ -61,7 +61,7 @@ BlaBla
 
 # 2. NAČIN
 
-Blablalba
+Delovanje tega programa je zelo podobno tistemu v 1. načinu. Namesto, da v if stavkih vsakič posebej uporabimo funkcijo drive, tu raje spreminjamo le spremenljivko rotate. Ta govori o zavijanju robota. V funkciji robot.drive() jo na koncu uporabimo, da začne robot zavijati v pravo smer. Spremenljivka rotate v vsakem loop-u postavljena na 0, saj ne želimo, da se v njej akumulirajo vrednosti iz prejšnjih loop-ov.
 
 ### Koda
 
@@ -122,7 +122,7 @@ BlaBla
 
 # 3. NAČIN
 
-Blablalba
+Pri tem načinu začnemo spremljati stanja vseh 8 senzorjev na robotu. Podobno kot pri 2. načinu spreminjamo spremenljivko rotate. Ta na koncu programa v funkciji robot.drive() določa, kakšno je zavijanje robota. Razlika od 2. načina je ta, da glede na to kateri senzor je na črti, prištevamo/odštevamo različne vrednosti. Ko je v stiku s črto eden izmed najbolj notranjih senzorjev na levi ali desni, spremenljivki rotate prištejemo/odštejemo le vrednost 5. Sredina robota v tem primeru ni daleč od črte, zato ni potrebno zaviti veliko. Če pa je v stiku s črto eden izmed najbolj zunanjih senzorjev na levi ali desni pa se prišteje/odšteje vrednost 35. Sredina robot je takrat namreč daleč od črte, zato je potrebno zaviti močno.
 
 ### Koda
 
