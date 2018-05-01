@@ -33,4 +33,4 @@ void loop() {
 `robot.drive()`
 
 ### Opombe
-Če robotku zamenjamo kolesa s širšimi, mu je potrebno ponovno nastaviti pravilno širino, saj tako zagotovimo, da se bo res peljal z nastavitvami, ki mu jih predpišemo, čeuporabimo funkcijo `robot.drive()`.
+Če robotku zamenjamo kolesa s širšimi ali ožjimi, mu je potrebno ponovno nastaviti pravilno širino s funkcijo `robot.setWidth()`, saj tako zagotovimo, da bo res krožil s hitrostjo, ki mu jih predpišemo. Funkcijo se lahko uporabi le, če na robotka namestimo druga kolesa, saj je v knjižnici že zapisana osnovna širina 0.086m, ki bo uporabljena, če širine ne spremenimo ročno.
