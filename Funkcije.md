@@ -46,7 +46,7 @@
 
 [`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
-`robot.line.getAngle()`
+[`robot.line.getAngle()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getAngle())
 
 `robot.line.setThresholdLine()`
 
