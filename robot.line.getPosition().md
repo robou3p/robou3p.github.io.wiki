@@ -33,4 +33,10 @@ void loop() {
 
 ### Glej tudi
 
+`robot.beep(frequency, duration)`
+
+`robot.buttonPressed()`
+
+`robot.line.calibrate()`
+
 ### Opombe
