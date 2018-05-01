@@ -18,13 +18,11 @@ Vhodni:
 #include <Robot.h>
 
 void setup() {
-  // put your setup code here, to run once:
-  robot.setWidth(0.086);      //nastavimo širino med kolesi na 0.086m
+  robot.setWidth(0.086);      //Nastavimo širino med kolesi na 0.086m.
 }
 
 void loop() { 
-  // put your main code here, to run repeatedly:
-  robot.drive(0.25, 3.14);    //robotek se bo s temi nastavitvami peljal po krožnici
+  robot.drive(0.25, 3.14);    //Robotek se bo s temi nastavitvami peljal po krožnici.
 }
 ```
 
