@@ -4,7 +4,7 @@ Naredi kalibracijo senzorja za črto. Med kalibracijo moramo vsakega izmed senzo
 
 ### Klic
 
-`robot.line.calibrate(duration);`
+`robot.line.calibrate(duration)`
 
 ### Parametri
 
