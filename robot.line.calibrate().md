@@ -33,7 +33,7 @@ void loop() {
 
 ### Glej tudi
 
-`robot.beep(frequency, time)`
+`robot.beep(frequency, duration)`
 
 `robot.buttonPressed()`
 
