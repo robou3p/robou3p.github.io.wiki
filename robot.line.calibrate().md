@@ -18,7 +18,7 @@ Vhodni:
 #include <Robot.h>
 
 void setup() {
-  robot.beep(440, 100);             //ob prižigu robot zapiska s frekvenco 440Hz za 100milisekund
+  robot.beep(440, 100);            //ob prižigu robot zapiska s frekvenco 440Hz za 100milisekund
   while(!robot.buttonPressed());   //dokler gumb 2 na robotu ni pritisnjen se ne izvede nič nato pa
   robot.line.calibrate(5000);      //kalibiramo 5 sekund
   robot.beep(440, 100);            //po koncu kalibracije robotek spet zapiska
