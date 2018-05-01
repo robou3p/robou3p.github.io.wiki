@@ -34,7 +34,9 @@ void loop() {
 ### Glej tudi
 
 `robot.beep(frequency, time)`
+
 `robot.buttonPressed()`
+
 `robot.line.getPosition()`
 
 ### Opombe
