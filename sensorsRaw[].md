@@ -46,3 +46,4 @@ void loop() {
 
 
 ### Opombe
+Za pregled vrednosti vseh senzorjev je v primeru kode uporabljena for zanka
