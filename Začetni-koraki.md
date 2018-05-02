@@ -2,27 +2,33 @@
 #### Prenos inštalacijske datoteke
 Najprej moramo obiskati spletno stran: https://www.arduino.cc/en/Main/Software in izbrati povezavo glede na naš operacijski sistem.
 Če je to windows potem izberemo povezavo označeno na sliki:
+
 ![Download](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/download.png)
 
 Izberemo možnost "JUST DOWNLOAD" in datoteka se začne prenašati.
 
 #### Namestitev razvojnega okolja
 Ko zaženemo program pritiskamo "next" dokler ne pridemo do naslednjega okna:
+
 ![instal1](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/instal1.png)
 
 Tu obkljukamo vse in nato nadaljujemo.
 Nato izberemo lokacijo na katero bomo namestili razvojno okolje
+
 ![instal2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/instal2.png)
 
 #### Omogočanje povezave med računalnikom in Arduinom:
 Najprej moramo izbrati katero arduino ploščico uporabljamo (za robota je to Arduino/Genuino Micro).
+
 ![povezava1](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava1.png)
 
 Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na katerega se je povezala naša ploščica
+
 ![povezava2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava2.png)
 
 ### 2 Nalaganje programske knjižnice
 Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v This PC/Documents/Arduino/libraries
+
 ![knjiznica](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/knjiznica.png)
 
 ### 3 Prvi program
