@@ -4,7 +4,7 @@ Vrne napetost na izbranem motorju.
 
 ### Klic
 
-'robot.motor[LEFT ali RIGHT].getVoltage();'
+`robot.motor[LEFT ali RIGHT].getVoltage();`
 
 ### Parametri
 
