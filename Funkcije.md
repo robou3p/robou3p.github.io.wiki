@@ -60,7 +60,7 @@
 
 ### Senzorji razdalje
 
-[`robot.distance.readRaw()`](https://github.com/robou3p/robou3p.github.io/wiki/readRaw)
+[`robot.distance.readRaw()`](https://github.com/robou3p/robou3p.github.io/wiki/readRaw())
 
 [`robot.distance.sensorsRaw[]`](https://github.com/robou3p/robou3p.github.io/wiki/sensorsRaw%5B%5D)
 
