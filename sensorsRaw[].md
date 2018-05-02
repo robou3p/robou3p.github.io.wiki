@@ -4,7 +4,7 @@ sensorsRaw[] je javna spremenljivka knjižnice Distance v katero se shranjujejo 
 
 ### Klic
 
-`senzor1 = robot.distance.sensorsRaw[0];`  Prikazan je klic za en senzor medtem ko jih je na robotu 6.
+`senzor1 = robot.distance.sensorsRaw[0];`  <br/>Prikazan je klic za en senzor medtem ko jih je na robotu 6.
 
 ### Parametri
 
