@@ -1,7 +1,7 @@
 ### Opis
 
 readRaw je funkcija knjižnice Distance, ki prebere vrednost na senzorjih za zaznavanje oddaljenosti robota od ovire.
-Vrednosti nato shrani v javno (public) spremenljivko ['sensorsRaw']().
+Vrednosti nato shrani v javno (public) spremenljivko [sensorsRaw](https://github.com/robou3p/robou3p.github.io/wiki/sensorsRaw%5B%5D).
 Možne vrednosti: [0-1023].
 
 ### Klic
