@@ -4,40 +4,45 @@ sensorsRaw[] je javna spremenljivka knjižnice Distance v katero se shranjujejo 
 
 ### Klic
 
-senzor1 = robot.distance.sensorsRaw[0];
-Prikazan je klic za en senzor
+`senzor1 = robot.distance.sensorsRaw[0];`
+Prikazan je klic za en senzor medtem ko jih je na robotu 6.
 
 ### Parametri
 
 Izhodni:
 
-`float` Napetost na motorju v voltih.
+`int16_t` V spremenljivki so shranjena števila 0-1023
 
 ### Primer kode
 
 ```C
+#include <Distance.h>
 #include <Robot.h>
-
+float senzor[6];
 void setup() {
-Serial.begin(9600); //nastavi hitrost prenosa podatkov
 }
 
 void loop() {
-  robot.drive(5, 5); //vozi po krožnici
-  Serial.println(robot.motor[LEFT].getVoltage()); //izpiše napetost na levem motorju
-  Serial.println(robot.motor[RIGHT].getVoltage()); //izpiše napetost na desnem motorju
+  robot.distance.readRaw();//Robot prebere vrednosti na senzorjih.
+  for (int i = 0; i < 6; i++)
+  {
+      senzor[i] = robot.distance.sensorsRaw[i];//Iz javne spremenljivke knjižnice prepišemo vrednosti v našo spremenljivko.
+  }
+  for (int i = 0; i < 6; i++)
+  {
+      Serial.print("senzor ");  //Izpis vrednosti na senzorjih
+      Serial.print(i);          //
+      Serial.print(": ");       //
+      Serial.println(senzor[i]);//
+  }
+  Serial.print("\n");
+  delay(1000);//Počakamo 1 sekundo za lažje branje izpisanih podatkov.
 }
 ```
 
 ### Glej tudi
 
-`robot.drive()`
-
-`robot.setVoltage()`
-
-`Serial.begin()`
-
-`Serial.println()`
+`robot.distance.readRaw()`
 
 
 ### Opombe
