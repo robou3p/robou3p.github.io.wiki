@@ -41,7 +41,7 @@ void loop() {
 
 ### Glej tudi
 
-`robot.distance.readRaw()`(https://github.com/robou3p/robou3p.github.io/wiki/readRaw())
+[`robot.distance.readRaw()`](https://github.com/robou3p/robou3p.github.io/wiki/readRaw())
 
 
 ### Opombe
