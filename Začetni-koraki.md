@@ -18,7 +18,7 @@ Nato izberemo lokacijo na katero bomo namestili razvojno okolje
 ![instal2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/instal2.png)
 
 #### Omogočanje povezave med računalnikom in Arduinom:
-Najprej moramo izbrati katero arduino ploščico uporabljamo (za robota je to Arduino/Genuino Micro).
+Najprej moramo izbrati katero arduino ploščico uporabljamo (za robota je to `Arduino/Genuino Micro`).
 
 ![povezava1](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava1.png)
 
@@ -27,9 +27,9 @@ Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na k
 ![povezava2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava2.png)
 
 ### 2 Nalaganje programske knjižnice
-Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v This PC/Documents/Arduino/libraries
+Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v `This PC/Documents/Arduino/libraries`
 
-![knjiznica](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/knjiznica.png)
+![knjiznica](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/knjiznca.png)
 
 ### 3 Prvi program
 
