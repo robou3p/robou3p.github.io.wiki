@@ -1,10 +1,10 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverjanju mora uporabnik v X, Y in Z smeri preseči kotno hitrost 1 rad/s (glej opombe spodaj). To doseže s premikanjem robota v različnih smereh. Na monitor se vsakih 0,2 s izpisujejo meritve v realnem času za lažjo orientacijo. Če se meritev v določeni smeri ne izpisuje več, to pomeni da je bil prag v tej smeri presežen. Ko izginejo izpisi vseh treh smeri je test uspešen. Če senzorji ne delujejo, se izpiše sporočilo o napaki. Test lahko med izvajanjem prekinete s pritiskom gumba na robotu.
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Robota se najprej postavi na prazno mizo ali tla, nato pa je potrebno pred vse senzorje postaviti še steno labirinta. Tako senzorji odčitajo maksimalne in minimalne vrednosti razdalje. Te vrednosti se ob koncu izpišejo na zaslon.
 
 ### Klic
 
-`test.gyro();`
+`test.distance();`
 
 ### Parametri
 
@@ -23,7 +23,7 @@ brez
 void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.gyro(); //zažene test žiroskopa
+  test.distance(); //zažene test senzorjev bližine
 }
 
 void loop() {
@@ -33,16 +33,10 @@ void loop() {
 
 ### Glej tudi
 
-[`robot.imu.begin()`]()
+[`readRaw()`](https://github.com/robou3p/robou3p.github.io/wiki/readRaw())
 
-[`robot.imu.readSensor()`]()
-
-[`robot.imu.getGyroX_rads()`]()
-
-[`robot.imu.getGyroY_rads()`]()
-
-[`robot.imu.getGyroZ_rads()`]()
+[`sensorsRaw[]`](https://github.com/robou3p/robou3p.github.io/wiki/sensorsRaw%5B%5D)
 
 ### Opombe
 
-Žiroskop deluje tako, da v stacionarnem stanju (ni premikanja) vrača vrednost 0.0 rad/s v vseh treh smereh. Podaja torej kotno hitrost v radianih na sekundo.
+Test je potrebno izvajati pri svetlobnih pogojih, pri katerih bo kasneje robot deloval. Na meritve vpliva vsa svetloba iz okolice, zato naj po meritvi, zaradi zagotavljanja optimalnega delovanja, svetlobni pogoji ostanejo nespremenjeni. Maksimalne in minimalne vrednosti se razlikujejo od senzorja do senzorja, kar je povsem normalno. Za oznake senzorjev na roboti si oglejte skico robota.
