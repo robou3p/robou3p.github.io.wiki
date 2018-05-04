@@ -9,6 +9,7 @@ Funkcija preveri ali se motor pravilno vrti v obe smeri. Pri z vhodnim parametro
 ### Parametri
 
 Vhodni:
+
 `'L'` - `char` Test levega motorja.
 
 `'R'` - `char` Test desnega motorja.
