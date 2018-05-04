@@ -92,9 +92,7 @@
 ### Test
 [`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
 
-`test.leftMotor()`
-
-`test.rightMotor()`
+[`test.motor()`](https://github.com/robou3p/robou3p.github.io/wiki/test.motor())
 
 [`test.buzzer()`](https://github.com/robou3p/robou3p.github.io/wiki/test.buzzer())
 
