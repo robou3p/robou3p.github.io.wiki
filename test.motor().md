@@ -10,6 +10,7 @@ Funkcija preveri ali se motor pravilno vrti v obe smeri. Pri z vhodnim parametro
 
 Vhodni:
 `'L'` - `char` Test levega motorja.
+
 `'R'` - `char` Test desnega motorja.
 
 Izhodni:
@@ -36,6 +37,12 @@ void loop() {
 ### Glej tudi
 
 [`robot.motor[].getVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getVoltage())
+
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+
+[`robot.motor[].getSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getSpeed())
+
+[`robot.motor[].setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
 ### Opombe
 
