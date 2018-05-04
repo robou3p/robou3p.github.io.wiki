@@ -1,15 +1,16 @@
 ### Opis
 
-Funkcija na serijski monitor izpiše napetost baterije v V. Če baterija ni vstavljena, funkcija izpiše opozorilo o napaki.
+Funkcija preveri ali se motor pravilno vrti v obe smeri. Pri z vhodnim parametrom funkciji povemo, katerega od motorjev naj testira. Parameter podamo v skladu s spodaj prikazano sintakso. V primeru pravilnega delovanja bo to izpisano na serijskem monitorju. Prav tako funkcija vrne sporočilo o napaki če test ni uspešen. Najprej se preveri vrtenje motorja naprej, nato pa še vrtenje nazaj.
 
 ### Klic
 
-`test.battery();`
+`test.motor('L');`
 
 ### Parametri
 
 Vhodni:
-brez
+`'L'` - `char` Test levega motorja.
+`'R'` - `char` Test desnega motorja.
 
 Izhodni:
 brez
@@ -23,7 +24,8 @@ brez
 void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.battery(); //enkrat preveri napetost baterije
+  test.motor('L'); //preveri delovanje levega motorja
+  test.motor('R'); //preveri delovanje desnega motorja
 }
 
 void loop() {
@@ -33,7 +35,8 @@ void loop() {
 
 ### Glej tudi
 
-[`robot.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.battery())
+[`robot.motor[].getVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getVoltage())
 
 ### Opombe
 
+Med samim izvajanjem testa naj bo robot v zraku, da se ne bo odpeljal z mize. Levi motor je tisti, ki je bližje priključka za USB.
