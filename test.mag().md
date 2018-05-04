@@ -21,6 +21,7 @@ brez
 #include <Test.h>
 
 void setup() {
+  robot.imu.begin();
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
   test.mag(); //enkrat izpiše meritev magnetnega polja v vseh treh smereh
