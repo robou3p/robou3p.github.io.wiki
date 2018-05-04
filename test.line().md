@@ -1,10 +1,10 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverjanju mora uporabnik v X, Y in Z smeri preseči kotno hitrost 1 rad/s (glej opombe spodaj). To doseže s premikanjem robota v različnih smereh. Na monitor se vsakih 0,2 s izpisujejo meritve v realnem času za lažjo orientacijo. Če se meritev v določeni smeri ne izpisuje več, to pomeni da je bil prag v tej smeri presežen. Ko izginejo izpisi vseh treh smeri je test uspešen. Če senzorji ne delujejo, se izpiše sporočilo o napaki. Test lahko med izvajanjem prekinete s pritiskom gumba na robotu.
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej se naredi kalibracija senzorjev, ki traja 5 sekund in se začne in konča s piskom (glej video o kalibraciji). Nato mora uporabnik premakniti črto na določeno mesto pod robotom. Ko je dosežena željena lokacija črte bo robot zapiskal. Če imate naprimer črto pod levim bokom robota in robot ne zapaiska in na zaslon izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti ali senzorji pravilno delujejo. 
 
 ### Klic
 
-`test.gyro();`
+`test.line();`
 
 ### Parametri
 
@@ -23,7 +23,7 @@ brez
 void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.gyro(); //zažene test žiroskopa
+  test.line(); //zažene test senzorjev črte
 }
 
 void loop() {
@@ -33,16 +33,10 @@ void loop() {
 
 ### Glej tudi
 
-[`robot.imu.begin()`]()
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-[`robot.imu.readSensor()`]()
-
-[`robot.imu.getGyroX_rads()`]()
-
-[`robot.imu.getGyroY_rads()`]()
-
-[`robot.imu.getGyroZ_rads()`]()
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
 ### Opombe
 
-Žiroskop deluje tako, da v stacionarnem stanju (ni premikanja) vrača vrednost 0.0 rad/s v vseh treh smereh. Podaja torej kotno hitrost v radianih na sekundo.
+Celoten test mora biti opravljen pri nespremenjenih svetlobnih pogojih, saj so senzorji občutljivi na okoliško svetlobo. Zato se vedno znova na začetku opravi kalibracijo.
