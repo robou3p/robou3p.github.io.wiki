@@ -221,7 +221,7 @@ BlaBla
 
 # 4. NAČIN
 
-Blablalba
+Temu načinu krmiljenja pravimo P krmiljenje. Koda spodaj je precej krajša od kode v 3. primeru, čeprav je njun pomen zelo podoben. Kot v prejšnjih primerih spreminjamo spremenljivko rotate tako, da če je robot preveč na levi zavije desno. Razlika pa je v tem, da pri tem načinu ne spremljamo stanja posameznih senzorjev. Raje uporabimo kar funkcijo `robot.line.getPosition()`, ki vrne odmik črte od sredine robota. Iz odmika lahko ugotovimo v katero smer in kako močno zaviti. Če je odmik od sredine velik mora robot močno zaviti. Vrednost odmika je pomnožena s konstanto -1 (označujemo jo tudi s kp). To pa zato, da robot zavije desno, ko je preveč na levi, in ne obratno. Konstanta kp določa, hitrost odziva na odmik robota. Prevelika vrednost povzroči nestabilno vožnjo (premočno zavijanje), premajhna pa prepočasen odziv in padec iz črte (premajhno zavijanje).
 
 ### Koda
 
@@ -270,7 +270,7 @@ BlaBla
 
 # 5. NAČIN
 
-Blablalba
+Temu načinu krmiljenja pravimo PI krmiljenje. Koda je podobna tisti iz 4. načina, le da izračunamo še integral napake in ga uporabimo za izračun spremenljivke rotate. Integral izračunamo tako, da seštevamo vse prejšnje odmike. To povzroči, da sčasoma seštevek majhnih odmikov postane dovolj velik, s čimer se tudi majhne odmike popravi. Integral omejimo, saj bi v nasprotnem primeru njegova vrednost lahko preveč narasla. Pri izračunu spremenljivke rotate tudi integral pomnožimo s konstanto (ki). 
 
 ### Koda
 
@@ -321,7 +321,7 @@ BlaBla
 
 # 6. NAČIN
 
-Blablalba
+Temu načinu krmiljenja pravimo PID krmiljenje. Kodi iz 5. načina tu dodamo še spremembo odmika, ki je izračunana iz prejšnjega in zdajšnjega odmika od sredine robota. Kadar je sprememba odmika velika se bo precej spremenila tudi spremenljivka rotate. Tudi sprememba odmika je pomnožena s konstanto - 0.5 (kd). Z dodatkom tega faktorja h krmiljenju zmanjšamo nihanje robota. Prav tako to omogoči povečanje koeficienta kp, kar zagotovi hitrejši odziv. 
 
 ### Koda
 
