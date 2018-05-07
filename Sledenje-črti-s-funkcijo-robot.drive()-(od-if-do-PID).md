@@ -54,10 +54,6 @@ void loop() {
 
 [robot.drive()]
 
-### Opombe
-
-BlaBla
-
 
 # 2. NAČIN
 
@@ -116,8 +112,6 @@ void loop() {
 [robot.drive()]
 
 ### Opombe
-
-BlaBla
 
 
 # 3. NAČIN
@@ -214,10 +208,6 @@ void loop() {
 
 [robot.drive()]
 
-### Opombe
-
-BlaBla
-
 
 # 4. NAČIN
 
@@ -262,10 +252,6 @@ void loop() {
 [robot.line.getPosition()]
 
 [robot.drive()]
-
-### Opombe
-
-BlaBla
 
 
 # 5. NAČIN
@@ -313,10 +299,6 @@ void loop() {
 [robot.line.getPosition()]
 
 [robot.drive()]
-
-### Opombe
-
-BlaBla
 
 
 # 6. NAČIN
@@ -369,6 +351,3 @@ void loop() {
 
 [robot.drive()]
 
-### Opombe
-
-BlaBla
