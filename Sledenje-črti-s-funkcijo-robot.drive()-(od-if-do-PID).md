@@ -55,6 +55,7 @@ void loop() {
 [robot.drive()]
 
 
+
 # 2. NAČIN
 
 Delovanje tega programa je zelo podobno tistemu v 1. načinu. Namesto, da v if stavkih vsakič posebej uporabimo funkcijo drive, tu raje spreminjamo le spremenljivko rotate. Ta govori o zavijanju robota. V funkciji robot.drive() jo na koncu uporabimo, da začne robot zavijati v pravo smer. Spremenljivka rotate v vsakem loop-u postavljena na 0, saj ne želimo, da se v njej akumulirajo vrednosti iz prejšnjih loop-ov.
@@ -111,7 +112,6 @@ void loop() {
 
 [robot.drive()]
 
-### Opombe
 
 
 # 3. NAČIN
@@ -209,6 +209,7 @@ void loop() {
 [robot.drive()]
 
 
+
 # 4. NAČIN
 
 Temu načinu krmiljenja pravimo P krmiljenje. Koda spodaj je precej krajša od kode v 3. primeru, čeprav je njun pomen zelo podoben. Kot v prejšnjih primerih spreminjamo spremenljivko rotate tako, da če je robot preveč na levi zavije desno. Razlika pa je v tem, da pri tem načinu ne spremljamo stanja posameznih senzorjev. Raje uporabimo kar funkcijo `robot.line.getPosition()`, ki vrne odmik črte od sredine robota. Iz odmika lahko ugotovimo v katero smer in kako močno zaviti. Če je odmik od sredine velik mora robot močno zaviti. Vrednost odmika je pomnožena s konstanto -1 (označujemo jo tudi s kp). To pa zato, da robot zavije desno, ko je preveč na levi, in ne obratno. Konstanta kp določa, hitrost odziva na odmik robota. Prevelika vrednost povzroči nestabilno vožnjo (premočno zavijanje), premajhna pa prepočasen odziv in padec iz črte (premajhno zavijanje).
@@ -252,6 +253,7 @@ void loop() {
 [robot.line.getPosition()]
 
 [robot.drive()]
+
 
 
 # 5. NAČIN
@@ -299,6 +301,7 @@ void loop() {
 [robot.line.getPosition()]
 
 [robot.drive()]
+
 
 
 # 6. NAČIN
