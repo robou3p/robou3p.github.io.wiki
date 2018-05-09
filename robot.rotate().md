@@ -32,6 +32,6 @@ void loop() {
 ### Opombe
 
 Možni koti zasuka so:
- -
- -
- -
+   -
+   -
+   -
