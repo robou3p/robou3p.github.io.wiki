@@ -1,16 +1,18 @@
 ### Opis
 
-Funkcija rotacije robota.
+Robot se na mestu zasuka za kot, ki mu ga navedemo.
 
 ### Klic
 
-`robot.rotate(voltage);`
+`robot.rotate(angle);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`angle` tipa `float`: Kot zasuka robotka v stopinjah.
 
-`voltage` - `float` Napetost za motorja.
+### Izhod
+
+Zasuk robotka.
 
 ### Primer kode
 
@@ -21,10 +23,7 @@ void setup() {
 }
 
 void loop() {
-  robot.rotate(TORIGHT); // zavijaj desno
-  delay(600); // 0.6 sekunde
-  robot.rotate(TOLEFT); //zavijaj desno
-  delay(600); // 0.6 sekunde
+
 }
 ```
 
@@ -32,4 +31,7 @@ void loop() {
 
 ### Opombe
 
-`TOLEFT` za rotacijo levo in `TORIGHT` za rotacijo desno.
+Možni koti zasuka so:
+ -
+ -
+ -
