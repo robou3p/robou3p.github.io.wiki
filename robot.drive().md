@@ -32,9 +32,9 @@ void loop() {
 ```
 ### Glej tudi
 
-  `robot.setWidth()`
+  [`robot.setWidth()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.setWidth())
 
-  `robot.motor[].setDiameter()`
+  [`robot.motor[].setDiameter()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setDiameter())
 
 ### Opombe
 
