@@ -33,6 +33,8 @@ void loop() {
 
 ### Glej tudi
 
+[`robot.go()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
+
 ### Opombe
 
 Možni koti zasuka so: 15°, 30°, 45°, 60°, 75°, 90°, 180°
