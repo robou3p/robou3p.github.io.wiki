@@ -6,13 +6,13 @@ Zapiska s podano frekvenco in trajanjem.
 
 `robot.beep(frequency, duration);`
 
-###Vhodni parametri
+### Vhodni parametri
 
 `frequency` - `int`: Frekvenca v Hz.
 
 `duration` - `int`: Trajanje v ms.
 
-###Izhod
+### Izhod
 
 Zvok iz piskača.
 
