@@ -12,7 +12,7 @@ Brez.
 
 ### Izhod
 
-`voltage` tipa `float`: Napetost baterije v voltih.
+Tipa `float`: Napetost baterije v voltih.
 
 ### Primer kode
 
