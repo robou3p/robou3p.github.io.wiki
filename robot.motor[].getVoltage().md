@@ -4,11 +4,13 @@ Vrne napetost na izbranem motorju.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].getVoltage();`
+`robot.motor[motor].getVoltage();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+`motor` - LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
+
+### Izhod
 
 `float` Napetost na motorju v voltih.
 
@@ -30,13 +32,13 @@ void loop() {
 
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`robot.setVoltage()`
+[`robot.setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-`Serial.begin()`
+[`Serial.begin()`](https://www.arduino.cc/en/serial/begin)
 
-`Serial.println()`
+[`Serial.println()`](https://www.arduino.cc/en/Serial/Println)
 
 
 ### Opombe
