@@ -30,7 +30,7 @@ void loop() {
 
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
 ### Opombe
 Če robotku zamenjamo kolesa s širšimi ali ožjimi, mu je potrebno v `void setup`ponovno nastaviti pravilno širino s funkcijo `robot.setWidth()`, saj tako zagotovimo, da bo res krožil s hitrostjo, ki mu jih predpišemo. Funkcijo se lahko uporabi le, če na robotka namestimo druga kolesa, saj je v knjižnici že zapisana osnovna širina 0.086m, ki bo uporabljena, če širine ne spremenimo ročno.
