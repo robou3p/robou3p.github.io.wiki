@@ -6,9 +6,11 @@ Vrne stanje tipke.
 
 `robot.buttonPressed();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+Brez.
+
+###Izhod
 
 `int` Stanje tipke: 1 (true), ko je pritisnjena in 0 (false), ko ni.
 
