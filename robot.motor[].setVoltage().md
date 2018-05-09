@@ -4,13 +4,17 @@ Nastavi napetost na izbranem motorju.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setVoltage(voltage);`
+`robot.motor[motor].setVoltage(voltage);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`motor` - LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
 `voltage` - `float` Napetost za motor, med -5.0 in 5.0 volti.
+
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
@@ -32,6 +36,6 @@ void loop() {
 
 ### Glej tudi
 
-`delay()`
+[`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
 ### Opombe
