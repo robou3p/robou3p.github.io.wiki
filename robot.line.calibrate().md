@@ -28,8 +28,8 @@ void setup() {
 }
 
 void loop() {                     
-  float crta = robot.line.getPosition();  //v spremenljivko "crta" se zapiše  pozicija robotka 
-  Serial.println(crta);                   //nato pa se ta izpiše v serijskemu monitorju
+  float crta = robot.line.getPosition(); //v spremenljivko "crta" se zapiše  pozicija robotka 
+  Serial.println(crta); //nato pa se ta izpiše v serijskemu monitorju.
 }
 ```
 
