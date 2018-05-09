@@ -10,7 +10,7 @@ Vrne stanje tipke.
 
 Brez.
 
-###Izhod
+### Izhod
 
 `int` Stanje tipke: 1 (true), ko je pritisnjena in 0 (false), ko ni.
 
