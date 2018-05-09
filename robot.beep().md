@@ -8,9 +8,9 @@ Zapiska s podano frekvenco in trajanjem.
 
 ### Vhodni parametri
 
-`frequency` - `int`: Frekvenca v Hz.
+`frequency` tipa `int`: Frekvenca v Hz.
 
-`duration` - `int`: Trajanje v ms.
+`duration` tipa `int`: Trajanje v ms.
 
 ### Izhod
 
