@@ -32,6 +32,10 @@ void loop() {
 ### Opombe
 
 Možni koti zasuka so:
-   -
-   -
-   -
+15°
+30°
+45°
+60°
+75°
+90°
+180°
