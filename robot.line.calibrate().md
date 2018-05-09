@@ -6,11 +6,13 @@ Naredi kalibracijo senzorja za črto. Med kalibracijo moramo vsakega izmed senzo
 
 `robot.line.calibrate(duration)`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`duration` tipa `int`: Trajanje kalibracije v ms.
 
-`duration` - `int` Trajanje kalibracije v ms.
+### Izhod
+
+Brez.
 
 ### Primer kode
 
@@ -33,11 +35,11 @@ void loop() {
 
 ### Glej tudi
 
-`robot.beep(frequency, duration)`
+[`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
-`robot.buttonPressed()`
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-`robot.line.getPosition()`
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
 ### Opombe
 Robotka kalibriramo tako, da ga ugasnjenega postavimo na črto tako, da bo ta na sredini pod njem, ga prižgemo in počakamo na pisk. Po pisku pritisnemo gumb 2 in ga začnemo sukati levo in desno tako, da vse senzorje zapeljemo čez črto in okoliško podlogo. Sukamo ga dokler robotek ponovno ne zapiska. Po tem pisku je kalibracija končana. 
