@@ -4,15 +4,17 @@ Robot se lahko vozi naravnost ali pa kroži.
 
 ### Klic
 
-`robot.drive(v, w);`
+`robot.drive(speed, w);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`speed` tipa `float`: Hitrost robotka v m/s.
 
-`hitrost` - `v` - `float`
+`radial velocity` tipa `float`: Kotna hitrost robotka v rad/s.
 
-`hitrost kroženja` - `w` - `float`
+### Izhod
+
+Premikanje robotka.
 
 ### Primer kode
 
@@ -43,4 +45,4 @@ void loop() {
 
 ### Opombe
 
-Če robotu nastavimo `hitrost kroženja` - `w` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` - `v` na 0 pa bo krožil na mestu.
+Če robotu nastavimo `hitrost kroženja` na 0, se bo ta peljal naravnost, če pa mu nastavimo `hitrost` na 0 pa bo krožil na mestu.
