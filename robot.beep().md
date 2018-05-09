@@ -8,13 +8,13 @@ Zapiska s podano frekvenco in trajanjem.
 
 ###Vhodni parametri
 
-`frequency` - `int` Frekvenca v Hz.
+`frequency` - `int`: Frekvenca v Hz.
 
-`duration` - `int` Trajanje v ms.
+`duration` - `int`: Trajanje v ms.
 
 ###Izhod
 
-Brez.
+Zvok iz piskača.
 
 ### Primer kode
 
