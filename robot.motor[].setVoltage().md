@@ -8,9 +8,9 @@ Nastavi napetost na izbranem motorju.
 
 ### Vhodni parametri
 
-`motor` - LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`voltage` - `float` Napetost za motor, med -5.0 in 5.0 volti.
+`voltage` tipa `float`: Napetost za motor, med -5.0 in 5.0 volti.
 
 ### Izhod 
 
