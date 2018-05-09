@@ -12,7 +12,7 @@ Brez.
 
 ### Izhod
 
-`distance` tipa `float`: Odmik črte od sredine robota v metrih. Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
+`distance` tipa `float`: Odmik črte od sredine robota v metrih.
 
 ### Primer kode
 
@@ -43,3 +43,4 @@ void loop() {
 
 
 ### Opombe
+Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
