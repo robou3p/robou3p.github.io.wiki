@@ -4,7 +4,7 @@ Robot se lahko vozi naravnost ali pa kroži.
 
 ### Klic
 
-`robot.drive(speed, w);`
+`robot.drive(speed, radial velocity);`
 
 ### Vhodni parametri
 
