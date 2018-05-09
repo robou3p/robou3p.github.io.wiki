@@ -12,7 +12,7 @@ Brez.
 
 ### Izhod
 
-`button state` tipa `int`: 1 (true), ko je pritisnjena in 0 (false), ko ni.
+Tipa `int`: 1 (true), ko je pritisnjena in 0 (false), ko ni.
 
 ### Primer kode
 
