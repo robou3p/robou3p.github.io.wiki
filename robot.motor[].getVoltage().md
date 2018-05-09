@@ -12,7 +12,7 @@ Vrne napetost na izbranem motorju.
 
 ### Izhod
 
-`float` Napetost na motorju v voltih.
+Tipa `float`: Napetost na motorju v voltih.
 
 ### Primer kode
 
