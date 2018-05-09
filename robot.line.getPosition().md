@@ -12,7 +12,7 @@ Brez.
 
 ### Izhod
 
-`distance` tipa `float`: Odmik črte od sredine robota v metrih.
+Tipa `float`: Odmik črte od sredine robota v metrih.
 
 ### Primer kode
 
