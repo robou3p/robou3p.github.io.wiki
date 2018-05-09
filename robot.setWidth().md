@@ -4,7 +4,7 @@ Nastavitev širine med robotkovimi kolesi.
 
 ### Klic
 
-`robot.setWidth();`
+`robot.setWidth(width);`
 
 ### Vhodni parametri
 
