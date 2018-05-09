@@ -1,6 +1,6 @@
 ### Opis
 
-Vrne stanje tipke.
+Vrne stanje tipke 2.
 
 ### Klic
 
