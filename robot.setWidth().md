@@ -20,11 +20,11 @@ Brez.
 #include <Robot.h>
 
 void setup() {
-  robot.setWidth(0.086);      //Nastavimo širino med kolesi na 0.086m.
+  robot.setWidth(0.086); //Nastavimo širino med kolesi na 0.086m.
 }
 
 void loop() { 
-  robot.drive(0.25, 3.14);    //Robotek se bo s temi nastavitvami peljal po krožnici.
+  robot.drive(0.25, 3.14); //Robotek se bo s temi nastavitvami peljal po krožnici.
 }
 ```
 
