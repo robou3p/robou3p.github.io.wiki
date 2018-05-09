@@ -6,11 +6,13 @@ Nastavitev širine med robotkovimi kolesi.
 
 `robot.setWidth();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`width` tipa `float`: Širina med robotkovimi kolesi v m.
 
-`float` Širina med robotkovimi kolesi v m.
+### Izhod
+
+Brez.
 
 ### Primer kode
 
