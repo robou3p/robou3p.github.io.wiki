@@ -8,7 +8,7 @@ Vrne napetost na izbranem motorju.
 
 ### Vhodni parametri
 
-`motor` - LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
 ### Izhod
 
