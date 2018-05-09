@@ -12,7 +12,7 @@ Brez.
 
 ### Izhod
 
-`float` Napetost baterije v voltih.
+`voltage` tipa `float`: Napetost baterije v voltih.
 
 ### Primer kode
 
@@ -24,9 +24,9 @@ void setup() {
 }
 
 void loop() {
-    if(robot.buttonPressed() == 1){     //Ko je stanje gumba 2 na robotku 1
-      Serial.println(robot.battery());  //se v novi vrstici v monitorju izpiše stanje baterije,
-      delay(300);                       //nato pa program počaka 300 milisekund predno ponovno lahko kliknemo na gumb.
+    if(robot.buttonPressed() == 1){ //Ko je stanje gumba 2 na robotku 1
+      Serial.println(robot.battery()); //se v novi vrstici v monitorju izpiše stanje baterije,
+      delay(300); //nato pa program počaka 300 milisekund predno ponovno lahko kliknemo na gumb.
   }
  }
 ```
