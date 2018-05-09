@@ -36,6 +36,6 @@ void loop() {
 
 ### Glej tudi
 
-[``robot.burronPressed()``](https://github.com/robou3p/robou3p.github.io/wiki/robot.burronPressed())
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
 ### Opombe
