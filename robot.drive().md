@@ -26,16 +26,14 @@ void setup() {
 
 void loop() {
   time_now = millis(); //V spremelnjivko time_now zapišemo trenutno vrednost časa.
-  while(millis() <= time_now + 5000){ //Robotek se vozi 5000ms (5s)
-      robot.drive(0.2, 0);  //S hitrostjo 0.2m/s.
-  }
-  while(millis() <= time_now + 6000){ //Nato 1000ms zavija,
-      robot.drive(0, 1.57); //s kotno hitrostjo 1.57rad/s.
-  }
-  while(millis() <= time_now + 11000){ //Nato pa spet 5000ms vozi naravnost,
+  while(millis() <= time_now + 5000){ //Robotek se vozi naravnost 5000ms (5s),
       robot.drive(0.2, 0);  //s hitrostjo 0.2m/s.
   }
-}
+  while(millis() <= time_now + 6000){ //Nato 1000ms (1s) zavija,
+      robot.drive(0, 1.57); //s kotno hitrostjo 1.57rad/s.
+  }
+
+//Ta dva koraka se stalno ponavljata in tako robotek naredi kvadrat.
 ```
 ### Glej tudi
 
