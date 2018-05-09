@@ -6,9 +6,11 @@ Izpiše napetost na beteriji.
 
 `robot.battery();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+Brez.
+
+### Izhod
 
 `float` Napetost baterije v voltih.
 
@@ -31,7 +33,7 @@ void loop() {
 
 ### Glej tudi
 
-`robot.buttonPressed()`
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
 ### Opombe
 Da odpremo serijski monitor, najprej naložimo program na robotka, nato pa kliknemo na ikono s sliko povečevalnega stekla, ki se nahaja v desnem zgornjem kotu Artuino programa. Serijski monitor je potrebno ponovno zagnati vsakič, ko se koda na robotka naloži na novo.
