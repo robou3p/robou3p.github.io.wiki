@@ -6,11 +6,13 @@ Vrne lokacijo črte pod senzorjem črte.
 
 `robot.line.getPosition();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+Brez.
 
-`float` Odmik črte od sredine robota v metrih. Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
+### Izhod
+
+`distance` tipa `float`: Odmik črte od sredine robota v metrih. Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
 
 ### Primer kode
 
@@ -33,10 +35,11 @@ void loop() {
 
 ### Glej tudi
 
-`robot.beep(frequency, duration)`
+[`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
-`robot.buttonPressed()`
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-`robot.line.calibrate()`
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+
 
 ### Opombe
