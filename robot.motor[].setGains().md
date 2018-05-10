@@ -6,15 +6,17 @@ Nastavi koeficiente PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 `robot.motor[LEFT ali RIGHT].setGains(kp, ki, kd);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`kp` tipa `float`: Parameter Kp za PID krmiljenje.
 
-`kp` - `float` Parameter Kp za PID krmiljenje.
+`ki` tipa `float`: Parameter Ki za PID krmiljenje.
 
-`ki` - `float` Parameter Ki za PID krmiljenje.
+`kd` tipa `float`: Parameter Kd za PID krmiljenje.
 
-`kd` - `float` Parameter Kd za PID krmiljenje.
+### Izhod
+
+Brez.
 
 ### Primer kode
 
@@ -34,6 +36,6 @@ void loop() {
 
 ### Glej tudi
 
-`robot.setSpeed()`
+[`robot.setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
 ### Opombe
