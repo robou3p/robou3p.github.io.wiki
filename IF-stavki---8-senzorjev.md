@@ -5,7 +5,9 @@ Enostaven način sledenja črti z uporabo if stavkov. Uporabljenih je 8 seznzorj
 
 Znotraj void.setup() poteka kalibracija senzorjav za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
 
-Znotraj void.loop() pa je del programa za sledenje črti. Deluje tako, da preveri ali je kateri izmed senzorjev na črti. Če je na črti levi senzor, robot s pomočjo funkcije `robot.drive()` začne zavijati levo. Če je na črti desni senzor, robot s pomočjo funkcije `robot.drive()`začne zavijati desno. V primeru, da noben izmed senzorjev ni na črti, robots pomočjo funkcije `robot.drive()` vozi naravnost.
+Znotraj void.loop() pa je del programa za sledenje črti. Deluje tako, da preveri ali je kateri izmed senzorjev na črti. Na podlagi te informacije spreminja vrednost spremenljivke `rotate`, ki je na koncu uporabljena v funkciji robot.drive().
+
+Če je na črti kateri izmed senzorjev na levi strani robota, potem spremenljivko rotate povečamo. Če je na črti kateri izmed senzorjev na desni strani robota, potem spremenljivko `rotate` zmanjšamo. Spreminjnje (povečevanje/zmanjševanje) spremenljivke `rotate` je večje, če je v stiku s črto bolj zunanji senzor. Stik bolj zunanjih senzorjev s črto namreč pomeni, da mora robot bolj ostro zaviti. V primeru, da noben izmed senzorjev ni na črti, spremenljivko `rotate` pustimo na vrednosti 0.
 
 ### Koda
 
@@ -96,3 +98,6 @@ void loop() {
 [bitRead()](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
 
 [robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
+
+### Opombe
+Delovanje tega programa je podobno tistemu v [IF stavki 2 senzorja (2. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki-2-senzorja-(2.-na%C4%8Din)). Namesto, da uporabljamo le informacije o stanjih 2 senzorjev v tem primeru uporabljamo informacije o stanjih vseh 8 senzorjev. S tem si lahko zagotovimo bolj "gladko" zavijanje. Če je na črti kateri izmed bolj notranjih senzorjev je zavijanje lahko rahno. Če pa je na črti kateri izmed bolj zunanjih senzorjev pa mora biti zavijanje bolj močno.
