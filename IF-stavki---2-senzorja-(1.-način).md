@@ -1,1 +1,53 @@
-aaa
+### Opis
+
+Gre za najenostavnejši način sledenja črti. Kot vedno je potrebno pred vožnjo robota kalibrirati, kar storimo v void.setup(). V vodi.loop() pa je program za slednje črti. Pri tem načinu uporabljamo le 2 senzorja, enega na levi in enega na desni strani robota. Program deluje tako, da preverimo ali je kateri izmed senzorjev na črti. Če je na črti levi senzor, robot začne zavijati levo. Če je na črti desni senzor, robot začne zavijati desno. V primeru, da noben izmed senzorjev ni na črti, robot vozi naravnost.
+
+### Koda
+
+```C
+#include <Robot.h>
+
+int sensor_left_side = 0; //definicija spremenljivke, ki govori o stanju levega senzorja
+int sensor_right_side = 0; //definicija spremenljivke, ki govori o stanju levega senzorja
+
+void setup() {
+  while (!robot.buttonPressed()); //čaka na pritisk tipke
+  delay(250); //250 ms
+  robot.motor[LEFT].setVoltage(1); //na levem motorju nastavi napetost 1 V
+  robot.motor[RIGHT].setVoltage(-1); //na desnem motorju nastavi napetost -1 V
+  robot.line.calibrate(2000); //kalibrira 2000ms
+  robot.motor[LEFT].setVoltage(0); //na levem motorju nastavi napetost 0 V
+  robot.motor[RIGHT].setVoltage(0); //na desnem motorju nastavi napetost 0 V
+  while (!robot.buttonPressed()); //čaka na pritisk tipke
+  delay(250);
+}
+
+void loop() {
+  robot.line.getPosition(); //prebere stanje senzorjev in vrne lokacijo črte glede na robota
+  sensor_left_side=bitRead(robot.line.getOnLine(),2); //shrani vrednost 1, če je levi senzor na črti in vrednost 0, če levi senzor ni na črti
+  sensor_right_side=bitRead(robot.line.getOnLine(),5); //shrani vrednost 1, če je desni senzor na črti in vrednost 0, če desni senzor ni na črti
+  
+  if(sensor_left_side == 1){ //če je levi senzor na črti
+    robot.drive(7, 25); //ob vožnji zavijaj levo
+  }
+  else if(sensor_right_side == 1){ //če je desni senzor na črti
+    robot.drive(7, -25); //ob vožnji zavijaj desno
+  }
+  else{
+    robot.drive(7, 0); //vozi naravnost
+  }
+}
+```
+### Poglej tudi
+
+[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+
+[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+
+[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+
+[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+
+[bitRead()](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
+
+[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
