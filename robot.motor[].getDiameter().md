@@ -4,13 +4,15 @@ Vrne premer kolesa.
 
 ### Klic
 
-robot.motor[LEFT ali RIGHT].getDiameter();
+`robot.motor[motor].getDiameter();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`float` Premer kolesa na izbranem motorju v metrih.
+### Izhod
+
+Tipa `float`: Premer kolesa na izbranem motorju v metrih.
 
 ### Primer kode
 
@@ -28,9 +30,9 @@ void loop() {
 
 ### Glej tudi
 
-`Serial.begin()`
+[`Serial.begin()`](https://www.arduino.cc/en/serial/begin)
 
-`Serial.println()`
+[`Serial.println()`](https://www.arduino.cc/en/Serial/Println)
 
 
 ### Opombe
