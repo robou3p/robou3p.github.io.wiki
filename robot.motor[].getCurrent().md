@@ -29,11 +29,11 @@ void loop() {
 ```
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`Serial.begin()`
+[`Serial.begin()`](https://www.arduino.cc/en/serial/begin)
 
-`Serial.println()`
+[`Serial.println()`](https://www.arduino.cc/en/Serial/Println)
 
 ### Opombe
 
