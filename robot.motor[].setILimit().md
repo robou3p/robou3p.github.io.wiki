@@ -6,11 +6,14 @@ Nastavi omejitev integralu PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 `robot.motor[motor].setILimit(limit);`
 
-### Parametri
+### Vhodni parametri
 
 `motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
 `limit` tipa `float`: Vrednost katere absolutna vrednost integrala ne preseže.
+
+### Izhod
+
 
 ### Primer kode
 
