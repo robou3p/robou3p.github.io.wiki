@@ -4,13 +4,15 @@ Vrne razdaljo, ki jo je opravilo kolo vezano na izbran motor.
 
 ### Klic
 
-robot.motor[LEFT ali RIGHT].getDistance();
+robot.motor[motor].getDistance();
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`float` Opravljena razdalja kolesa (vezanega na izbran motor) v metrih.
+### Izhod
+
+Tipa `float`: Opravljena razdalja kolesa (vezanega na izbran motor) v metrih.
 
 ### Primer kode
 
@@ -30,11 +32,11 @@ void loop() {
 
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`Serial.begin()`
+[`Serial.begin()`](https://www.arduino.cc/en/serial/begin)
 
-`Serial.println()`
+[`Serial.println()`](https://www.arduino.cc/en/Serial/Println)
 
 ### Opombe
 
