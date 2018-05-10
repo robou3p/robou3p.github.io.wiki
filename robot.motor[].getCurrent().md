@@ -4,13 +4,15 @@ Vrne tok na izbranem motorju.
 
 ### Klic
 
-robot.motor[LEFT ali RIGHT].getCurrent();
+robot.motor[motor].getCurrent();
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`float` Tok na motorju v amperih.
+### Izhod
+
+Tipa `float`: Tok na motorju v amperih.
 
 ### Primer kode
 
