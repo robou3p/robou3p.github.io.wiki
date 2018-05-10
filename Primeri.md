@@ -14,7 +14,7 @@
 ### Sledenje črti
 [IF stavki - 2 senzorja (1. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---2-senzorja-(1.-na%C4%8Din))
 
-[IF stavki - 2 senzorja (2. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---2-senzorja-(2.-na%C4%8Din))
+[IF stavki - 2 senzorja (2. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki-2-senzorja-(2.-na%C4%8Din))
 
 [IF stavki - 8 senzorjev](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---8-senzorjev)
 
