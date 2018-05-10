@@ -22,7 +22,7 @@ Brez.
 #include <Robot.h>
 
 void setup() {
-  Serial.begin(9600); //nastavi hitrost prenosa podatkov
+
 }
 
 void loop() {
@@ -37,12 +37,10 @@ void loop() {
 
 ### Glej tudi
 
-`Serial.begin()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`robot.drive()`
+[`robot.motor[LEFT].getDistance()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getDistance())
 
-`robot.motor[LEFT].getDistance()`
-
-`robot.motor[LEFT].getDiameter()`
+[`robot.motor[LEFT].getDiameter()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getDiameter())
 
 ### Opombe
