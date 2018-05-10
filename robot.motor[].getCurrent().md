@@ -4,7 +4,7 @@ Vrne tok na izbranem motorju.
 
 ### Klic
 
-robot.motor[motor].getCurrent();
+`robot.motor[motor].getCurrent();`
 
 ### Vhodni parametri
 
