@@ -57,3 +57,6 @@ void loop() {
 [bitRead()](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
 
 [robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
+
+### Opombe
+Delovanje tega programa je zelo podobno tistemu v [IF stavki 2 senzorja (2. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki-2-senzorja-(2.-na%C4%8Din)). Namesto, da v if stavkih spreminjamo spremenljivko `rotate`, tu vsakič uporabimo funkcijo `robot.drive()`.
