@@ -4,13 +4,17 @@ Nastavi premer kolesa.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setDiameter(diameter);`
+`robot.motor[motor].setDiameter(diameter);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`diameter` - `float` Premer kolesa na izbranem motorju v metrih.
+`diameter` tipa `float`: Premer kolesa na izbranem motorju v metrih.
+
+### Izhod
+
+Brez.
 
 ### Primer kode
 
