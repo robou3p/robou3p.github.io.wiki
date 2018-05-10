@@ -4,13 +4,13 @@ Nastavi omejitev integralu PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setILimit(limit);`
+`robot.motor[motor].setILimit(limit);`
 
 ### Parametri
 
-Vhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`limit` - `float` Vrednost katere absolutna vrednost integrala ne preseže.
+`limit` tipa `float`: Vrednost katere absolutna vrednost integrala ne preseže.
 
 ### Primer kode
 
@@ -27,6 +27,6 @@ void loop() {
 
 ### Glej tudi
 
-`robot.setSpeed()`
+[`robot.setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
 ### Opombe
