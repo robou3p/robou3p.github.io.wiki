@@ -4,11 +4,15 @@ Ponastavitev razdalje na 0.
 
 ### Klic
 
-robot.motor[LEFT ali RIGHT].resetDistance();
+`robot.motor[motor].resetDistance();`
 
-### Parametri
+### Vhodni parametri
 
-/
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
+
+### Izhod
+
+Brez.
 
 ### Primer kode
 
@@ -32,8 +36,8 @@ void loop() {
 
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`robot.motor[].getDistance()`
+[`robot.motor[].getDistance()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.getDistance())
 
 ### Opombe
