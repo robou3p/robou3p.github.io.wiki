@@ -4,9 +4,11 @@ Nastavi koeficiente PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setGains(kp, ki, kd);`
+`robot.motor[motor].setGains(kp, ki, kd);`
 
 ### Vhodni parametri
+
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
 `kp` tipa `float`: Parameter Kp za PID krmiljenje.
 
