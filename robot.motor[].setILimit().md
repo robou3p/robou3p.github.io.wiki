@@ -14,6 +14,7 @@ Nastavi omejitev integralu PID krmiljenja za funkcijo `robot.motor[].setSpeed()`
 
 ### Izhod
 
+Brez.
 
 ### Primer kode
 
