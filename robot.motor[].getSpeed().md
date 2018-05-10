@@ -4,13 +4,15 @@ Vrne hitrost na izbranem motorju.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].getSpeed(v);`
+`robot.motor[motor].getSpeed();`
 
-### Parametri
+### Vhodni parametri
 
-Izhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`float` Hitrost za motor v rad/s.
+### Izhod
+
+Tipa `float`: Hitrost za motor v rad/s.
 
 ### Primer kode
 
@@ -30,12 +32,12 @@ void loop() {
 
 ### Glej tudi
 
-`robot.drive()`
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
-`robot.setSpeed()`
+[`robot.setSpeed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setSpeed())
 
-`Serial.begin()`
+[`Serial.begin()`](https://www.arduino.cc/en/serial/begin)
 
-`Serial.println()`
+[`Serial.println()`](https://www.arduino.cc/en/Serial/Println)
 
 ### Opombe
