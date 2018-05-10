@@ -4,7 +4,7 @@ Vrne razdaljo, ki jo je opravilo kolo vezano na izbran motor.
 
 ### Klic
 
-robot.motor[motor].getDistance();
+`robot.motor[motor].getDistance();`
 
 ### Vhodni parametri
 
