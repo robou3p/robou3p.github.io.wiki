@@ -38,8 +38,6 @@
 
 [`robot.motor[].setDiameter()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setDiameter())
 
-[`robot.motor[].encoderTicks`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.encoderTicks)
-
 ### Senzorji za črto
 
 [`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
