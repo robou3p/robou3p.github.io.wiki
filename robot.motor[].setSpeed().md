@@ -4,13 +4,17 @@ Nastavi hitrost na izbranem motorju. Gre za PID krmiljenje hitrosti.
 
 ### Klic
 
-`robot.motor[LEFT ali RIGHT].setSpeed(v);`
+`robot.motor[motor].setSpeed(speed);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`v` - `float` Hitrost za motor v rad/s.
+`speed` tipa `float`: Hitrost za motor v rad/s.
+
+### Izhod
+
+Brez.
 
 ### Primer kode
 
