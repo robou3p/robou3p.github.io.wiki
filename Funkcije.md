@@ -1,8 +1,8 @@
 ### Robot
 
-[`robot.go() STARA`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
-
 [`robot.go()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
+
+[`robot.go() STARA`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go()-STARA)
 
 [`robot.rotate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.rotate())
 
