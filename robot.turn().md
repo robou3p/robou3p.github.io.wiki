@@ -8,7 +8,7 @@ Zavrti robota.
 
 ### Vhodni parametri
 
-`angle` tipa `float`: Kot za katerega se robot zavrti v °.
+`angle` tipa `float`: Kot v ° za katerega se robot zavrti.
 
 ### Izhod
 
