@@ -32,9 +32,9 @@ void loop() {
 
 ### Glej tudi
 
-[`delay`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
+[`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
 [`robot.turn()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.turn())
 
 ### Opombe
-Razdalja je lahko večja ali manjša od 0. Robot vozi naprej, če je razdalja pozitivna. Nazaj pa vozi, če je razdalja negativna.
+Razdalja je lahko večja ali manjša od 0. Robot vozi naprej, če je razdalja pozitivna. Nazaj vozi, če je razdalja negativna.
