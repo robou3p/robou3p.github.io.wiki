@@ -24,6 +24,7 @@ void setup() {
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
   test.motor('L'); //preveri delovanje levega motorja
+  Serial.println(); //na serijski monitor izpise prazno vrstico za boljso preglednost
   test.motor('R'); //preveri delovanje desnega motorja
 }
 
