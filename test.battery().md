@@ -1,18 +1,18 @@
 ### Opis
 
-Funkcija na serijski monitor izpiše napetost baterije v V. Če baterija ni vstavljena, funkcija izpiše opozorilo o napaki.
+Funkcija na serijski monitor izpiše napetost baterije v stavku. Enota izpisane napetosti so volti [V]. Če baterija ni vstavljena, funkcija izpiše opozorilo o napaki.
 
 ### Klic
 
 `test.battery();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
