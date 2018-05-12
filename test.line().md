@@ -1,18 +1,18 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej se naredi kalibracija senzorjev, ki traja 5 sekund in se začne in konča s piskom (glej video o kalibraciji). Nato mora uporabnik premakniti črto na določeno mesto pod robotom. Ko je dosežena željena lokacija črte bo robot zapiskal. Če imate naprimer črto pod levim bokom robota in robot ne zapaiska in na zaslon izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti ali senzorji pravilno delujejo. 
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej se naredi kalibracija senzorjev, ki traja 5 sekund in se začne in konča s piskom (glej ##############). Nato mora uporabnik premakniti črto na določeno mesto pod robotom. Ko je dosežena željena lokacija črte bo robot zapiskal. Če imate naprimer črto pod levim bokom robota in robot ne zapaiska in na zaslon izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti ali senzorji pravilno delujejo. 
 
 ### Klic
 
 `test.line();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
