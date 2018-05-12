@@ -43,4 +43,4 @@ void loop() {
 
 
 ### Opombe
-Funkcija je podobna kakor funkcija [`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition()). Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
+Funkcija je podobna kakor funkcija [`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition()), le da ta podaja odmik v radianih. Negativna vrednost pomeni, da je črta levo od sredine, pozitivna pa, da je desno.
