@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija na serijski monitor izpiše meritve magnetnega polja v X, Y in Z smeri. Enote izpisa so uT. Če senzor ne deluje pravilno, se opozorilo o napaki izpiše uporabniku.
+Funkcija na serijski monitor izpiše meritve magnetnega polja v X, Y in Z smeri. Enote izpisa so mikro tesla [uT]. Če senzor ne deluje pravilno, se opozorilo o napaki izpiše uporabniku.
 
 ### Klic
 
