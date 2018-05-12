@@ -4,10 +4,6 @@
 
 [`robot.turn()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.turn())
 
-[`robot.go() STARA`](https://github.com/robou3p/robou3p.github.io/wiki/robot.go()-STARA)
-
-[`robot.rotate() STARA`](https://github.com/robou3p/robou3p.github.io/wiki/robot.rotate())
-
 [`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
 [`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
