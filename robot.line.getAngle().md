@@ -30,7 +30,6 @@ void setup() {
 void loop() {                     
   Serial.println(robot.line.getAngle()); //v serijski monitor izpisuje kot zasuka robota
 }
-}
 ```
 
 ### Glej tudi
