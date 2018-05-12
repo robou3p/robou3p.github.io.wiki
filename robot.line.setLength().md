@@ -8,7 +8,7 @@ S to funkcijo nastavimo razdaljo od središča rotacije robotka do senzorjev za 
 
 ### Vhodni parametri
 
-`length` tipa `float` Razdalja od središča rotacije robotka do senzorjev za črto v metrih.
+`length` tipa `float`: Razdalja od središča rotacije robotka do senzorjev za črto v metrih.
 
 ### Izhod
 
