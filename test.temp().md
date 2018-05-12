@@ -6,13 +6,13 @@ Funkcija na serijski monitor izpiše temperaturo okolice. Če senzor za temperat
 
 `test.temp();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
