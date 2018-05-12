@@ -4,18 +4,15 @@ Funkcija preveri ali se motor pravilno vrti v obe smeri. Pri z vhodnim parametro
 
 ### Klic
 
-`test.motor('L');`
+`test.motor(motor);`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
+`motor`: LEFT ali RIGHT (oznaka motorja, ki ga testiramo)
 
-`'L'` - `char` Test levega motorja.
+### Izhod 
 
-`'R'` - `char` Test desnega motorja.
-
-Izhodni:
-brez
+Brez.
 
 ### Primer kode
 
