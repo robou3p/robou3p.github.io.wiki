@@ -33,4 +33,6 @@ Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo
 
 ### 3 Prvi program
 
+Tu se doda se slike kako se nalozi program na robota, odpre serijski monitor in izbere pravilno hitrost komunikacije.
+
 ### 4 Nalaganje razvojnega okolja Scratch
