@@ -92,20 +92,21 @@
 
 `robot.imu.getTemperature_C()`
 ### Test
-[`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
 
 [`test.motor()`](https://github.com/robou3p/robou3p.github.io/wiki/test.motor())
-
-[`test.buzzer()`](https://github.com/robou3p/robou3p.github.io/wiki/test.buzzer())
-
-[`test.temp()`](https://github.com/robou3p/robou3p.github.io/wiki/test.temp())
-
-[`test.mag()`](https://github.com/robou3p/robou3p.github.io/wiki/test.mag())
-
-[`test.accel()`](https://github.com/robou3p/robou3p.github.io/wiki/test.accel())
-
-[`test.gyro()`](https://github.com/robou3p/robou3p.github.io/wiki/test.gyro())
 
 [`test.distance()`](https://github.com/robou3p/robou3p.github.io/wiki/test.distance())
 
 [`test.line()`](https://github.com/robou3p/robou3p.github.io/wiki/test.line())
+
+[`test.buzzer()`](https://github.com/robou3p/robou3p.github.io/wiki/test.buzzer())
+
+[`test.battery()`](https://github.com/robou3p/robou3p.github.io/wiki/test.battery())
+
+[`test.temp()`](https://github.com/robou3p/robou3p.github.io/wiki/test.temp()) - TRENUTNO NE DELUJE
+
+[`test.mag()`](https://github.com/robou3p/robou3p.github.io/wiki/test.mag()) - TRENUTNO NE DELUJE
+
+[`test.accel()`](https://github.com/robou3p/robou3p.github.io/wiki/test.accel()) - TRENUTNO NE DELUJE
+
+[`test.gyro()`](https://github.com/robou3p/robou3p.github.io/wiki/test.gyro()) - TRENUTNO NE DELUJE
