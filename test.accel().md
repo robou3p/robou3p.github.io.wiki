@@ -6,13 +6,13 @@ Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverja
 
 `test.accel();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
@@ -23,8 +23,8 @@ brez
 void setup() {
   robot.imu.begin();
   while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
-  delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.accel(); //zažene test pospeškometra
+  delay(100); //pocaka 100 ms zaradi zagotavljanja stabilnosti delovanja
+  test.accel(); //zazene test pospeskometra
 }
 
 void loop() {
