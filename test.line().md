@@ -39,4 +39,4 @@ void loop() {
 
 ### Opombe
 
-Celoten test mora biti opravljen pri nespremenjenih svetlobnih pogojih, saj so senzorji občutljivi na okoliško svetlobo. Zato se vedno znova na začetku opravi kalibracijo.
+Celoten test mora biti opravljen pri nespremenjenih svetlobnih pogojih, saj so senzorji občutljivi na okoliško svetlobo. Zato se vedno znova na začetku opravi kalibracijo. Kalibracija je opravljena pravilno, če uporabnik premika robota levo in desno dovolj hitro. Tako vsakemu izmed osmih senzorjev za svetlobo pokaže maksimalno (bela podlaga) in minimalno vrednost (črna podlaga).
