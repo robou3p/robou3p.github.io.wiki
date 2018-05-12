@@ -6,13 +6,13 @@ Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Ob pravilnem
 
 `test.buzzer();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
