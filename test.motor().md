@@ -45,4 +45,4 @@ void loop() {
 
 ### Opombe
 
-Med samim izvajanjem testa naj bo robot v zraku, da se ne bo odpeljal z mize. Levi motor je tisti, ki je bližje priključka za USB.
+Med samim izvajanjem testa naj bo robot v zraku, da se ne bo odpeljal z mize. Levi motor je tisti, ki je bližje priključka za USB kabel.
