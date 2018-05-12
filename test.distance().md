@@ -39,4 +39,5 @@ void loop() {
 
 ### Opombe
 
-Test je potrebno izvajati pri svetlobnih pogojih, pri katerih bo kasneje robot deloval. Na meritve vpliva vsa svetloba iz okolice, zato naj po meritvi, zaradi zagotavljanja optimalnega delovanja, svetlobni pogoji ostanejo nespremenjeni. Maksimalne in minimalne vrednosti se razlikujejo od senzorja do senzorja, kar je povsem normalno. Za oznake senzorjev na roboti si oglejte skico robota.
+Test je potrebno izvajati pri svetlobnih pogojih, pri katerih bo kasneje robot deloval. Na meritve vpliva vsa svetloba iz okolice, zato naj po meritvi, zaradi zagotavljanja optimalnega delovanja, svetlobni pogoji ostanejo nespremenjeni. Stene labirinta je potrebno senzorjem približati pod pravim kotom.
+Maksimalne in minimalne vrednosti (rezultati) se razlikujejo od senzorja do senzorja, kar je povsem normalno. Za oznake senzorjev na robotu si oglejte skico robota.
