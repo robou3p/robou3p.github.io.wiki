@@ -50,15 +50,15 @@
 
 [`robot.line.getAngle()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getAngle())
 
-`robot.line.setThresholdLine()`
+[`robot.line.setThresholdLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.setThresholdLine())
 
-`robot.line.setThresholdInclude()`
+[`robot.line.setThresholdInclude()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.setThresholdInclude())
 
-`robot.line.setColor()`
+[`robot.line.setColor()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.setColor())
 
 [`robot.line.getOnLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
 
-`robot.line.setLength()`
+[`robot.line.setLength()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.setLength())
 
 ### Senzorji razdalje
 
