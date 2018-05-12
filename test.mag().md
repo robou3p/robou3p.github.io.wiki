@@ -6,13 +6,13 @@ Funkcija na serijski monitor izpiše meritve magnetnega polja v X, Y in Z smeri.
 
 `test.mag();`
 
-### Parametri
+### Vhodni parametri
 
-Vhodni:
-brez
+Brez.
 
-Izhodni:
-brez
+### Izhod 
+
+Brez.
 
 ### Primer kode
 
