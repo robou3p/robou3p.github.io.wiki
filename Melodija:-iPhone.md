@@ -54,7 +54,7 @@ void loop() {
   delay(0.75*tempo);
 }
 ```
-### Poglej tudi
+### Glej tudi
 
 [`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
