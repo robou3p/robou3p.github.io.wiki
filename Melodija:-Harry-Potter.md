@@ -2,7 +2,7 @@
 
 Robot zaigra melodijo Harry Potter filmov. Piska s pomočjo piezo brenčala, ki je na sliki obkrožen z rdečo.
 
-<img width="200" alt="robot_2_sensors" src="https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png">
+<img width="200" alt="robot_buzzer_button" src="https://user-images.githubusercontent.com/37081661/39998125-67c2319c-5785-11e8-85f2-f870df6ee568.png">
 
 Na začetku programa so definirani vektorji, ki vsebujejo frekvence not v različnih oktavah. Zapis c[4] pomeni, c nota v četrti oktavi. Pod vektorji sta definirani izbrana oktava in tempo melodije.
 
