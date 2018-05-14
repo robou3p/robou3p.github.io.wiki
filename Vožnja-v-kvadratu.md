@@ -2,7 +2,7 @@
 
 Robot vozi v kvadratu.
 
-V void.setup() je zapisana vožnja. Robot nekaj časa naravnost in nekaj časa rotira, kar se ponavlja v neskončni zanki `loop`.
+V `void.loop()` je zapisana vožnja. Robot nekaj časa naravnost in nekaj časa rotira, kar se ponavlja v neskončni zanki.
 
 ### Koda
 
