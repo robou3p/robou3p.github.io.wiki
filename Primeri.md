@@ -6,7 +6,7 @@
 
 ### Brenčalo
 
-[SOS - morsejeva abeceda]
+[SOS - morsejeva abeceda](https://github.com/robou3p/robou3p.github.io/wiki/SOS---morsejeva-abeceda)
 
 [Melodija: iPhone](https://github.com/robou3p/robou3p.github.io/wiki/Melodija:-iPhone)
 
