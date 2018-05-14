@@ -37,16 +37,15 @@ void loop() {
 ```
 ### Poglej tudi
 
-[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
-[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
-
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
 ### Opombe
 Program je v nekaterih pogledih podoben tistemu v [IF stavki 8 senzorjev](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---8-senzorjev). Prav tako uporablja vseh 8 senzorjev, ne uporablja pa if stavkov. Podobno kot v omenjenem primeru spreminja spremenljivko rotate tako, da če je robot preveč na levi zavije desno. Razlika pa je v tem, da pri tem načinu ne spremljamo stanja posameznih senzorjev. Uporabi kar funkcijo `robot.line.getPosition()`, ki vrne odmik črte od sredine robota. Iz odmika lahko ugotovi v katero smer in kako močno zaviti. Če je odmik od sredine velik robot močno zavije.
