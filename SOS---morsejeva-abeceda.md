@@ -44,7 +44,7 @@ void loop() {
   delay(700); //presledek po besedi
 }
 ```
-### Poglej tudi
+### Glej tudi
 
 [`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
