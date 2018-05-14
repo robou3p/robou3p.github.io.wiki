@@ -1,11 +1,11 @@
 ### Opis
-Način sledenja črti s pomočjo P krmiljenja. Uporabljenih je 8 seznzorjev, ki so na spodnji sliki obkroženi z rdečo.
+Način sledenja črti s pomočjo P krmiljenja. Uporabljenih je 8 senzorjev, ki so na spodnji sliki obkroženi z rdečo.
 
 <img width="200" alt="robot_8_sensors" src="https://user-images.githubusercontent.com/37081661/39865998-1f96de42-544f-11e8-90d4-aee7051dac91.png">
 
-Znotraj `void.setup()` poteka kalibracija senzorjav za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
+Znotraj `void.setup()` poteka kalibracija senzorjev za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
 
-Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da s pomočjo funkcije `robot.line.getPosition()` preverja odmik črte od sredine robota in ga shranjuje v spremenljivko `error`. S pomočjo vrednosti `error` se izračuna vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Pri izračunu `rotate` vrednost `error` pomnožimo s konstanto, ki ji pravimo koeficient proporcionalnega ojačenja (kp). Če je odmik majhen bo zavijanje rahlo, če je odmik velik pa bo zavijanje močno. Predznak odmika govori o tem v katero smer je potrebno zaviti.
+Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da s pomočjo funkcije `robot.line.getPosition()` preverja odmik črte od sredine robota in ga shranjuje v spremenljivko `error`. S pomočjo vrednosti `error` se izračuna vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Pri izračunu `rotate` vrednost `error` pomnožimo s konstanto, ki ji pravimo koeficient proporcionalnega ojačanja (kp). Če je odmik majhen bo zavijanje rahlo, če je odmik velik pa bo zavijanje močno. Predznak odmika govori o tem v katero smer je potrebno zaviti.
 
 ### Koda
 
