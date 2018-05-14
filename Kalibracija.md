@@ -39,22 +39,22 @@ void loop() {
 ```
 
 ### Poglej tudi
-[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-[Serial1.begin()](https://www.arduino.cc/en/serial/begin)
+[`Serial1.begin()`](https://www.arduino.cc/en/serial/begin)
 
-[delay()](https://www.arduino.cc/reference/en/language/functions/time/delay/)
+[`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
-[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-[Serial1.print()](https://www.arduino.cc/en/Serial/Print)
+[`Serial1.print()`](https://www.arduino.cc/en/Serial/Print)
 
-[Serial1.println()](https://www.arduino.cc/en/Serial/Println)
+[`Serial1.println()`](https://www.arduino.cc/en/Serial/Println)
 
-[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
-[bitRead()](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
+[`bitRead()`](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
 
-[robot.line.getOnLine()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
+[`robot.line.getOnLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
