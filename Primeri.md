@@ -8,13 +8,13 @@
 
 [SOS - morsejeva abeceda]
 
-[Melodija: iPhone]
+[Melodija: iPhone](https://github.com/robou3p/robou3p.github.io/wiki/Melodija:-iPhone)
 
-[Melodija: Marko skače]
+[Melodija: Marko skače](https://github.com/robou3p/robou3p.github.io/wiki/Melodija:-Marko-ska%C4%8De)
 
-[Melodija: Star wars]
+[Melodija: Star wars](https://github.com/robou3p/robou3p.github.io/wiki/Melodija:-Star-wars)
 
-[Melodija: Harry Potter]
+[Melodija: Harry Potter](https://github.com/robou3p/robou3p.github.io/wiki/Melodija:-Harry-Potter)
 
 ### Vožnja
 
