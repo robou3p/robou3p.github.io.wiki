@@ -24,9 +24,6 @@
 
 [Vožnja v krogu](https://github.com/robou3p/robou3p.github.io/wiki/Vo%C5%BEnja-v-krogu)
 
-### Krmiljenje
-[Sledenje črti s funkcijo robot.drive() (od if do PID)](https://github.com/robou3p/robou3p.github.io/wiki/Sledenje-%C4%8Drti-s-funkcijo-robot.drive()-(od-if-do-PID))
-
 ### Sledenje črti
 [IF stavki - 2 senzorja (1. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---2-senzorja-(1.-na%C4%8Din))
 
