@@ -1,14 +1,8 @@
 ### Opis
 
-Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa rotira. To potem ponavlja v neskončni zanki `loop`. Uporabljeni so naslednji klici funkcij.
+Robot vozi v kvadratu.
 
-`robot.go(FORWARD);` - ukaz za vožnjo naravnost: robot se bo vozil naravnost, dokler ne zamenjamo ukaza
-
-`delay(2000);` - čakanje dve sekundi, med katerima se vozi naravnost
-
-`robot.rotate(TORIGHT);` - ukaz za rotiranje v desno
-
-`delay(600);` - čakanje 0.6 sekunde: v tem času robot rotira desno
+V void.setup() je zapisana vožnja. Robot nekaj časa naravnost in nekaj časa rotira, kar se ponavlja v neskončni zanki `loop`.
 
 ### Koda
 
@@ -16,15 +10,17 @@ Robot vozi v kvadratu tako, da se vozi nekaj časa naravnost in nekaj časa roti
 #include <Robot.h>
 
 void setup() {
+  while(!robot.buttonPressed()); //čaka na pritisk tipke
 }
 
 void loop() {
-  robot.go(FORWARD); // vozi naravnost
-  delay(2000); // dve sekundi
-  robot.rotate(TORIGHT); // zavijaj desno
-  delay(600); // 0.6 sekunde
+  robot.go(0.25); //naravnost vozi 0,25 metra
+  robot.turn(90); //rotacija za 90°
 }
 ```
+
 ### Poglej tudi
 
 [robot.go()](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
+
+[robot.turn()](https://github.com/robou3p/robou3p.github.io/wiki/robot.turn())
