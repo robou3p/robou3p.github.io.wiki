@@ -19,7 +19,7 @@ void loop() {
 }
 ```
 
-### Poglej tudi
+### Glej tudi
 
 [robot.go()](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
 
