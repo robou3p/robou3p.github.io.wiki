@@ -4,7 +4,19 @@
 
 [Kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)
 
-### Premikanje
+### Brenčalo
+
+[SOS - morsejeva abeceda]
+
+[Melodija: iPhone]
+
+[Melodija: Marko skače]
+
+[Melodija: Star wars]
+
+[Melodija: Harry Potter]
+
+### Vožnja
 
 [Vožnja v kvadratu](https://github.com/robou3p/robou3p.github.io/wiki/Vožnja-v-kvadratu)
 
@@ -24,5 +36,5 @@
 
 [PID krmiljenje](https://github.com/robou3p/robou3p.github.io/wiki/PID-krmiljenje)
 
-### Ostalo
 [Strojno učenje vožnje](https://github.com/robou3p/robou3p.github.io/wiki/Strojno-u%C4%8Denje-vo%C5%BEnje)
+### Ostalo
