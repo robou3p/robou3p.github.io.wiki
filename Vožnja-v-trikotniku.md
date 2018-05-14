@@ -15,7 +15,7 @@ void setup() {
 
 void loop() {
   robot.go(0.25); //naravnost vozi 0,25 metra
-  robot.turn(120); //rotacija za 90°
+  robot.turn(120); //rotacija za 120°
 }
 ```
 
