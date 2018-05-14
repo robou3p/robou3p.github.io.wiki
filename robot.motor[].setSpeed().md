@@ -10,7 +10,7 @@ Nastavi hitrost na izbranem motorju. Gre za PID krmiljenje hitrosti.
 
 `motor`: LEFT ali RIGHT (oznaka motorja, ki ga opazujemo)
 
-`speed` tipa `float`: Hitrost za motor v rad/s.
+`speed` tipa `float`: Hitrost za motor v med 0 rad/s in ~120 rad/s.
 
 ### Izhod
 
