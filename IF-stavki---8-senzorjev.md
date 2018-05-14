@@ -1,11 +1,11 @@
 ### Opis
-Enostaven način sledenja črti z uporabo if stavkov. Uporabljenih je 8 seznzorjev, ki so na spodnji sliki obkroženi z rdečo.
+Enostaven način sledenja črti z uporabo if stavkov. Uporabljenih je 8 senzorjev, ki so na spodnji sliki obkroženi z rdečo.
 
 <img width="200" alt="robot_8_sensors" src="https://user-images.githubusercontent.com/37081661/39865998-1f96de42-544f-11e8-90d4-aee7051dac91.png">
 
-Znotraj `void.setup()` poteka kalibracija senzorjav za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
+Znotraj `void.setup()` poteka kalibracija senzorjev za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
 
-Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da preveri ali je kateri izmed senzorjev na črti. Na podlagi te informacije spreminja vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Če je na črti kateri izmed senzorjev na levi strani robota, potem spremenljivko rotate povečamo. Če je na črti kateri izmed senzorjev na desni strani robota, potem spremenljivko `rotate` zmanjšamo. Spreminjnje (povečevanje/zmanjševanje) spremenljivke `rotate` je večje, če je v stiku s črto bolj zunanji senzor. Stik bolj zunanjih senzorjev s črto namreč pomeni, da mora robot bolj ostro zaviti. V primeru, da noben izmed senzorjev ni na črti, spremenljivko `rotate` pustimo na vrednosti 0 in robot vozi naravnost.
+Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da preveri ali je kateri izmed senzorjev na črti. Na podlagi te informacije spreminja vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Če je na črti kateri izmed senzorjev na levi strani robota, potem spremenljivko rotate povečamo. Če je na črti kateri izmed senzorjev na desni strani robota, potem spremenljivko `rotate` zmanjšamo. Spreminjanje (povečevanje/zmanjševanje) spremenljivke `rotate` je večje, če je v stiku s črto bolj zunanji senzor. Stik bolj zunanjih senzorjev s črto namreč pomeni, da mora robot bolj ostro zaviti. V primeru, da noben izmed senzorjev ni na črti, spremenljivko `rotate` pustimo na vrednosti 0 in robot vozi naravnost.
 
 ### Koda
 
