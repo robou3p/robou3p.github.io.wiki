@@ -46,8 +46,8 @@ void loop() {
 ```
 ### Poglej tudi
 
-[robot.beep()](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
+[`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
 
-[delay()](https://www.arduino.cc/reference/en/language/functions/time/delay/)
+[`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
 ### Opombe
