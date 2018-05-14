@@ -1,16 +1,16 @@
 ### Opis
 
-Robot vozi po progi in z vsakim opravljenim krogom spremeni vrednosti parametrov tako, da bo vožnja naslednjič čim boljša. Parametri, ki jih spreminja so parametri PID krmiljenja (proporcionalni koeficient – kp , integracijski koeficient – ki in diferencialni koeficient – kd) ter hitrost vožnje. Spreminjanje parametrov poteka na podlagi informacij o odvodu časa potrebnega za krog po posameznem parametru. Vsak krog je spremenjen le en parameter.
+Robot vozi po progi in z vsakim opravljenim krogom spremeni vrednosti parametrov tako, da bo vožnja naslednjič čim boljša. Parametri, ki jih spreminja so parametri PID krmiljenja (proporcionalni koeficient – kp , integracijski koeficient – ki in diferencialni koeficient – kd) ter hitrost vožnje. Spreminjanje parametrov poteka na podlagi informacij o odvodu časa, potrebnega za krog po posameznem parametru. Vsak krog je spremenjen le en parameter.
 
-Robotu definiramo parametre vožnje prvih 6 krogov in ta jih prevozi s pomočjo funkcije `robot.drive()`.  Za prvi krog se šteje že del kroga od koder robot začne vožnjo pa do ciljne črte. Drugi krog se ponovi z enakimi parametri. Tretji krog nekoliko spremeni kp v poljubno smer. Četrti krog spremeni ki, peti krog kd in šesti krog hitrost. 
+Robotu definiramo parametre vožnje prvih 6 krogov, ki jih ta prevozi s pomočjo funkcije `robot.drive()`.  Za prvi krog se šteje že del kroga od koder robot začne vožnjo pa do ciljne črte. Drugi krog se ponovi z enakimi parametri. Tretji krog nekoliko spremeni kp v poljubno smer. Četrti krog spremeni ki, peti krog kd in šesti krog hitrost. 
 
-Na podlagi časov prvih 6 krogov se izračunajo odvodi časa po posameznih parametrih. Te prvi odvodi nam govorijo o tem v katero smer je smiselno naslednjič posamezne parametre spremeniti. 
+Na podlagi časov prvih 6 krogov se izračunajo odvodi časa po posameznih parametrih. Prvi odvodi nam govorijo o tem, v katero smer je naslednjič smiselno spremeniti posamezne parametre. 
 
-Sedmi krog algoritem kp poveča ali zmanjša na podlagi informacije o odvodu časa potrebnega za krog po kp. Osmi krog se na podlagi odvoda časa potrebnega za krog po ki odloči ali naj ki poveča ali zmanjša. To se nato ponovi še za kd in hitrost. Vse skupaj se v zanki ponavlja dokler robot ne pade iz proge.
+Sedmi krog algoritem kp poveča ali zmanjša na podlagi informacije o odvodu časa, potrebnega za krog po kp. Osmi krog se na podlagi odvoda časa, potrebnega za krog po ki odloči ali naj ki poveča ali zmanjša. To se nato ponovi še za kd in hitrost. Vse skupaj se v zanki ponavlja dokler robot ne pade iz proge.
 
 Spreminjanje posameznih parametrov je omejeno z minimalno in maksimalno spremembo. S tem zagotovimo dve stvari. Približamo se hitrost konvergence algoritma, ki  deluje le na podlagi gradientnega spusta in pa zanesljivosti algoritma, ki parametre spreminja s konstantnimi koraki.
 
-Ko robot pade iz proge začne z vožnjo nazaj dokler proge ponovno najde. Če eden od senzorjev zazna progo se robot ustavi in ponovno začne voziti po progi. Parametri nadaljnje vožnje so parametri, s katerimi je robot še nazadnje uspešno prepeljal krog. V primeru, da proge ne najde se ustavi in čaka na pritisk funkcijskega gumba.
+Ko robot pade iz proge začne z vožnjo nazaj dokler proge ponovno najde. Če eden od senzorjev zazna progo, se robot ustavi in ponovno začne voziti po progi. Parametri nadaljnje vožnje so parametri, s katerimi je robot še nazadnje uspešno prepeljal krog. V primeru, da proge ne najde se ustavi in čaka na pritisk funkcijskega gumba.
 
 ### Koda
 
