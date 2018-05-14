@@ -38,7 +38,7 @@ void loop() {
 }
 ```
 
-### Poglej tudi
+### Glej tudi
 [`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
 [`Serial1.begin()`](https://www.arduino.cc/en/serial/begin)
