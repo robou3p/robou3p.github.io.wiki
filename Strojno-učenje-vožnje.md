@@ -454,7 +454,7 @@ void loop() {
 }
 
 ```
-### Poglej tudi
+### Glej tudi
 
 [`Serial.Begin()`](https://www.arduino.cc/en/serial/begin)
 
