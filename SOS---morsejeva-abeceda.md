@@ -20,28 +20,28 @@ void setup() {
 
 void loop() {
   //črka S
-  robot.beep(600, 100); //pika
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 100); //pika
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 100); //pika
-  delay(300); //presledek po črki
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(300); //čaka 300ms (presledek po črki)
   
   //črka O
-  robot.beep(600, 300); //črta
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 300); //črta
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 300); //črta
-  delay(300); //presledek po črki
+  robot.beep(600, 300); //pisk 600Hz 300ms (črta)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 300); //pisk 600Hz 300ms (črta)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 300); //pisk 600Hz 300ms (črta)
+  delay(300); //čaka 300ms (presledek po črki)
   
   //črka S
-  robot.beep(600, 100); //pika
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 100); //pika
-  delay(100); //presledek znotraj črke
-  robot.beep(600, 100); //pika
-  delay(700); //presledek po besedi
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(100); //čaka 100ms (presledek znotraj črke)
+  robot.beep(600, 100); //pisk 600Hz 100ms (pika)
+  delay(700); //čaka 700ms (presledek po besedi)
 }
 ```
 ### Glej tudi
