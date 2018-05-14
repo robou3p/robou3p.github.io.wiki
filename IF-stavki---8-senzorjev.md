@@ -83,7 +83,7 @@ void loop() {
   robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
 ```
-### Poglej tudi
+### Glej tudi
 
 [`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
