@@ -44,7 +44,7 @@ void loop() {
   }
 }
 ```
-### Poglej tudi
+### Glej tudi
 
 [`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
