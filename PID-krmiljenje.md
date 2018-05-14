@@ -45,15 +45,15 @@ void loop() {
 ```
 ### Poglej tudi
 
-[robot.buttonPressed()](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
 
-[robot.motor[].setVoltage()](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
+[`robot.motor[].setVoltage()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.motor%5B%5D.setVoltage())
 
-[robot.line.calibrate()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
 
-[robot.line.getPosition()](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
+[`robot.line.getPosition()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getPosition())
 
-[robot.drive()](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
+[`robot.drive()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.drive())
 
 ### Opombe
 Program je v mnogih pogledih podoben tistemu v [PI krmiljenju](https://github.com/robou3p/robou3p.github.io/wiki/PI-krmiljenje). Prav tako uporablja vseh 8 senzorjev, spremlja odmik od črte s funkcijo `robot.line.getPosition()` in za prilagajanje zavijanja spreminja spremenljivko `rotate`.
