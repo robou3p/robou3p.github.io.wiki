@@ -4,13 +4,13 @@ Robot se lahko vozi naravnost ali pa kroži.
 
 ### Klic
 
-`robot.drive(speed, radial velocity);`
+`robot.drive(speed, radial_velocity);`
 
 ### Vhodni parametri
 
 `speed` tipa `float`: Hitrost robotka v m/s.
 
-`radial velocity` tipa `float`: Kotna hitrost robotka v rad/s.
+`radial_velocity` tipa `float`: Kotna hitrost robotka v rad/s.
 
 ### Izhod
 
