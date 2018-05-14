@@ -1,1 +1,53 @@
-aaa
+### Opis
+
+Robot v morsejevi abecedi zapiska SOS. Piska s pomočjo piezo brenčala, ki je na sliki obkrožen z rdečo.
+
+<img width="200" alt="robot_2_sensors" src="https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png">
+
+V `void.setup()` program čaka na pritisk funkcijskega gumba, ki je na sliki obkrožen z zeleno.
+
+V `void.loop()` je del programa, ki povzroča piskanje. V ta namen je uporabljena funkcija `robot.beep()`, kjer definiramo frekvenco in trajanje piska. Za premore med piski pa je uporabljena funkcija `delay()`.
+
+### Koda
+
+```C
+#include <Robot.h>
+
+void setup() {
+  while(!robot.buttonPressed()); //čaka na pritisk tipke
+  delay(250); 
+}
+
+void loop() {
+  //črka S
+  robot.beep(600, 100); //pika
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 100); //pika
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 100); //pika
+  delay(300); //presledek po črki
+  
+  //črka O
+  robot.beep(600, 300); //črta
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 300); //črta
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 300); //črta
+  delay(300); //presledek po črki
+  
+  //črka S
+  robot.beep(600, 100); //pika
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 100); //pika
+  delay(100); //presledek znotraj črke
+  robot.beep(600, 100); //pika
+  delay(700); //presledek po besedi
+}
+```
+### Poglej tudi
+
+[robot.beep()](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
+
+[delay()](https://www.arduino.cc/reference/en/language/functions/time/delay/)
+
+### Opombe
