@@ -20,6 +20,10 @@
 
 [Vožnja v kvadratu](https://github.com/robou3p/robou3p.github.io/wiki/Vožnja-v-kvadratu)
 
+[Vožnja v trikotniku](https://github.com/robou3p/robou3p.github.io/wiki/Vo%C5%BEnja-v-trikotniku)
+
+[Vožnja v krogu](https://github.com/robou3p/robou3p.github.io/wiki/Vo%C5%BEnja-v-krogu)
+
 ### Krmiljenje
 [Sledenje črti s funkcijo robot.drive() (od if do PID)](https://github.com/robou3p/robou3p.github.io/wiki/Sledenje-%C4%8Drti-s-funkcijo-robot.drive()-(od-if-do-PID))
 
