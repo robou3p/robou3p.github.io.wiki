@@ -1,13 +1,13 @@
 ### Opis
-Način sledenja črti s pomočjo PID krmiljenja. Uporabljenih je 8 seznzorjev, ki so na spodnji sliki obkroženi z rdečo.
+Način sledenja črti s pomočjo PID krmiljenja. Uporabljenih je 8 senzorjev, ki so na spodnji sliki obkroženi z rdečo.
 
 <img width="200" alt="robot_8_sensors" src="https://user-images.githubusercontent.com/37081661/39865998-1f96de42-544f-11e8-90d4-aee7051dac91.png">
 
-Znotraj `void.setup()` poteka kalibracija senzorjav za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
+Znotraj `void.setup()` poteka kalibracija senzorjev za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
 
 Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da s pomočjo funkcije `robot.line.getPosition()` preverja odmik črte od sredine robota in ga shranjuje v spremenljivko `error`. Izračuna se tudi `integral` (seštevek predhodnih odmikov omejen z minimalno in maksimalno vrednostjo) in `difference` (spremembo odmika izračunano iz prejšnjega in zdajšnjega odmika).
 
-S pomočjo vrednosti `error`, `integral` in `difference` se izračuna vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Pri izračunu `rotate` vrednost `error`, `integral` in `difference` pomnožimo s pripadajočimi konstantami. Pravimo jim koeficient proporcionalnega ojačenja (kp), koeficient integralnega ojačanja (ki) in koeficient diferencialnega ojačanja (kd). Če je odmik majhen bo zavijanje rahlo, če je odmik velik pa bo zavijanje močno. Predznak odmika govori o tem v katero smer je potrebno zaviti.
+S pomočjo vrednosti `error`, `integral` in `difference` se izračuna vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Pri izračunu `rotate` vrednost `error`, `integral` in `difference` pomnožimo s pripadajočimi konstantami. Pravimo jim koeficient proporcionalnega ojačanja (kp), koeficient integralnega ojačanja (ki) in koeficient diferencialnega ojačanja (kd). Če je odmik majhen bo zavijanje rahlo, če je odmik velik pa bo zavijanje močno. Predznak odmika govori o tem v katero smer je potrebno zaviti.
 
 ### Koda
 
