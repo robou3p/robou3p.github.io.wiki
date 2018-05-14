@@ -1,10 +1,10 @@
 ### Opis
 
-Enostaven način sledenja črti z uporabo if stavkov. Uporabljena sta 2 seznzorja, ki sta na spodnji sliki obkrožena z rdečo.
+Enostaven način sledenja črti z uporabo if stavkov. Uporabljena sta 2 senzorja, ki sta na spodnji sliki obkrožena z rdečo.
 
 <img width="200" alt="robot_2_sensors" src="https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png">
 
-Znotraj `void.setup()` poteka kalibracija senzorjav za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
+Znotraj `void.setup()` poteka kalibracija senzorjev za črto. Vedno pred sledenjem črti je potrebno te senzorje kalibrirati (bolj podroben opis kalibracije najdemo v primeru [kalibracija](https://github.com/robou3p/robou3p.github.io/wiki/Kalibracija)). 
 
 Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da preveri ali je kateri izmed senzorjev na črti. Na podlagi te informacije spreminja vrednost spremenljivke `rotate`, ki opisuje zavijanje robota in je na koncu uporabljena v funkciji `robot.drive()`. Če je na črti levi senzor, spremenljivko `rotate` povečamo in robot posledično začne zavijati levo. Če je na črti desni senzor, spremenljivko `rotate` zmanjšamo in robot posledično začne zavijati desno. V primeru, da noben izmed senzorjev ni na črti, spremenljivko `rotate` pustimo na vrednosti 0 in robot vozi naravnost.
 
