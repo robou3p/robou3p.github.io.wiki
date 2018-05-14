@@ -2,7 +2,7 @@
 
 Robot v morsejevi abecedi zapiska SOS. Piska s pomočjo piezo brenčala, ki je na sliki obkrožen z rdečo.
 
-<img width="200" alt="robot_2_sensors" src="https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png">
+<img width="200" alt="robot_buzzer_button" src="https://user-images.githubusercontent.com/37081661/39998027-09636080-5785-11e8-976c-0e196beb0639.png">
 
 V `void.setup()` program čaka na pritisk funkcijskega gumba, ki je na sliki obkrožen z zeleno.
 
