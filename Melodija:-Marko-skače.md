@@ -38,35 +38,33 @@ void setup() {
 }
 
 void loop() {
-  robot.beep(e[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(e[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(e[i], tempo/4);
-  robot.beep(e[i], tempo/4);
-  robot.beep(d[i], tempo/4);
-  robot.beep(d[i], tempo/4);
-  robot.beep(c[i], tempo/2);
-  robot.beep(c[i], tempo/2);
-  robot.beep(c[i], tempo/2);
-  robot.beep(d[i], tempo/2);
-  robot.beep(e[i], tempo/4);
-  robot.beep(g[i], tempo/4);
-  robot.beep(g[i], tempo/2);
-  robot.beep(e[i], tempo/4);
-  robot.beep(e[i], tempo/4);
-  robot.beep(d[i], tempo/4);
-  robot.beep(d[i], tempo/4);
-  robot.beep(c[i], tempo/2);
-  robot.beep(c[i], tempo/2);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(d[octave], tempo/4);
+  robot.beep(d[octave], tempo/4);
+  robot.beep(c[octave], tempo/2);
+  robot.beep(c[octave], tempo/2);
+  robot.beep(c[octave], tempo/2);
+  robot.beep(d[octave], tempo/2);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(g[octave], tempo/4);
+  robot.beep(g[octave], tempo/2);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(e[octave], tempo/4);
+  robot.beep(d[octave], tempo/4);
+  robot.beep(d[octave], tempo/4);
+  robot.beep(c[octave], tempo/2);
+  robot.beep(c[octave], tempo/2);
   delay(5000);
 }
-
-
 ```
 ### Poglej tudi
 
