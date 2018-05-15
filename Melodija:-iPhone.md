@@ -30,7 +30,7 @@ int a_s[9] = {29, 58, 117, 233, 466, 932, 1965, 3729, 7459}; // a# nota
 int b[9] = {31, 62, 124, 247, 494, 988, 1976, 3951, 7902}; //b (oziroma h) nota
 
 int octave = 4; //definira izbrano oktavo
-int tempo = 3000; //definira tempo
+int tempo = 2500; //definira tempo
 
 void setup() {
   while(!robot.buttonPressed()); //čaka na pritisk tipke
