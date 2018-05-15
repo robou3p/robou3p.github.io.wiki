@@ -37,13 +37,13 @@ void loop() {
   rotate = 0;
   
   if(sensor_left_side == 1){ //če je levi senzor na črti
-    rotate = rotate + 25; //povečanje spremenljivke rotate pomeni zavijanje v levo
+    rotate = rotate + 2; //povečanje spremenljivke rotate pomeni zavijanje v levo
   }
   else if(sensor_right_side == 1){ //če je desni senzor na črti
-    rotate = rotate - 25; //zmanjšanje spremenljivke rotate pomeni zavijanje v desno
+    rotate = rotate - 2; //zmanjšanje spremenljivke rotate pomeni zavijanje v desno
   }
 
-  robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
+  robot.drive(0.15, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
 ```
 ### Glej tudi
