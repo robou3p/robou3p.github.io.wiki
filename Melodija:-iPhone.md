@@ -34,7 +34,7 @@ int tempo = 3000; //definira tempo
 
 void setup() {
   while(!robot.buttonPressed()); //čaka na pritisk tipke
-  delay(250); /čaka 0.25 sekunde
+  delay(250); //čaka 0.25 sekunde
 }
 
 void loop() {
