@@ -53,34 +53,34 @@ void loop() {
   rotate = 0;
   
   if(sensor_left_side_1 == 1){ //če je najbolj notranji senzor na levi strani na črti
-    rotate = rotate + 1; //malo poveča spremenljivko rotate, kar pomeni malo zavijanja v levo
+    rotate = rotate + 0.5; //malo poveča spremenljivko rotate, kar pomeni malo zavijanja v levo
   }
   else if(sensor_right_side_1 == 1){ //če je najbolj notranji senzor na desni strani na črti
-    rotate = rotate - 1; //malo zmanjša spremenljivko rotate, kar pomeni malo zavijanja v desno
+    rotate = rotate - 0.5; //malo zmanjša spremenljivko rotate, kar pomeni malo zavijanja v desno
   }
   
   else if(sensor_left_side_2 == 1){
-    rotate = rotate + 2;
+    rotate = rotate + 1.5;
   }
   else if(sensor_right_side_2 == 1){
-    rotate = rotate - 2;
+    rotate = rotate - 1.5;
   }
   
   else if(sensor_left_side_3 == 1){
-    rotate = rotate + 3;
+    rotate = rotate + 2.5;
   }
   else if(sensor_right_side_3 == 1){
-    rotate = rotate - 3;
+    rotate = rotate - 2.5;
   }
   
   else if(sensor_left_side_4 == 1){ //če je najbolj zunanji senzor na levi strani na črti
-    rotate = rotate + 4; //močno poveča spremenljivko rotate, kar pomeni močno zavijanja v levo
+    rotate = rotate + 3.5; //močno poveča spremenljivko rotate, kar pomeni močno zavijanja v levo
   }
   else if(sensor_right_side_4 == 1){ //če je zunanji notranji senzor na desni strani na črti
-    rotate = rotate - 4; //močno zmanjša spremenljivko rotate, kar pomeni močno zavijanja v desno
+    rotate = rotate - 3.5; //močno zmanjša spremenljivko rotate, kar pomeni močno zavijanja v desno
   }
   
-  robot.drive(0.15, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
+  robot.drive(0.2, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
 ```
 ### Glej tudi
