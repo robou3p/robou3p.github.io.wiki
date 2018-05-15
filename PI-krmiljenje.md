@@ -32,9 +32,9 @@ void loop() {
   error = robot.line.getPosition()*1000;  //prebere stanje senzorjev in vrne lokacijo črte glede na robota [mm]
   integral = constrain(integral + error, - 5, 5); //integral  dobimo kot seštevek napak pri čemer ga omejimo med -5 in 5, da ne naraste preveč 
 
-  rotate = - 1 * error - 0.5 * integral; //odmik in integral pomnožimo s svojima konstantama -> večja vrednost rotate pomeni močnejše zavijanje
+  rotate = - 0.1 * error - 0.1 * integral; //odmik in integral pomnožimo s svojima konstantama -> večja vrednost rotate pomeni močnejše zavijanje
 
-  robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
+  robot.drive(0.2, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
 }
 ```
 ### Poglej tudi
