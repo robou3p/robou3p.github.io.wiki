@@ -28,8 +28,8 @@ void loop() {
   robot.motor[LEFT].setVoltage(1.0); //na levem motorju nastavi 1 V
   robot.motor[RIGHT].setVoltage(1.0); //na desnem motorju nastavi 1 V
   delay(2000); //čaka 2 s
-  robot.motor[LEFT].setVoltage(1.0); //na levem motorju nastavi 0 V
-  robot.motor[RIGHT].setVoltage(-1.0); //na desnem motorju nastavi 0 V
+  robot.motor[LEFT].setVoltage(0); //na levem motorju nastavi 0 V
+  robot.motor[RIGHT].setVoltage(0); //na desnem motorju nastavi 0 V
   delay(600); //čaka 0.6 s
 }
 ```
