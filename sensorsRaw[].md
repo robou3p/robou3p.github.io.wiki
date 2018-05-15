@@ -8,7 +8,11 @@ sensorsRaw[] je javna spremenljivka knjižnice Distance v katero se shranjujejo 
 
 ### Parametri
 
-Izhodni:
+## Vhodni parametri
+
+Brez.
+
+## Izhodi
 
 `int16_t` V spremenljivki je shranjenih 6 vrednosti [0-1023]
 
