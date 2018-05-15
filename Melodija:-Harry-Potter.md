@@ -52,7 +52,7 @@ void loop() {
   robot.beep(d_s[octave], tempo/2);
   robot.beep(f[octave], tempo/4);
   robot.beep(b[octave-1], 3*tempo/4);
-  delay(0.5*tempo);
+  delay(tempo/2);
   robot.beep(b[octave-1], tempo/4);
   robot.beep(e[octave], 3*tempo/8);
   robot.beep(g[octave], tempo/8);
