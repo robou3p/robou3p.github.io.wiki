@@ -26,7 +26,6 @@ void loop() {
   delay(1000); //čaka 1 sekundo
   t = t + 1; //poveča t za 1
 }
-}
 ```
 ### Glej tudi
 
