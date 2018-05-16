@@ -41,7 +41,7 @@
 
 ### Komunikacija
 
-[Prek USB](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-USB-kabla)
+[Prek USB](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-USB)
 
 [Prek bluetooth](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-bluetooth)
 
