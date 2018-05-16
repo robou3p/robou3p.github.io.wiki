@@ -38,4 +38,11 @@
 [PID krmiljenje](https://github.com/robou3p/robou3p.github.io/wiki/PID-krmiljenje)
 
 [Strojno učenje vožnje](https://github.com/robou3p/robou3p.github.io/wiki/Strojno-u%C4%8Denje-vo%C5%BEnje)
+
+### Komunikacija
+
+[Prek USB kabla](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-USB-kabla)
+
+[Prek bluetooth](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-bluetooth)
+
 ### Ostalo
