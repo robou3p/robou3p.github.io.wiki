@@ -6,7 +6,7 @@ Spodnji primer deluje kot ura. Vsako sekundo robot zapiska in na serijskem monit
 
 V `void.setup()` se nastavi hitrost komunikacije prek USB. Temu sledi vrstica, ki povzroči čakanje na pritisk funkcijskega gumba.
 
-V `void.loop()` se spremenljivka `t` izpiše na serijske monitorju z uporabo `funkcije Serial.println()`. Nato robot zapiska, čaka 1 sekundo in spremenljivko t poveča za 1. To se ponavlja v neskončni zanki.
+V `void.loop()` se spremenljivka `t` izpiše na serijske monitorju z uporabo funkcije `Serial.println()`. Nato robot zapiska, čaka 1 sekundo in spremenljivko t poveča za 1. To se ponavlja v neskončni zanki.
 
 ### Koda
 
