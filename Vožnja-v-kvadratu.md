@@ -25,6 +25,6 @@ void loop() {
 
 [robot.turn()](https://github.com/robou3p/robou3p.github.io/wiki/robot.turn())
 
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/enMumwvLAug" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
+### Video
+
+[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
