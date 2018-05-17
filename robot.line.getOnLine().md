@@ -12,7 +12,7 @@ Določi ali je senzor i na črti ali ni.
 
 ### Izhod
 
-Tipa `int`: Številka 1, če pod senzorjem je črta, ali številka 0 če je ni.
+Tipa `int`: Številka 1, če pod senzorjem je črta, ali številka 0, če je ni.
 
 
 ### Primer kode
