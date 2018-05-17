@@ -15,8 +15,9 @@ Določi ali je senzor i na črti ali ni.
 Tipa `int`: Številka 1, pod senzorjem je črta, ali številka 0 če je ni.
 
 
-### Koda
-```
+### Primer kode
+
+```C
 #include <Robot.h>
 
 int i; //definiramo spremenljivko i
