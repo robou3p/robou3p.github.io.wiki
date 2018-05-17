@@ -10,9 +10,9 @@ sensorsRaw[] je javna spremenljivka knjižnice Distance v katero se shranjujejo 
 
 Brez.
 
-### Izhodi
+### Izhod
 
-Tipa `int` V spremenljivki je shranjenih 6 vrednosti [0-1023]
+Tipa `int`: V seznam šestih vrednosti [0-1023] prebranijh iz senzorjev.
 
 ### Primer kode
 
