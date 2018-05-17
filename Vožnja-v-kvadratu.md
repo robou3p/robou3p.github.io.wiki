@@ -27,4 +27,4 @@ void loop() {
 
 ### Video
 
-[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
+[![Everything Is AWESOME](https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
