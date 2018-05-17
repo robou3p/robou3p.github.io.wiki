@@ -3,7 +3,7 @@
 
 ### Klic
 
-`robot.line.ThresholdInclude();`
+`robot.line.setThresholdInclude();`
 
 ### Vhodni parametri
 
