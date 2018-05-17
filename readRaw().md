@@ -8,6 +8,13 @@ Možne vrednosti: [0-1023].
 
 `robot.distance.readRaw();`
 
+### Vhodni parametri
+
+Brez.
+
+### Izhod
+
+Brez.
 
 ### Primer kode
 
