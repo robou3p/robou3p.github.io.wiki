@@ -34,10 +34,10 @@ void loop() {
   sensor_right_side=bitRead(robot.line.getOnLine(),5); //shrani vrednost 1, če je desni senzor na črti in vrednost 0, če desni senzor ni na črti
   
   if(sensor_left_side == 1){ //če je levi senzor na črti
-    robot.drive(0.2, 2.5); //ob vožnji zavijaj levo
+    robot.drive(0.2, 3.5); //ob vožnji zavijaj levo
   }
   else if(sensor_right_side == 1){ //če je desni senzor na črti
-    robot.drive(0.2, -2.5); //ob vožnji zavijaj desno
+    robot.drive(0.2, -3.5); //ob vožnji zavijaj desno
   }
   else{
     robot.drive(0.2, 0); //vozi naravnost
