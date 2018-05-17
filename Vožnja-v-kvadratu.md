@@ -27,4 +27,6 @@ void loop() {
 
 ### Video
 
-[![Everything Is AWESOME](img width="200" https://user-images.githubusercontent.com/37081661/39862694-c418fa1e-5444-11e8-8b29-a1b80048a49e.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE"><img src="https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT"></a>
+</div>
