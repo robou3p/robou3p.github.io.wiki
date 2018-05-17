@@ -17,11 +17,27 @@ Brez.
 ### Primer kode
 
 ```C
+#include <Robot.h>
 
+
+void setup() {
+  robot.beep(440, 100); //postopek kalibracije je že opisan
+  while(!robot.buttonPressed());
+  robot.line.calibrate(5000);
+  robot.beep(440, 100);
+  while(!robot.buttonPressed());
+}
+
+
+void loop() {
+  robot.line.setThresholdLine(500); //nastavimo vrednost
+}
 ```
 
 ### Glej tudi
 
 
 ### Opombe
-Vrednosti, ki jih senzorji zaznajo se nahajajo med 0 in 1024. Če je črta črna zazna je to majhna vrednost blizu 0, če pa pod senzorjem črte ni pa je to večja vrednost bližje 1024.
+Vrednosti, ki jih senzorji zaznajo se nahajajo med 0 in 1024. Če je črta črna zazna je to majhna vrednost blizu 0, če pa pod senzorjem črte ni pa je to večja vrednost bližje 1024. Če nastavimo vrednost `thresholdLine`, robotku v bistvu povemo pod katero prebrano vrednostjo senzorja naj določi, da je prebrani senzor na črti.
+
+Osnovna vrednost, ki se uporabi če vrednosti ne nastavimo ročno je 500.
