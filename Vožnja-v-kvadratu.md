@@ -27,4 +27,4 @@ void loop() {
 
 ### Video
 
-[![Little red ridning hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
+[![Video: Vožnja v kvadratu](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Click to Watch!")
