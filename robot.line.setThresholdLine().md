@@ -44,6 +44,6 @@ void loop() {
 
 
 ### Opombe
-Vrednosti, ki jih senzorji zaznajo se nahajajo med 0 in 1024. Če je črta črna in se nahaja pod senzorjem je zaznana vrednost majhna - bližje 0, če pa pod senzorjem črte pa je ta vrednost večja - bližje 1024. Če nastavimo vrednost `thresholdLine`, robotku v bistvu povemo pod katero prebrano vrednostjo senzorja naj določi, da je prebrani senzor na črti.
+Vrednosti, ki jih senzorji zaznajo se nahajajo med 0 in 1024. Če je črta črna in se nahaja pod senzorjem je zaznana vrednost majhna - bližje 0, če pa pod senzorjem črte pa je ta vrednost večja - bližje 1024. Z nastavitvijo vrednosti `thresholdLine`, robotku v bistvu povemo pod katero prebrano vrednostjo senzorja naj določi, da je ta na črti. Recimo, da mu določimo vrednost 300. V tem primeru bo robotek zaznal, da je pod senzorjem črta če bo prebrana vrednost tega senzorja manjša od 300.
 
 Osnovna vrednost, ki se uporabi, če vrednosti ne nastavimo ročno je 500.
