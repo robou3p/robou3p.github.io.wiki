@@ -36,6 +36,12 @@ void loop() {
 
 ### Glej tudi
 
+[`robot.beep()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.beep())
+
+[`robot.buttonPressed()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.buttonPressed())
+
+[`robot.line.calibrate()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.calibrate())
+
 
 ### Opombe
 Vrednosti, ki jih senzorji zaznajo se nahajajo med 0 in 1024. Če je črta črna zazna je to majhna vrednost blizu 0, če pa pod senzorjem črte ni pa je to večja vrednost bližje 1024. Če nastavimo vrednost `thresholdLine`, robotku v bistvu povemo pod katero prebrano vrednostjo senzorja naj določi, da je prebrani senzor na črti.
