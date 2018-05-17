@@ -14,6 +14,7 @@ Znotraj `void.loop()` pa je del programa za sledenje črti. Deluje tako, da s po
 
 int rotate = 0; //definicija spremenljivke, ki govori o rotaciji robota
 float error = 0; //definicija spremenljivke, ki govori o napaki (odstopanju sredine robota od črte)
+float integral = 0;  //definicija spremenljivke, ki govori o integralu napake
 
 void setup() {
   while (!robot.buttonPressed()); //čaka na pritisk tipke
@@ -29,10 +30,11 @@ void setup() {
 
 void loop() {
   error = robot.line.getPosition()*1000;  //prebere stanje senzorjev in vrne lokacijo črte glede na robota [mm]
-  
-  rotate = - 0.1 * error; //odmik pomnožimo s konstanto -> večji odmik od sredine robota pomeni močnejše zavijanje
-  
-  robot.drive(0.2, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
+  integral = constrain(integral + error, - 5, 5); //integral  dobimo kot seštevek napak pri čemer ga omejimo med -5 in 5, da ne naraste preveč 
+
+  rotate = - 0.1 * error - 0.1 * integral; //odmik in integral pomnožimo s svojima konstantama -> večja vrednost rotate pomeni močnejše zavijanje
+
+  robot.drive(0.2, rotate); //vozi s hitrostjo 0.2 in izračunano rotacijo
 }
 ```
 ### Poglej tudi
