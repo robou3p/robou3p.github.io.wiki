@@ -8,7 +8,7 @@ Določi ali je senzor i na črti ali ni.
 
 ### Vhodni parametri
 
-`i` tipa `int`: Številka senzorja pod katerim preverajo ali je črta ali ni.
+`i` tipa `int`: Številka senzorja pod katerim preverjamo ali je črta ali ni.
 
 ### Izhod
 
