@@ -30,9 +30,9 @@ void setup() {
 void loop() {
   error = robot.line.getPosition()*1000;  //prebere stanje senzorjev in vrne lokacijo črte glede na robota [mm]
   
-  rotate = - 1 * error; //odmik pomnožimo s konstanto -> večji odmik od sredine robota pomeni močnejše zavijanje
+  rotate = - 0.1 * error; //odmik pomnožimo s konstanto -> večji odmik od sredine robota pomeni močnejše zavijanje
   
-  robot.drive(7, rotate); //vozi s hitrostjo 5 in izračunano rotacijo
+  robot.drive(0.2, rotate); //vozi s hitrostjo 0.2 in izračunano rotacijo
 }
 ```
 ### Glej tudi
