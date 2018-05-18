@@ -9,28 +9,23 @@ _____________________________________
 
 Blabla.
 
-Rešitev: ______.
 _____________________________________
 #### Ali je robot povezan z računalnikom?
 
 Blabla.
 
-Rešitev: ______.
 _____________________________________
 #### Ali deluje USB kabel?
 
 Blabla.
 
-Rešitev: ______.
 _____________________________________
 #### Ali imate nastavljeno pravo hitrost prenosa (Baud Rate)?
 
 Blabla.
 
-Rešitev: ______.
 _____________________________________
 #### Ali imate odprt serijski monitor (Serial Monitor)
 
 Blabla.
 
-Rešitev: ______.
