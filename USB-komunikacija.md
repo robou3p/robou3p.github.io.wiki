@@ -1,12 +1,11 @@
 Spodaj so zapisane pogoste težave in pripadajoče rešitve.
 _____________________________________
-#### Ali uporabljaš USB komunikacijo?
+#### Ali uporabljate USB komunikacijo?
 
-Blabla.
+Za USB komunikacijo uporabimo funkciji `Serial.begin()` in `Serial.print()` (oziroma `Serial.println()`). Preverite, da ne uporabljate slučajno funkcij za bluetooth komunikacijo, ki jih kličemo s `Serial1` in ne s `Serial`.
 
-Rešitev: ______.
 _____________________________________
-#### Ali imaš izbrana prava vrata (Port)?
+#### Ali imate izbrana prava vrata (Port)?
 
 Blabla.
 
@@ -24,13 +23,13 @@ Blabla.
 
 Rešitev: ______.
 _____________________________________
-#### Ali imaš nastavljeno pravo hitrost prenosa (Baud Rate)?
+#### Ali imate nastavljeno pravo hitrost prenosa (Baud Rate)?
 
 Blabla.
 
 Rešitev: ______.
 _____________________________________
-#### Ali imaš odprt serijski monitor (Serial Monitor)
+#### Ali imate odprt serijski monitor (Serial Monitor)
 
 Blabla.
 
