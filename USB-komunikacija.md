@@ -5,7 +5,7 @@ _____________________________________
 Preverite, če so pod Tools/Port izbrana prava vrata (angleško Port). Za komunikacijo prek USB so prava vrata tista s pripisom (Arduino/Genuino Micro).
 
 _____________________________________
-#### Ali imate odprt serijski monitor (Serial Monitor)
+#### Ali imate odprt serijski monitor (Serial Monitor)?
 Preverite, če imate odprt serijski monitor (angleško Serial Monitor). Odpremo ga s klikom povečevalnega stekla na desnem zgornjem delu Arduino IDE okolja. Vsa komunikacija z robotom poteka preko tega okna.
 
 _____________________________________
