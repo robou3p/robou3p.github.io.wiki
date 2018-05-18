@@ -2,23 +2,36 @@ Spodaj je zapisan seznam pogostih težav in pripadajočih rešitev.
 
 #### Ali uporabljaš USB komunikacijo?
 
-____________
+Blabla.
 
 Rešitev: ______.
 
-### Ali imaš izbrana prava vrata (Port)?
+#### Ali imaš izbrana prava vrata (Port)?
 
+Blabla.
 
+Rešitev: ______.
 
 #### Ali je robot povezan z računalnikom?
 
+Blabla.
 
-## Ali deluje USB kabel?
+Rešitev: ______.
 
+#### Ali deluje USB kabel?
 
-### Ali imaš nastavljeno pravo hitrost prenosa (Baud Rate)?
+Blabla.
 
+Rešitev: ______.
 
-### Ali imaš odprt serijski monitor (Serial Monitor)
+#### Ali imaš nastavljeno pravo hitrost prenosa (Baud Rate)?
 
+Blabla.
 
+Rešitev: ______.
+
+#### Ali imaš odprt serijski monitor (Serial Monitor)
+
+Blabla.
+
+Rešitev: ______.
