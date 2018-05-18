@@ -1,4 +1,5 @@
 [Nalaganje programa](https://github.com/robou3p/robou3p.github.io/wiki/Nalaganje-programa)
 
-[Robot z naloženim programom ne deluje]()
+[USB komunikacija](https://github.com/robou3p/robou3p.github.io/wiki/USB-komunikacija)
 
+[Bluetooth komunikacija](https://github.com/robou3p/robou3p.github.io/wiki/Bluetooth-komunikacija)
