@@ -11,7 +11,7 @@ Preverite, če so pod Tools/Port izbrana prava vrata (angleško Port). Na Window
 ** Ta Port se uporablja le za bluetooth komunikacijo - za nalaganje programa na robota je potrebno priključiti USB kabel in izbrati Port za USB.
 
 _____________________________________
-#### Ali imate odprt serijski monitor (Serial Monitor)
+#### Ali imate odprt serijski monitor (Serial Monitor)?
 Preverite, če imate odprt serijski monitor (angleško Serial Monitor). Odpremo ga s klikom povečevalnega stekla na desnem zgornjem delu Arduino IDE okolja. Vsa komunikacija z robotom poteka preko tega okna.
 
 _____________________________________
