@@ -7,6 +7,7 @@ Preverite, če je vzpostavljena povezava med robotom in računalnikom. Na Window
 _____________________________________
 #### Ali imate izbrana prava vrata (Port)?
 Preverite, če so pod Tools/Port izbrana prava vrata (angleško Port). Na Windows operacijskem sistemu lahko pod Device Manager/Ports preverite katera vrata se uporabljajo za komunikacijo prek bluetooth. V primeru, da izberete prava vrata in odprete serijski monitor bo utripajoča zelena lučka na robotu ostala prižgana.
+
 ** Ta Port se uporablja le za bluetooth komunikacijo - za nalaganje programa na robota je potrebno priključiti USB kabel in izbrati Port za USB.
 
 _____________________________________
