@@ -1,4 +1,4 @@
-Spodaj so zapisane pogoste težave in pripadajoče rešitve.
+Spodaj so zapisane pogoste težave pri USB komunikaciji in pripadajoče rešitve.
 
 _____________________________________
 #### Ali imate izbrana prava vrata (Port)?
