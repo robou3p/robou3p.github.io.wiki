@@ -73,3 +73,8 @@ void loop() {
 [`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
 ### Opombe
+
+
+### Video
+
+[![Video: Melodija: Marko skače](https://user-images.githubusercontent.com/37081661/40278447-86a4d7d0-5c31-11e8-9a31-a2fb34d223db.png)](https://www.youtube.com/watch?v=oQDXfKVeW7I "Click to Watch!")
