@@ -58,3 +58,8 @@ void loop() {
 [`bitRead()`](https://www.arduino.cc/reference/en/language/functions/bits-and-bytes/bitread/)
 
 [`robot.line.getOnLine()`](https://github.com/robou3p/robou3p.github.io/wiki/robot.line.getOnLine())
+
+
+### Video
+
+[![Video: Kalibracija](https://user-images.githubusercontent.com/37081661/40278432-3810bc38-5c31-11e8-92ea-180517a24edb.png)](https://www.youtube.com/watch?v=jVZPvEyHA18 "Click to Watch!")
