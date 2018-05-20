@@ -41,3 +41,8 @@ void loop() {
 Za razliko od [komunikacije preko USB](https://github.com/robou3p/robou3p.github.io/wiki/Komunikacija-prek-USB), se vse funkcije `Serial` spremenijo v `Serial1`. Tako uporabimo namesto `Serial.begin()` kar `Serial1.begin()` in namesto `Serial.println()` kar `Serial1.println()`.
 
 Preden lahko uporabimo zgornji program mora biti robot z računalnikom povezan. Na operacijskem sistemu Windows 10 ga povežemo pod Bluetooth & other devices/Add Bluetooth or other device.
+
+
+### Video
+
+[![Video: Komunikacija prek bluetooth](https://user-images.githubusercontent.com/37081661/40278463-a3fffd00-5c31-11e8-8e42-652bc7927ef1.png)](https://www.youtube.com/watch?v=yxk0la-vhHA "Click to Watch!")
