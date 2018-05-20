@@ -38,3 +38,8 @@ void loop() {
 [`delay()`](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
 ### Opombe
+
+
+### Video
+
+[![Video: Komunikacija prek USB](https://user-images.githubusercontent.com/37081661/40278458-9f1438f6-5c31-11e8-8b94-54544d407f1e.png)](https://www.youtube.com/watch?v=e4aV9DVAlpU "Click to Watch!")
