@@ -102,4 +102,4 @@ Delovanje tega programa je podobno tistemu v [IF stavki 2 senzorja (2. način)](
 
 ### Video
 
-[![Video: Sledenje črti z if stavki in 8 senzorji](https://user-images.githubusercontent.com/37081661/40278361-549a216a-5c30-11e8-97a0-465cef7d9e4c.png)](https://www.youtube.com/watch?v=3ACIwUQuNQk "Click to Watch!")
+[![Video: Sledenje črti z if stavki in 8 senzorji](https://user-images.githubusercontent.com/37081661/40278361-549a216a-5c30-11e8-97a0-465cef7d9e4c.png)](https://www.youtube.com/watch?v=UCdqkZ-5uJU "Click to Watch!")
