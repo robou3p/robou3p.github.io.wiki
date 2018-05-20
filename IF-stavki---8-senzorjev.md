@@ -99,3 +99,7 @@ void loop() {
 
 ### Opombe
 Delovanje tega programa je podobno tistemu v [IF stavki 2 senzorja (2. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki-2-senzorja-(2.-na%C4%8Din)). Namesto, da uporabljamo le informacije o stanjih 2 senzorjev v tem primeru uporabljamo informacije o stanjih vseh 8 senzorjev. S tem si lahko zagotovimo bolj "gladko" zavijanje. Če je na črti kateri izmed bolj notranjih senzorjev je zavijanje lahko rahno. Če pa je na črti kateri izmed bolj zunanjih senzorjev pa mora biti zavijanje bolj močno.
+
+### Video
+
+[![Video: Sledenje črti z if stavki in 8 senzorji](https://user-images.githubusercontent.com/37081661/40278361-549a216a-5c30-11e8-97a0-465cef7d9e4c.png)](https://www.youtube.com/watch?v=3ACIwUQuNQk "Click to Watch!")
