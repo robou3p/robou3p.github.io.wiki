@@ -53,3 +53,8 @@ void loop() {
 Program je v mnogih pogledih podoben tistemu v [P krmiljenju](https://github.com/robou3p/robou3p.github.io/wiki/P-krmiljenje). Prav tako uporablja vseh 8 senzorjev, spremlja odmik od črte s funkcijo `robot.line.getPosition()` in za prilagajanje zavijanja spreminja spremenljivko `rotate`.
 
 PI krmiljenje vsebuje dve konstanti označeni s kp in ki. Njun predznak govori o smeri zavijanja, velikost pa o načinu odziva na odmik robota od črte. P del krmiljenja je opisan že pod [P krmiljenje](https://github.com/robou3p/robou3p.github.io/wiki/P-krmiljenje). Integralni del pa je pomemben, saj s seštevanjem majhnih odmikov integral sčasoma postane dovolj velik, kar pa popravi tudi majhne odmike. Več o teoriji PI krmiljenja lahko najdete [tukaj](https://controlguru.com/integral-action-and-pi-control/).
+
+### Video
+
+[![Video: Sledenje črti s PI krmiljenjem](https://user-images.githubusercontent.com/37081661/40278367-688230c8-5c30-11e8-88e7-3d767566b3b4.png)](https://www.youtube.com/watch?v=573L_9NawZo "Click to Watch!")
+
