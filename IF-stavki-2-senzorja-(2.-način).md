@@ -63,3 +63,7 @@ void loop() {
 ### Opombe
 Delovanje tega programa je zelo podobno tistemu v [IF stavki 2 senzorja (1. način)](https://github.com/robou3p/robou3p.github.io/wiki/IF-stavki---2-senzorja-(1.-na%C4%8Din)). Namesto, da v if stavkih vsakič posebej uporabimo funkcijo `robot.drive()`, tu spreminjamo spremenljivko `rotate`. Ta govori o zavijanju robota.
 
+### Video
+
+[![Video: Sledenje črti z if stavki in 2 senzorjema (2. način)](https://user-images.githubusercontent.com/37081661/40278360-4b59396a-5c30-11e8-8e2c-556286b583d8.png)](https://www.youtube.com/watch?v=3ACIwUQuNQk "Click to Watch!")
+
