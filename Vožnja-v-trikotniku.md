@@ -24,3 +24,8 @@ void loop() {
 [robot.go()](https://github.com/robou3p/robou3p.github.io/wiki/robot.go())
 
 [robot.turn()](https://github.com/robou3p/robou3p.github.io/wiki/robot.turn())
+
+
+### Video
+
+[![Video: Vožnja v trikotniku](https://user-images.githubusercontent.com/37081661/40278018-a71b609a-5c29-11e8-884f-c164ec0186da.png)](https://www.youtube.com/watch?v=pbscu8PUqSs "Click to Watch!")
