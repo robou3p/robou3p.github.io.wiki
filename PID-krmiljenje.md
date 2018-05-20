@@ -59,3 +59,8 @@ void loop() {
 Program je v mnogih pogledih podoben tistemu v [PI krmiljenju](https://github.com/robou3p/robou3p.github.io/wiki/PI-krmiljenje). Prav tako uporablja vseh 8 senzorjev, spremlja odmik od črte s funkcijo `robot.line.getPosition()` in za prilagajanje zavijanja spreminja spremenljivko `rotate`.
 
 PID krmiljenje vsebuje tri konstante označene s kp, ki in kd. Njihov predznak govori o smeri zavijanja, velikost pa o načinu odziva na odmik robota od črte. P del krmiljenja je opisan že pod [P krmiljenje](https://github.com/robou3p/robou3p.github.io/wiki/P-krmiljenje), I del krmiljenja pa pod [PI krmiljenje](https://github.com/robou3p/robou3p.github.io/wiki/PI-krmiljenje). Diferencialni del pa je pomemben, saj se v primeru hitre spremebe odmika močno spremeni tudi spremenljivka `rotate`. Z dodatkom tega dela h krmiljenju zmanjšamo nihanje robota. Prav tako to omogoči povečanje koeficienta kp, kar zagotovi hitrejši odziv. Več o teoriji PID krmiljenja lahko najdete [tukaj](https://controlguru.com/pid-control-and-derivative-on-measurement/).
+
+### Video
+
+[![Video: Sledenje črti s PID krmiljenjem](https://user-images.githubusercontent.com/37081661/40278369-6e90caec-5c30-11e8-874a-293cedc08306.png)](https://www.youtube.com/watch?v=zGK67MF1lTk "Click to Watch!")
+
