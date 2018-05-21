@@ -19,11 +19,11 @@ void loop() {
     delay(1000); //zakasnitev za debouncing
 
     Serial.println("--- ZAČETEK TESTA LEVEGA MOTORJA ---");
-    Serial.println();
+    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
     test.motor(LEFT);
     Serial.println("--- KONEC TESTA LEVEGA MOTORJA ---");
-    Serial.println();
-    delay(2000);
+    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
 
     Serial.println("--- ZAČETEK TESTA DESNEGA MOTORJA ---");
     Serial.println();
@@ -54,11 +54,11 @@ void loop() {
     delay(2000);
 
     Serial.println("--- ZAČETEK TESTA BATERIJE ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.battery();
     Serial.println("--- KONEC TESTA BATERIJE ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja  
+    Serial.println();
+    delay(2000);
   }
 
   delay(10); //zakasnitev za zagotavljanje stabilnosti delovanja
