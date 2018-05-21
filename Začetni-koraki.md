@@ -39,4 +39,8 @@ Tu se doda se slike kako se nalozi program na robota, odpre serijski monitor in 
 
 ### 5 Sestavni deli robota
 
+![Zgoraj](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/top.jpg)
 
+![Spodaj](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/bottom.jpg)
+
+![Tretja oseba](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/3rdPerson.jpg)
