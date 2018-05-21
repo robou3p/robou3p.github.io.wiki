@@ -15,7 +15,7 @@ void setup() {
 
 void loop() {
 
-  if(robot.buttonPressed()){
+  if(robot.buttonPressed()){ //ob pritisku gumba se zacnejo izvajati testi po vrsti
     delay(1000); //zakasnitev za debouncing
 
     Serial.println("--- ZAČETEK TESTA BATERIJE ---");
