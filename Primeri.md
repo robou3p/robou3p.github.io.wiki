@@ -47,6 +47,6 @@
 
 ### Testiranje delovanja
 
-[Test vseh funkcij robota hkrati](https://github.com/robou3p/robou3p.github.io/wiki/Test-vsega)
+[Test vseh funkcij robota hkrati](https://github.com/robou3p/robou3p.github.io/wiki/Test-vseh-funkcij-robota-hkrati)
 
 ### Ostalo
