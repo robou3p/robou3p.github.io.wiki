@@ -10,7 +10,7 @@ Preverite, če imate odprt serijski monitor (angleško Serial Monitor). Odpremo 
 
 _____________________________________
 #### Ali imate nastavljeno pravo hitrost prenosa (Baud Rate)?
-Preverite ujemanje hitrost prenosta podatkov (angleško Baud Rate). To definiramo pri klicu funkcije `Serial.begin()`. Enaka vrednost mora biti nastavljena tudi na serijskem monitorju (angleško Serial Monitor). Tam je na dnu okna spustni meni, kjer izberemo hitrost prenosa.
+Preverite ujemanje hitrost prenosta podatkov (angleško Baud Rate). To definiramo pri klicu funkcije `Serial.begin()`. Enaka vrednost mora biti nastavljena tudi na serijskem monitorju (angleško Serial Monitor). Tam je na dnu okna spustni meni, kjer izberemo hitrost prenosa. V našem primeru robot že sam definira hitrost prenosa in jo nastavi na vrednost 115200.
 
 _____________________________________
 #### Ali uporabljate USB komunikacijo?
