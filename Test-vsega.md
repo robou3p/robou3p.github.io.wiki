@@ -26,47 +26,39 @@ void loop() {
     delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
 
     Serial.println("--- ZAČETEK TESTA LEVEGA MOTORJA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.motor(LEFT);
     Serial.println("--- KONEC TESTA LEVEGA MOTORJA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
+    Serial.println();
+    delay(2000);
 
     Serial.println("--- ZAČETEK TESTA DESNEGA MOTORJA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.motor(RIGHT);
     Serial.println("--- KONEC TESTA DESNEGA MOTORJA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
+    Serial.println();
+    delay(2000);
 
     Serial.println("--- ZAČETEK TESTA BRENČAČA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.buzzer();
     Serial.println("--- KONEC TESTA BRENČAČA ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
+    Serial.println();
+    delay(2000);
 
     Serial.println("--- ZAČETEK TESTA SENZORJEV ZA RAZDALJO ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.distance();
     Serial.println("--- KONEC TESTA SENZORJEV ZA RAZDALJO ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
+    Serial.println();
+    delay(2000);
 
     Serial.println("--- ZAČETEK TESTA SENZORJEV ZA SVETLOBO ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
+    Serial.println();
     test.line();
     Serial.println("--- KONEC TESTA SENZORJEV ZA SVETLOBO ---");
-    Serial.println(); //izpis prazne vrstice na serijski monitor za lepši pregled
-    delay(2000); //zakasnitev za zagotavljanje stabilnosti delovanja
-
-    //To spodaj ne deluje na 2. verziji robota
-    /*
-    test.temp();
-    test.mag();
-    test.accel();
-    test.gyro();
-    */
+    Serial.println();
+    delay(2000);
   }
 
   delay(10); //zakasnitev za zagotavljanje stabilnosti delovanja
