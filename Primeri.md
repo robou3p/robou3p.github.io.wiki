@@ -47,6 +47,6 @@
 
 ### Testni programi
 
-
+[Test vsega](https://github.com/robou3p/robou3p.github.io/wiki/Test-vsega)
 
 ### Ostalo
