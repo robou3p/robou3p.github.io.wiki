@@ -11,3 +11,7 @@ Robotek se lahko napaja na dva načina. Preko USB kabla ali pa preko baterije. �
 _____________________________________
 #### Ali mogoče kakšna komponenta na robotku ne deljuje pravilno?
 Robotek je lahko neodziven tudi v primeru okvare kakšne od komponent, na primer motorjev. Da preverimo ali vse komponente delujejo pravilno je potrebno izvesti test, ki je opisan tule:
+
+_____________________________________
+#### Ali je bi pritisnjen gumb reset?
+Če je bil pritisnjen gumb za resetiranje reobotka, bo robotek nekaj časa neodziven saj se mora ponovno zagnati.
