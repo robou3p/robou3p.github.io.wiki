@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija preveri ali se motor pravilno vrti v obe smeri. Pri z vhodnim parametrom funkciji povemo, katerega od motorjev naj testira. Parameter podamo v skladu s spodaj prikazano sintakso. V primeru pravilnega delovanja bo to izpisano na serijskem monitorju. Prav tako funkcija vrne sporočilo o napaki če test ni uspešen. Najprej se preveri vrtenje motorja naprej, nato pa še vrtenje nazaj.
+Funkcija preveri ali se izbrani motor pravilno vrti v obe smeri. Z vhodnim parametrom funkciji povemo, katerega od motorjev naj testira. Parameter podamo v skladu s spodaj prikazano sintakso. V primeru pravilnega delovanja bo to izpisano na serijskem monitorju. Prav tako funkcija vrne sporočilo o napaki če test ni uspešen. Najprej se preveri vrtenje motorja naprej, nato pa še vrtenje nazaj.
 
 ### Klic
 
@@ -21,10 +21,10 @@ Brez.
 #include <Test.h>
 
 void setup() {
-  while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
-  delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
+  while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
+  delay(1000); //počaka 1s zaradi zagotavljanja stabilnosti delovanja
   test.motor(LEFT); //preveri delovanje levega motorja
-  Serial.println(); //na serijski monitor izpise prazno vrstico za boljso preglednost
+  Serial.println(); //na serijski monitor izpiše prazno vrstico zaradi preglednosti
   test.motor(RIGHT); //preveri delovanje desnega motorja
 }
 
@@ -45,4 +45,4 @@ void loop() {
 
 ### Opombe
 
-Med samim izvajanjem testa naj bo robot v zraku, da se ne bo odpeljal z mize. Levi motor je tisti, ki je bližje priključka za USB kabel.
+Med samim izvajanjem testa držite robota v zraku, da se ne bo odpeljal z mize. Levi motor je tisti, ki je bližje priključka za USB kabel. Sestavne dele robota lahko vidite pod Začetni koraki - točka 5.
