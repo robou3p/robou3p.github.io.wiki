@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej se naredi kalibracija senzorjev, ki traja 5 sekund in se začne in konča s piskom (glej ##############). Nato mora uporabnik premakniti črto na določeno mesto pod robotom. Ko je dosežena željena lokacija črte bo robot zapiskal. Če imate naprimer črto pod levim bokom robota in robot ne zapaiska in na zaslon izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti ali senzorji pravilno delujejo. 
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej je potrebno opraviti kalibracijo senzorjev, ki traja 5 sekund (začne in konča se s piskom). Nato mora uporabnik sam postaviti črto na določeno mesto pod robotom. Ko je dosežena trenutno zastavljena lokacija črte, bo robot zapiskal. Če imate na primer črto pod levim bokom robota in robot ne zapiska in na zaslon ne izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti, ali senzorji delujejo kot bi morali. 
 
 ### Klic
 
@@ -21,7 +21,7 @@ Brez.
 #include <Test.h>
 
 void setup() {
-  while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
+  while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
   test.line(); //zažene test senzorjev črte
 }
@@ -39,4 +39,4 @@ void loop() {
 
 ### Opombe
 
-Celoten test mora biti opravljen pri nespremenjenih svetlobnih pogojih, saj so senzorji občutljivi na okoliško svetlobo. Zato se vedno znova na začetku opravi kalibracijo. Kalibracija je opravljena pravilno, če uporabnik premika robota levo in desno dovolj hitro. Tako vsakemu izmed osmih senzorjev za svetlobo pokaže maksimalno (bela podlaga) in minimalno vrednost (črna podlaga).
+Celoten test mora biti opravljen pri nespremenjenih svetlobnih pogojih, saj so senzorji občutljivi na okoliško svetlobo. Zato se vedno znova izvede kalibracija. Kalibracija je opravljena pravilno, če uporabnik premika robota levo in desno dovolj hitro. Tako vsakemu izmed osmih senzorjev za svetlobo pokaže maksimalno (bela podlaga) in minimalno vrednost (črna podlaga).
