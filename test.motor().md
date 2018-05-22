@@ -22,9 +22,10 @@ Brez.
 
 void setup() {
   while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
-  delay(1000); //počaka 1s zaradi zagotavljanja stabilnosti delovanja
+  delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
   test.motor(LEFT); //preveri delovanje levega motorja
   Serial.println(); //na serijski monitor izpiše prazno vrstico zaradi preglednosti
+  delay(1000); //počaka 1 s za debouncing
   test.motor(RIGHT); //preveri delovanje desnega motorja
 }
 
