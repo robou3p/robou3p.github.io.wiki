@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej je potrebno opraviti kalibracijo senzorjev, ki traja 5 sekund (začne in konča se s piskom). Nato mora uporabnik sam postaviti črto na določeno mesto pod robotom. Ko je dosežena trenutno zastavljena lokacija črte, bo robot zapiskal. Če imate na primer črto pod levim bokom robota in robot ne zapiska in na zaslon ne izpiše OK, potem senzorji ne delujejo pravilno. Pri tem testu mora torej uporabnik sam ugotoviti, ali senzorji delujejo kot bi morali. 
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Najprej je potrebno opraviti kalibracijo senzorjev, ki traja 5 sekund (začne in konča se s piskom). Nato mora uporabnik sam postaviti črto na določeno mesto pod robotom. Ko je dosežena trenutno zastavljena lokacija črte, bo robot zapiskal. Če imate na primer črto pod levim bokom robota in robot ne zapiska in na zaslon ne izpiše LEVA, potem senzorji ne delujejo pravilno. Prav tako senzorji ne delujejo če robot zapiska ko črta ni pod trenutno željenim mestom. Pri tem testu mora torej uporabnik sam ugotoviti, ali senzorji delujejo kot bi morali. 
 
 ### Klic
 
