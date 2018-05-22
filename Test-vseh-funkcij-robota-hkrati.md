@@ -5,7 +5,6 @@
 ### Koda
 
 ```C
-//#include <Robot.h>
 #include <Test.h> //pomembno je, da vključimo testno knjižnico
 
 void setup() {
