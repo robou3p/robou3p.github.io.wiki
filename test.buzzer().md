@@ -21,7 +21,7 @@ Brez.
 #include <Test.h>
 
 void setup() {
-  while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
+  while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //počaka 100 ms zaradi zagotavljanja stabilnosti delovanja
   test.buzzer(); //zažene test brenčača
 }
