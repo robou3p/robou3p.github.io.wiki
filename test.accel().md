@@ -1,6 +1,6 @@
 ### Opis
 
-Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverjanju mora uporabnik v X, Y in Z smeri preseči pospešek 11 m/s2 (glej opombe spodaj). To doseže s premikanjem robota v različnih smereh. Na monitor se vsakih 0,2 s izpisujejo meritve v realnem času za lažjo orientacijo. Če se meritev v določeni smeri ne izpisuje več, to pomeni da je bil prag v tej smeri presežen. Ko izginejo izpisi vseh treh smeri je test uspešen. Če senzorji ne delujejo, se izpiše sporočilo o napaki. Test lahko med izvajanjem prekinete s pritiskom gumba na robotu.
+Funkcija preko serijskega monitorja vodi uporabnika skozi postopek. Pri preverjanju mora uporabnik v X, Y in Z smeri preseči pospešek 11 m/s2 (glej opombe spodaj). To doseže s premikanjem robota v različnih smereh. Na monitor se vsakih 0,2 s izpisujejo meritve v realnem času za lažjo orientacijo. Če se meritev v določeni smeri ne izpisuje več, to pomeni da je bil prag v tej smeri že presežen. Ko izginejo izpisi vseh treh smeri je test uspešen. Če senzorji ne delujejo, se izpiše sporočilo o napaki. Test lahko med izvajanjem prekinete s pritiskom gumba na robotu.
 
 ### Klic
 
@@ -22,9 +22,9 @@ Brez.
 
 void setup() {
   robot.imu.begin();
-  while (!Serial); //nic se ne zgodi, dokler serijski monitor ni odprt
+  while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
   delay(100); //pocaka 100 ms zaradi zagotavljanja stabilnosti delovanja
-  test.accel(); //zazene test pospeskometra
+  test.accel(); //zažene test pospeškometra
 }
 
 void loop() {
