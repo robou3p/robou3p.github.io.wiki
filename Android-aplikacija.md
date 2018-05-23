@@ -16,7 +16,7 @@ V primeru prenosa s tega repozitorija je aplikacijo potrebno namestiti ročno ta
 ## Namestitev kode na Arduino robota
 
 Za povezovanje mobilne aplikacije z robotom je potrebno na robota naložiti Arduino kodo za Bluetooth.
-[Na tej povezavi](https://raw.githubusercontent.com/robou3p/robou3p.github.io/android/Android/android.ino) boste našli kodo (datoteka **arduino.ino**), ki jo je potrebno naložiti. Na svoj računalnik jo lahko prenesete s pritiskom tipk **CTRL + S**.
+[Na tej povezavi](https://raw.githubusercontent.com/robou3p/robou3p.github.io/android/Android/android.ino) boste našli kodo, ki jo je potrebno naložiti. Na svoj računalnik jo lahko prenesete s pritiskom tipk **CTRL + S**.
 
 Nato odprite Arduino IDE. Če še nimate nameščenega, si lahko navodila za pripravo okolja ogledate [tukaj](https://github.com/robou3p/robou3p.github.io/wiki/Za%C4%8Detni-koraki).
 Na isti povezavi si oglejte tudi točko **#2 Nalaganje programske knjižnice**, saj je potrebno naložiti knjižnico **"Robot.h"**.
