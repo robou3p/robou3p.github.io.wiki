@@ -6,16 +6,30 @@ Z aplikacijo *LakosBot* za Android je mogoče upravljati robota s pomočjo joyst
 
 ## Namestitev aplikacije na telefon
 
-Aplikacijo lahko [prenesete z Google Play-a](https://play.google.com/store/apps/details?id=org.lakos.lakosbot) ali [prenesete neposredno s tega reporzitorija](https://github.com/robou3p/robou3p.github.io/raw/android/Android/lakosbot-2-v1.0.1.apk).
+Aplikacijo lahko [prenesete z Google Play-a](https://play.google.com/store/apps/details?id=org.lakos.lakosbot) ali [prenesete neposredno s tega repozitorija](https://github.com/robou3p/robou3p.github.io/raw/android/Android/lakosbot-2-v1.0.1.apk).
 
-V primeru prenosa s tega reporzitorija je aplikacijo potrebno namestiti ročno tako, da na telefonu med prenosi (Downloads) poiščemo apk, ga s klikom nanj odpremo in namestimo:
+V primeru prenosa s tega repozitorija je aplikacijo potrebno namestiti ročno tako, da na telefonu med prenosi (Downloads) poiščemo apk, ga s klikom nanj odpremo in namestimo:
 
 ![Slika 1](http://shrani.si/f/3R/Pf/1DrsdcVJ/install1.png)
 ![Slika 2](http://shrani.si/f/m/8d/4UtZfmmJ/install2.png)
 
 ## Namestitev kode na Arduino robota
 
-todo: preveri, ali se da kodo naložit brez IDEja, knjižnice... da bi bilo čim lažje!
+Za povezovanje mobilne aplikacije z robotom je potrebno na robota naložiti Arduino kodo za Bluetooth.
+[Na tej povezavi](https://raw.githubusercontent.com/robou3p/robou3p.github.io/android/Android/android.ino) boste našli kodo, ki jo je potrebno naložiti. Na svoj računalnik jo lahko prenesete s pritiskom tipk **CTRL + S**.
+
+Nato odprite Arduino IDE. Če še nimate nameščenega, si lahko navodila za pripravo okolja ogledate [tukaj](https://github.com/robou3p/robou3p.github.io/wiki/Za%C4%8Detni-koraki).
+Na isti povezavi si oglejte tudi točko **#2 Nalaganje programske knjižnice**, saj je potrebno naložiti knjižnico **"Robot.h"**.
+
+V Arduino IDE pojdite na **Datoteka/File** -> **Odpri.../Open...** in odprite datoteko **android.ino**, ki ste jo prenesli na računalnik. Če se datoteka ne nahaja na naslovu android/android.ino, vas bo program na to opozoril - preprosto izberite 'V redu' in nadaljujte.
+
+![Slika 1](http://shrani.si/f/2X/QD/23u0wsrL/arduino1.png)
+
+Nato z USB/microUSB kablom povežite računalnik z robotom in v Arduino IDE kliknite na puščico (možnost **Naloži/Upload**). Ko se koda uspešno naloži, dobite izpis **Nalaganje končano**:
+
+![Slika 2](http://shrani.si/f/Z/EC/3yeM9hj9/arduino2.png)
+
+Sedaj je robot pripravljen, da ga preko Bluetootha povežete z mobilno napravo.
 
 ## Povezovanje z robotom v aplikaciji
 
