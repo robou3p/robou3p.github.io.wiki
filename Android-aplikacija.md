@@ -23,7 +23,7 @@ Na isti povezavi si oglejte tudi točko **#2 Nalaganje programske knjižnice**, 
 
 V Arduino IDE pojdite na **Datoteka/File** -> **Odpri.../Open...** in odprite datoteko **android.ino**, ki ste jo prenesli na računalnik. Če se datoteka ne nahaja na naslovu android/android.ino, vas bo program na to opozoril - preprosto izberite 'V redu' in nadaljujte.
 
-![Slika 1](http://shrani.si/f/2X/QD/23u0wsrL/arduino1.png)
+![Slika 1](http://shrani.si/f/2c/x0/2EosWzZV/arduino1v2.png)
 
 Nato z USB/microUSB kablom povežite računalnik z robotom in v Arduino IDE kliknite na puščico (možnost **Naloži/Upload**). Ko se koda uspešno naloži, dobite izpis **Nalaganje končano**:
 
