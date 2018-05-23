@@ -27,7 +27,7 @@ float kp; //proportional coefficient
 float ki; //integral coefficient
 float kd; //derivative coefficient
 float v; //speed
-float kb = 0.4; //break coefficient
+float kb = 0.01; //break coefficient
 
 int integral_constrain = 5; //constrains the integral between - and + this variable
 
@@ -57,25 +57,25 @@ float delta_ki; //change of parameter ki
 float delta_kd; //change of parameter kd
 float delta_v; //change of parameter v
 
-float kp_min_step = 0.1; //minimal step of parameter kp
-float kp_max_step = 0.6; //maximal step of parameter kp
+float kp_min_step = 0.005; //minimal step of parameter kp
+float kp_max_step = 0.02; //maximal step of parameter kp
 float lr_kp = 0.002; //learning rate for parameter kp
 int alpha_kp = 2; //reduction of steps and learning rate during learning (1-minimal reduction, 5-maximal advised reduction)
 
-float ki_min_step = 0.05; //minimal step of parameter ki
-float ki_max_step = 0.3; //maximal step of parameter ki
-float lr_ki = 0.002; //learning rate for parameter ki
+float ki_min_step = 0.001; //minimal step of parameter ki
+float ki_max_step = 0.006; //maximal step of parameter ki
+float lr_ki = 0.004; //learning rate for parameter ki
 int alpha_ki = 2; //reduction of steps and learning rate during learning (1-minimal reduction, 5-maximal advised reduction)
 
-float kd_min_step = 0.05; //minimal step of parameter kd
-float kd_max_step = 0.15; //maximal step of parameter kd
+float kd_min_step = 0.005; //minimal step of parameter kd
+float kd_max_step = 0.01; //maximal step of parameter kd
 float lr_kd = 0.001; //learning rate for parameter kd
 int alpha_kd = 2; //reduction of steps and learning rate during learning (1-minimal reduction, 5-maximal advised reduction)
 
-float v_min_step = 1; //minimal step of parameter v
-float v_max_step = 4; //maximal step of parameter v
-float lr_v = 0.25; //learning rate for parameter v
-int alpha_v = 3; //reduction of steps and learning rate during learning (1-minimal reduction, 5-maximal advised reduction)
+float v_min_step = 0.005; //minimal step of parameter v
+float v_max_step = 0.1; //maximal step of parameter v
+float lr_v = 0.5; //learning rate for parameter v
+int alpha_v = 2; //reduction of steps and learning rate during learning (1-minimal reduction, 5-maximal advised reduction)
 
 //-----OTHER-----
 int out = 0; //indicates weather the robot has not fallen off the track (out=0) or it has fallen of the track (out=1)
@@ -91,7 +91,7 @@ int lap_id = 1; //laps are numbered with sequential nuberes in order to identify
 int lap_number = 0; //number of lap the robot is driving 
 int crossed_line = 0; //is 1 only in the loop when the start/finish line is crossed
 
-int off_track_threshold=400; //determines how fast the robot is considered off the track (larger integer -> longer of the track)
+int off_track_threshold=40; //determines how fast the robot is considered off the track (larger integer -> longer of the track)
 int warning =0; //is 1 when the robot almost went of the track
 int out_number=0; //number of time the robot went of the track
 
@@ -126,12 +126,12 @@ void setup() {
 
 //__________________________________________________
 //INITIAL VALUES
-  parameters[0][1]=2; parameters[1][1]=1.1; parameters[2][1]=0.1; parameters[3][1]=20; //defining parameters for the 1st lap
-  parameters[0][2]=2; parameters[1][2]=1.1; parameters[2][2]=0.1; parameters[3][2]=20; //defining parameters for the 2nd lap
-  parameters[0][3]=2.6; parameters[1][3]=1.1; parameters[2][3]=0.1; parameters[3][3]=20; //defining parameters for the 3rd lap
-  parameters[0][4]=2.6; parameters[1][4]=0.8; parameters[2][4]=0.1; parameters[3][4]=20; //defining parameters for the 4th lap
-  parameters[0][5]=2.6; parameters[1][5]=0.8; parameters[2][5]=0.2; parameters[3][5]=20; //defining parameters for the 5th lap
-  parameters[0][6]=2.6; parameters[1][6]=0.8; parameters[2][6]=0.2; parameters[3][6]=26; //defining parameters for the 6th lap
+  parameters[0][1]=0.15; parameters[1][1]=0.03; parameters[2][1]=0.01; parameters[3][1]=0.5; //defining parameters for the 1st lap
+  parameters[0][2]=0.15; parameters[1][2]=0.03; parameters[2][2]=0.01; parameters[3][2]=0.5; //defining parameters for the 2nd lap
+  parameters[0][3]=0.20; parameters[1][3]=0.03; parameters[2][3]=0.01; parameters[3][3]=0.5; //defining parameters for the 3rd lap
+  parameters[0][4]=0.20; parameters[1][4]=0.01; parameters[2][4]=0.01; parameters[3][4]=0.5; //defining parameters for the 4th lap
+  parameters[0][5]=0.20; parameters[1][5]=0.01; parameters[2][5]=0.02; parameters[3][5]=0.5; //defining parameters for the 5th lap
+  parameters[0][6]=0.20; parameters[1][6]=0.01; parameters[2][6]=0.02; parameters[3][6]=0.65; //defining parameters for the 6th lap
 
   kp=parameters[0][1];
   ki=parameters[1][1];
@@ -170,6 +170,8 @@ void loop() {
     lap_timestamp=vl_time; //stores the time when the robot drives off the start/finish line
   }   
 //__________________________________________________
+
+
 
 //__________________________________________________
 //CALCULATING LAP TIME
@@ -387,10 +389,10 @@ void loop() {
 //ROBOT OUT OF TRACK
   if(sensors[0]==0 && sensors[1]==0 && sensors[2]==0 && sensors[3]==0 && sensors[4]==0 && sensors[5]==0 && sensors[6]==0 && sensors[7]==0){ //out of track if every sensor is off the track
     j=j+1;
-    if(j==12 && kb<0.55){ //if the robot is of the track for 12 loops increase kb (break coefficient)
+    if(j==12 && kb<0.015){ //if the robot is of the track for 12 loops increase kb (break coefficient)
       kb=1.05*kb;
-      if(kb>0.55){ //limit maximum value ofs break coefficent
-        kb=0.55;
+      if(kb>0.015){ //limit maximum value ofs break coefficent
+        kb=0.015;
       }
       Serial1.print("nearly went off track -> kb=");Serial1.println(kb);
       warning=1;
@@ -452,7 +454,6 @@ void loop() {
     j=0;
   }
 }
-
 ```
 ### Glej tudi
 
