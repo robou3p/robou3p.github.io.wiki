@@ -10,7 +10,7 @@ Robotek se lahko napaja na dva načina. Preko USB kabla ali pa preko baterije. �
 
 _____________________________________
 #### Ali mogoče kakšna komponenta na robotku ne deljuje pravilno?
-Robotek je lahko neodziven tudi v primeru okvare kakšne od komponent, na primer motorjev. Da preverimo ali vse komponente delujejo pravilno je potrebno izvesti test, ki je opisan v zavihku za [testiranje robotka](https://github.com/robou3p/robou3p.github.io/wiki/Test-vseh-funkcij-robota-hkrati)
+Robotek je lahko neodziven tudi v primeru okvare kakšne od komponent, na primer motorjev. Da preverimo ali vse komponente delujejo pravilno je potrebno izvesti test, ki je opisan v zavihku za [testiranje robotka](https://github.com/robou3p/robou3p.github.io/wiki/Test-vseh-funkcij-robota-hkrati).
 
 _____________________________________
 #### Ali je bi pritisnjen gumb reset?
