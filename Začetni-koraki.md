@@ -33,7 +33,22 @@ Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo
 
 ### 3 Prvi program za Arduino
 
-Tu se doda se slike kako se nalozi program na robota, odpre serijski monitor in izbere pravilno hitrost komunikacije.
+Spodnjo kodo kopirajte v okno programskega okolja Arduino. Preverite, da imate izbrano pravilno razvojno ploščico (Tools -> Board -> Arduino/Genuino Micro) in pravilna vrata za komunikacijo (Tools -> Port -> COMx (Arduino/Genuino Micro)). Številka COM vrat se razlikuje od računalnika do računalnika. Za nalaganje programa na robota kliknite drugi gumb iz leve (gumb s puščico v desno). Ko se nalaganje uspešno konča, bo levo spodaj prikazano "Done uploading". Robot bo sam od sebe začel piskati. Za orientacijo si lahko ogledate videoposnetek na [https://www.youtube.com/watch?v=7dchR_Cmrfg](https://www.youtube.com/watch?v=7dchR_Cmrfg).
+
+```c
+#include <Robot.h>
+
+void setup() {
+
+}
+
+void loop() {
+  robot.beep(400, 2000); //Zaigra frekvenco 400 Hz za 500 miliseknud.
+  delay(3000); //Počaka 3 sekunde.
+}
+```
+
+Pri programih, ki jih boste na robota nalagali kasneje, bo potrebno določiti še hitrost prejemanja podatkov (Baud rate). To storite tako, da v desnem zgornjem kotu kliknete na znak povečevalnega stekla z znakom +. Odpre se vam serijski monitor, kjer boste prejemali podatke iz robota. V desnem spodnjem kotu serijskega monitorja nastavite "115200 baud". Za orientacijo si lahko ogledate videoposnetek na [https://www.youtube.com/watch?v=e4aV9DVAlpU](https://www.youtube.com/watch?v=e4aV9DVAlpU).
 
 ### 4 Nalaganje razvojnega okolja Ardublockly
 
