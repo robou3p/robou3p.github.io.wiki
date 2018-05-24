@@ -44,6 +44,7 @@ Ko imamo naložene vse datoteke, moramo odpreti datoteko `ardublockly/ServerComp
 ![Naslovi datotek](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/Naslovi%20datotek.PNG)
 
 Sepravi moramo datoteke `arduino_debug.exe` in `ardublockly` poiskati na svojem računalniku in zapisati pot do njih. Ko zapišemo potrebne podatke, shranimo spremembe in zapremo. 
+
 Sedaj lahko z dvojnim klikom na  `ardublockly_run.bat ` ali `ardublockly.exe` zaženemo Ardublocly, ki je sedaj pripravljen na uporabo.
 
 
