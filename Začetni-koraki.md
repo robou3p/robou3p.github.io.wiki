@@ -52,11 +52,11 @@ Z metodo potegni in izpusti sestavimo željeno serijo blokov:
 
 ![OsnovniArdu](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/OsnovniArdu.PNG)
 
-Potem moramo kodo naložiti še na program Arduino, s klikom na gumb Odpri skico v IDE:
+Potem moramo kodo naložiti na program Arduino, s klikom na gumb Odpri skico v IDE:
 
 ![SkicaIDE](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/SkicaIDE.png)
 
-Ko se nam odpre program Arduino, ga moramo samo pognati, kakor je razloženo že v prejšnjih točkah. Ne smemo pozabiti preveriti v zavihku Orodja, še pravilna vrata in ploščo:
+Ko se nam odpre program Arduino, ga moramo samo pognati, kakor je razloženo že v prejšnjih točkah. Ne smemo pozabiti v zavihku Orodja, preveriti če so bila izbrana pravilna vrata in plošča:
 
 ![zagnanovArduino](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/zagnanovArduino.PNG)
 
