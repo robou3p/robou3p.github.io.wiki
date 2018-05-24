@@ -35,7 +35,16 @@ Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo
 
 Tu se doda se slike kako se nalozi program na robota, odpre serijski monitor in izbere pravilno hitrost komunikacije.
 
-### 4 Nalaganje razvojnega okolja Scratch
+### 4 Nalaganje razvojnega okolja Ardublockly
+
+Najprej moramo obiskati spletno stran: https://github.com/robou3p/robou3p.github.io in naložiti datoteko Ardublockly na željen računalnik. 
+
+Ko imamo naložene vse datoteke, moramo odpreti datoteko `ardublockly/ServerCompilerSettings.ini` s programom Beležnica ali WordPad. Spremeniti moramo naslov označenih datotek, da se ujemajo z lokacijo na našem računalniku:
+
+![Naslovi datotek](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/Naslovi%20datotek.PNG)
+
+Sepravi moramo željene datoteke `arduino_debug.exe` in `ardublockly` poiskati na svojem računalniku in zapisati pot do njih.
+
 
 ### 5 Sestavni deli robota
 
