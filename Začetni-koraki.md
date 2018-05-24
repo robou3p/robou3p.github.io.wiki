@@ -27,10 +27,16 @@ Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na k
 
 ![povezava2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava2.png)
 
+
+
+
 # 2 Nalaganje programske knjižnice
 Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v `This PC/Documents/Arduino/libraries`
 
 ![knjiznica](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/knjiznca.png)
+
+
+
 
 # 3 Prvi program za Arduino
 
@@ -51,6 +57,9 @@ void loop() {
 
 Pri programih, ki jih boste na robota nalagali kasneje, bo potrebno določiti še hitrost prejemanja podatkov (Baud rate). To storite tako, da v desnem zgornjem kotu kliknete na znak povečevalnega stekla z znakom +. Odpre se vam serijski monitor, kjer boste prejemali podatke iz robota. V desnem spodnjem kotu serijskega monitorja nastavite "115200 baud". Za orientacijo si lahko ogledate videoposnetek na [https://www.youtube.com/watch?v=e4aV9DVAlpU](https://www.youtube.com/watch?v=e4aV9DVAlpU).
 
+
+
+
 # 4 Nalaganje razvojnega okolja Ardublockly
 
 Najprej moramo obiskati spletno stran: https://github.com/robou3p/robou3p.github.io in naložiti datoteko Ardublockly na željen računalnik. 
@@ -62,6 +71,9 @@ Ko imamo naložene vse datoteke, moramo odpreti datoteko `ardublockly/ServerComp
 Sepravi moramo datoteke `arduino_debug.exe` in `ardublockly` poiskati na svojem računalniku in zapisati pot do njih. Ko zapišemo potrebne podatke, shranimo spremembe in zapremo. 
 
 Sedaj lahko z dvojnim klikom na  `ardublockly_run.bat ` ali `ardublockly.exe` zaženemo Ardublocly, ki je sedaj pripravljen na uporabo.
+
+
+
 
 # 5 Prvi program za Ardublockly
 Z metodo potegni in izpusti sestavimo željeno serijo blokov:
@@ -75,6 +87,9 @@ Potem moramo kodo naložiti na program Arduino, s klikom na gumb Odpri skico v I
 Ko se nam odpre program Arduino, ga moramo samo pognati, kakor je razloženo že v prejšnjih točkah. Ne smemo pozabiti v zavihku Orodja, preveriti če so bila izbrana pravilna vrata in plošča:
 
 ![zagnanovArduino](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/zagnanovArduino.PNG)
+
+
+
 
 # 6 Sestavni deli robota
 
