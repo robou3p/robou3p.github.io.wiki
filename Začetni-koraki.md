@@ -26,10 +26,10 @@ Najprej moramo izbrati katero arduino ploščico uporabljamo (za robota je to `A
 Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na katerega se je povezala naša ploščica
 
 ![povezava2](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/povezava2.png)
- 
- 
- 
- 
+
+
+
+
 # 2 Nalaganje programske knjižnice
 Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v `This PC/Documents/Arduino/libraries`
 
