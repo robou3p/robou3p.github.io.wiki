@@ -5,18 +5,17 @@
 ### Koda
 
 ```C
-#include <EEPROM.h>
+#include <EEPROM.h> //pomembno je, da vključimo knjižnico za manipulacijo pomnilnika EEPROM
 
 void setup() {
-  float f = 0.00f;   //Variable to store data read from EEPROM.
-  int address = 0; //EEPROM address to start reading from
-  while (!Serial);
+  int d = 0; //začasna spremenljivka za hranjenje podatkov, ki se izpisujejo
+  int address = 0; //začetni EEPROM naslov
+  while (!Serial); //nič se ne zgodi, dokler serijski monitor ni odprt
 
   for (int i = 0; i < 12; i++){
-    //Get the float data from the EEPROM at position 'address'
-    EEPROM.get(address, f);
-    Serial.println(f, 3);    //This may print 'ovf, nan' if the data inside the EEPROM is not a valid float.
-    address += sizeof(float);
+    EEPROM.get(address, d); //prebere spremenljivko tipa int na naslovu address in jo spravi v d
+    Serial.println(d); //izpis prebranega na serijski monitor
+    address += sizeof(int); //kazalec za mesto shranjevanja premaknemo naprej za velikost podatka
   }
 }
 
