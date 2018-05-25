@@ -51,8 +51,8 @@
 
 ### Ostalo
 
-Shranjevanje v EEPROM
+[Shranjevanje v EEPROM](https://github.com/robou3p/robou3p.github.io/wiki/Shranjevanje-v-EEPROM)
 
-Branje iz EEPROM
+[Branje iz EEPROM](https://github.com/robou3p/robou3p.github.io/wiki/Branje-iz-EEPROM)
 
-Brisanje EEPROM
+[Brisanje EEPROM](https://github.com/robou3p/robou3p.github.io/wiki/Brisanje-EEPROM)
