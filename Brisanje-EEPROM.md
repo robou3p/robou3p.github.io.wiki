@@ -6,6 +6,7 @@
 
 ```C
 #include <EEPROM.h> //pomembno je, da vključimo knjižnico za manipulacijo pomnilnika EEPROM
+#include <Robot.h>
 
 void setup() {
   int od = 0; //naslov kjer se začne brisanje
