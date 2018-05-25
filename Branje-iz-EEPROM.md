@@ -6,6 +6,7 @@
 
 ```C
 #include <EEPROM.h> //pomembno je, da vključimo knjižnico za manipulacijo pomnilnika EEPROM
+#include <Robot.h>
 
 void setup() {
   int d = 0; //začasna spremenljivka za hranjenje podatkov, ki se izpisujejo
