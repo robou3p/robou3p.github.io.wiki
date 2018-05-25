@@ -31,9 +31,13 @@ Potem povežemo ploščico z računalnikom preko USB kabla in izberemo PORT na k
 
 
 # 2 Nalaganje programske knjižnice
-Da naložimo novo knjižnico jo najprej prenesemo nato pa celotno mapo prenesemo v `This PC/Documents/Arduino/libraries`
+Da naložimo novo knjižnico, jo najprej prenesemo na naš računalnik kot datoteko. Nato pa celotno mapo prenesemo v `This PC/Documents/Arduino/libraries`.
 
 ![knjiznica](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/knjiznca.png)
+
+Če smo si na računalnik prenesli .zip verzijo datoteke knjižnice, jo lahko v ArduinoIDE okolje dodamo postopku prikazanem na spodnji sliki.
+
+![add zip library](https://github.com/robou3p/robou3p.github.io/blob/master/Wiki_images/add%20zip%20library.png)
 
 
 
