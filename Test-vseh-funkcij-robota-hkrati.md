@@ -1,6 +1,6 @@
 ### Opis
 
-
+Po uspešno naloženem programu odpremo serijski monitor. S pritiskom funkcijskega gumba začnemo test vseh funkcij. Uporabnik le sledi navodilom na serijskem monitorju. V kolikor naletite na težave, si preberite podrobne opise posameznih testnih funkcij. Povezave do njih najdete v razdelku "Glej tudi".
 
 ### Koda
 
