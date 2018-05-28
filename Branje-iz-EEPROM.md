@@ -28,7 +28,7 @@ void loop() {
 ```
 ### Glej tudi
 
-
+[EEPROMget](https://www.arduino.cc/en/Reference/EEPROMGet)
 
 ### Opombe
 
