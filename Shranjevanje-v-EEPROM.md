@@ -1,6 +1,6 @@
 ### Opis
 
-
+Spodaj napisana koda je namenjena shranjevanju kalibracijskih vrednosti senzorjev za razdaljo. Na prvih 6 naslovov (naslov 0 do 5) v pomnilniku se shranijo najmanjše prebrane vrednosti na posameznem senzorju. Na naslednjih 6 mest (6 do 11) pa se shranijo največje prebrane vrednosti senzorjev.
 
 ### Koda
 
@@ -109,6 +109,8 @@ void loop() {
 ```
 ### Glej tudi
 
-
+[EEPROMput](https://www.arduino.cc/en/Reference/EEPROMPut)
 
 ### Opombe
+
+EEPROM pomnilnik robota se ob izklopu napajanja ne izbriše.
