@@ -70,4 +70,4 @@ void loop() {
 
 ### Video
 
-[![Video: Melodija: Star wars](https://user-images.githubusercontent.com/37081661/40278451-91507842-5c31-11e8-8cde-49f0d17c769f.png)]( https://www.youtube.com/watch?v=mi27UjVFm5M "Click to Watch!")
+[![Video: Melodija: Star wars](https://user-images.githubusercontent.com/37081661/40278451-91507842-5c31-11e8-8cde-49f0d17c769f.png)](https://www.youtube.com/watch?v=CR5N7J0H3NE "Click to Watch!")
