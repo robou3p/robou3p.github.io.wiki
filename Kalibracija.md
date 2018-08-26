@@ -62,4 +62,4 @@ void loop() {
 
 ### Video
 
-[![Video: Kalibracija](https://user-images.githubusercontent.com/37081661/40278432-3810bc38-5c31-11e8-92ea-180517a24edb.png)] https://www.youtube.com/watch?v=fF-CkcI_AYc "Click to Watch!")
+[![Video: Kalibracija](https://user-images.githubusercontent.com/37081661/40278432-3810bc38-5c31-11e8-92ea-180517a24edb.png)](https://www.youtube.com/watch?v=fF-CkcI_AYc "Click to Watch!")
