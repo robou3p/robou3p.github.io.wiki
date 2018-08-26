@@ -28,4 +28,4 @@ void loop() {
 
 ### Video
 
-[![Video: Vožnja v trikotniku](https://user-images.githubusercontent.com/37081661/40278018-a71b609a-5c29-11e8-884f-c164ec0186da.png)](https://www.youtube.com/watch?v=pbscu8PUqSs "Click to Watch!")
+[![Video: Vožnja v trikotniku](https://user-images.githubusercontent.com/37081661/40278018-a71b609a-5c29-11e8-884f-c164ec0186da.png)](https://www.youtube.com/watch?v=e7En2a0kNTE "Click to Watch!")
