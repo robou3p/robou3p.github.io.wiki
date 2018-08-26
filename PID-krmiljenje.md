@@ -62,5 +62,5 @@ PID krmiljenje vsebuje tri konstante označene s kp, ki in kd. Njihov predznak g
 
 ### Video
 
-[![Video: Sledenje črti s PID krmiljenjem](https://user-images.githubusercontent.com/37081661/40278369-6e90caec-5c30-11e8-874a-293cedc08306.png)](https://www.youtube.com/watch?v=zGK67MF1lTk "Click to Watch!")
+[![Video: Sledenje črti s PID krmiljenjem](https://user-images.githubusercontent.com/37081661/40278369-6e90caec-5c30-11e8-874a-293cedc08306.png)](https://www.youtube.com/watch?v=XPyyxKf_Zjk "Click to Watch!")
 
