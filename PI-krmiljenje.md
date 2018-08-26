@@ -56,5 +56,5 @@ PI krmiljenje vsebuje dve konstanti označeni s kp in ki. Njun predznak govori o
 
 ### Video
 
-[![Video: Sledenje črti s PI krmiljenjem](https://user-images.githubusercontent.com/37081661/40278367-688230c8-5c30-11e8-88e7-3d767566b3b4.png)](https://www.youtube.com/watch?v=573L_9NawZo "Click to Watch!")
+[![Video: Sledenje črti s PI krmiljenjem](https://user-images.githubusercontent.com/37081661/40278367-688230c8-5c30-11e8-88e7-3d767566b3b4.png)](https://www.youtube.com/watch?v=hraLOKnSbd8 "Click to Watch!")
 
