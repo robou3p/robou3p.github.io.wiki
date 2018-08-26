@@ -27,4 +27,4 @@ void loop() {
 
 ### Video
 
-[![Video: Vožnja v kvadratu](https://user-images.githubusercontent.com/37081661/40273164-af48b268-5bbb-11e8-96f0-2ea9ae834ca0.png)](https://www.youtube.com/watch?v=UO0AzRBQaSg "Click to Watch!")
+[![Video: Vožnja v kvadratu](https://user-images.githubusercontent.com/37081661/40273164-af48b268-5bbb-11e8-96f0-2ea9ae834ca0.png)](https://www.youtube.com/watch?v=rxShdAbOBXI "Click to Watch!")
