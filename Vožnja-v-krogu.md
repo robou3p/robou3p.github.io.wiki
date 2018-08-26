@@ -25,4 +25,4 @@ void loop() {
 
 ### Video
 
-[![Video: Vožnja v krogu](https://user-images.githubusercontent.com/37081661/40278304-e7c08c06-5c2e-11e8-9e84-af90b2ff497a.png)](https://www.youtube.com/watch?v=zZJFE6v3a4Q "Click to Watch!")
+[![Video: Vožnja v krogu](https://user-images.githubusercontent.com/37081661/40278304-e7c08c06-5c2e-11e8-9e84-af90b2ff497a.png)](https://www.youtube.com/watch?v=x45MIacGF2o "Click to Watch!")
