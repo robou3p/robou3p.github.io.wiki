@@ -55,5 +55,5 @@ void loop() {
 
 ### Video
 
-[![Video: SOS - morsejeva abeceda](https://user-images.githubusercontent.com/37081661/40278434-424dcd08-5c31-11e8-8ed9-f118ba0770d8.png)](https://www.youtube.com/watch?v=7dchR_Cmrfg "Click to Watch!")
+[![Video: SOS - morsejeva abeceda](https://user-images.githubusercontent.com/37081661/40278434-424dcd08-5c31-11e8-8ed9-f118ba0770d8.png)](https://www.youtube.com/watch?v=JOHv9wyeZqY "Click to Watch!")
 
