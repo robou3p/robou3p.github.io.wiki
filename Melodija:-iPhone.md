@@ -65,5 +65,5 @@ void loop() {
 
 ### Video
 
-[![Video: Melodija: iPhone](https://user-images.githubusercontent.com/37081661/40278446-80d5ce40-5c31-11e8-9747-82479ae0ad31.png)](https://www.youtube.com/watch?v=2UOg1A1kF5s "Click to Watch!")
+[![Video: Melodija: iPhone](https://user-images.githubusercontent.com/37081661/40278446-80d5ce40-5c31-11e8-9747-82479ae0ad31.png)](https://www.youtube.com/watch?v=2iWvFMRf6rE "Click to Watch!")
 
