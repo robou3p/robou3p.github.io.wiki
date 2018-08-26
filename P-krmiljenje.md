@@ -54,4 +54,4 @@ P krmiljenje vsebuje le eno konstanto označeno s kp. Njen predznak določa smer
 
 ### Video
 
-[![Video: Sledenje črti s P krmiljenjem](https://user-images.githubusercontent.com/37081661/40278363-5ddda68e-5c30-11e8-9153-55f2e3a5da0e.png)](https://www.youtube.com/watch?v=BOWpvUsQ5Aw "Click to Watch!")
+[![Video: Sledenje črti s P krmiljenjem](https://user-images.githubusercontent.com/37081661/40278363-5ddda68e-5c30-11e8-9153-55f2e3a5da0e.png)](https://www.youtube.com/watch?v=OBMzT9-Yiz4 "Click to Watch!")
